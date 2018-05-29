@@ -8,7 +8,7 @@ The following charts show the number of duplicated COMDAT instances found in the
 | Clang+LLVM 3.7 | 52554 | 51766 | 98.50 |
 
 ### LLVM
-[[https://github.com/SNSystems/llvm-prepo/blob/master/docs/prepo/llvm.svg]]
+[[./images/comdat/llvm.svg]]
 
 ### Chrome
 [[https://github.com/SNSystems/llvm-prepo/blob/master/docs/prepo/chrome.svg]]
