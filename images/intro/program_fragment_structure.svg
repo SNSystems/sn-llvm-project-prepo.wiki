@@ -1,18 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="45 0 923 367" width="923" height="367">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="45 0 447 574" width="447" height="574">
   <defs>
-    <font-face font-family="Helvetica" font-size="17" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="-705.88235" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-style="italic" font-weight="400">
-      <font-face-src>
-        <font-face-name name="Helvetica-Oblique"/>
-      </font-face-src>
-    </font-face>
-    <font-face font-family="Helvetica" font-size="14" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+    <font-face font-family="Helvetica" font-size="16" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
       <font-face-src>
         <font-face-name name="Helvetica"/>
       </font-face-src>
     </font-face>
-    <font-face font-family="Helvetica" font-size="16" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+    <font-face font-family="Helvetica" font-size="14" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
       <font-face-src>
         <font-face-name name="Helvetica"/>
       </font-face-src>
@@ -42,9 +37,24 @@
         <font-face-name name="HelveticaNeue"/>
       </font-face-src>
     </font-face>
+    <font-face font-family="Helvetica" font-size="17" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="-705.88235" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-style="italic" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica-Oblique"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="11" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="12" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
   </defs>
   <metadata> Produced by OmniGraffle 7.7.1 
-    <dc:date>2018-05-30 11:33:27 +0000</dc:date>
+    <dc:date>2018-05-30 14:54:07 +0000</dc:date>
   </metadata>
   <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
     <title>Canvas 1</title>
@@ -53,29 +63,6 @@
       <g id="Graphic_221">
         <path d="M 239.9375 157 L 482.9375 157 C 486.2512 157 488.9375 159.6863 488.9375 163 L 488.9375 272 C 488.9375 275.3137 486.2512 278 482.9375 278 L 239.9375 278 C 236.6238 278 233.9375 275.3137 233.9375 272 L 233.9375 163 C 233.9375 159.6863 236.6238 157 239.9375 157 Z" fill="#ccc"/>
         <path d="M 239.9375 157 L 482.9375 157 C 486.2512 157 488.9375 159.6863 488.9375 163 L 488.9375 272 C 488.9375 275.3137 486.2512 278 482.9375 278 L 239.9375 278 C 236.6238 278 233.9375 275.3137 233.9375 272 L 233.9375 163 C 233.9375 159.6863 236.6238 157 239.9375 157 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Graphic_184">
-        <rect x="520" y="3" width="445" height="196" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Graphic_152">
-        <text transform="translate(538 13.5)" fill="black">
-          <tspan font-family="Helvetica" font-size="17" font-style="italic" font-weight="400" fill="black" x=".13623047" y="16">Legend</tspan>
-        </text>
-      </g>
-      <g id="Graphic_153">
-        <text transform="translate(602 87.5)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".42089844" y="14">Internal fixup</tspan>
-        </text>
-      </g>
-      <g id="Graphic_154">
-        <text transform="translate(602 115.08022)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".08984375" y="14">External fixup</tspan>
-        </text>
-      </g>
-      <g id="Graphic_155">
-        <text transform="translate(602 141.1861)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".10839844" y="14">Ticket to fragment index link</tspan>
-        </text>
       </g>
       <g id="Group_45">
         <g id="Graphic_44">
@@ -174,34 +161,6 @@
           </text>
         </g>
       </g>
-      <g id="Group_182">
-        <g id="Graphic_181">
-          <path d="M 813.0625 58 L 947.0625 58 C 950.3762 58 953.0625 60.68629 953.0625 64 L 953.0625 173 C 953.0625 176.3137 950.3762 179 947.0625 179 L 813.0625 179 C 809.7488 179 807.0625 176.3137 807.0625 173 L 807.0625 64 C 807.0625 60.68629 809.7488 58 813.0625 58 Z" fill="#ccc"/>
-          <path d="M 813.0625 58 L 947.0625 58 C 950.3762 58 953.0625 60.68629 953.0625 64 L 953.0625 173 C 953.0625 176.3137 950.3762 179 947.0625 179 L 813.0625 179 C 809.7488 179 807.0625 176.3137 807.0625 173 L 807.0625 64 C 807.0625 60.68629 809.7488 58 813.0625 58 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-          <text transform="translate(812.0625 63)" fill="black">
-            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="40.18457" y="13">Fragment</tspan>
-          </text>
-        </g>
-        <g id="Graphic_180">
-          <path d="M 828.5625 91 L 931.5625 91 C 934.8762 91 937.5625 93.68629 937.5625 97 L 937.5625 117 C 937.5625 120.31371 934.8762 123 931.5625 123 L 828.5625 123 C 825.2488 123 822.5625 120.31371 822.5625 117 L 822.5625 97 C 822.5625 93.68629 825.2488 91 828.5625 91 Z" fill="white"/>
-          <path d="M 828.5625 91 L 931.5625 91 C 934.8762 91 937.5625 93.68629 937.5625 97 L 937.5625 117 C 937.5625 120.31371 934.8762 123 931.5625 123 L 828.5625 123 C 825.2488 123 822.5625 120.31371 822.5625 117 L 822.5625 97 C 822.5625 93.68629 825.2488 91 828.5625 91 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-          <text transform="translate(827.5625 99)" fill="black">
-            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="19.977783" y="13">Target data</tspan>
-          </text>
-        </g>
-        <g id="Graphic_179">
-          <path d="M 828.5625 132 L 931.5625 132 C 934.8762 132 937.5625 134.68629 937.5625 138 L 937.5625 158 C 937.5625 161.3137 934.8762 164 931.5625 164 L 828.5625 164 C 825.2488 164 822.5625 161.3137 822.5625 158 L 822.5625 138 C 822.5625 134.68629 825.2488 132 828.5625 132 Z" fill="white"/>
-          <path d="M 828.5625 132 L 931.5625 132 C 934.8762 132 937.5625 134.68629 937.5625 138 L 937.5625 158 C 937.5625 161.3137 934.8762 164 931.5625 164 L 828.5625 164 C 825.2488 164 822.5625 161.3137 822.5625 158 L 822.5625 138 C 822.5625 134.68629 825.2488 132 828.5625 132 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
-          <text transform="translate(827.5625 140)" fill="black">
-            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="10.227783" y="13">Host metadata</tspan>
-          </text>
-        </g>
-      </g>
-      <g id="Graphic_160">
-        <text transform="translate(602 52)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".265625" y="14">Primary section</tspan>
-        </text>
-      </g>
       <g id="Line_132">
         <line x1="273.19346" y1="199" x2="88.73741" y2="322.0044" marker-end="url(#SharpArrow_Marker_3)" stroke="#0096ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
@@ -236,20 +195,6 @@
           <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" y="14">*</tspan>
         </text>
       </g>
-      <g id="Line_178">
-        <line x1="590" y1="96" x2="542.3" y2="96" marker-end="url(#SharpArrow_Marker_2)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-      </g>
-      <g id="Line_177">
-        <line x1="590" y1="123.58022" x2="542.3" y2="123.58022" marker-end="url(#SharpArrow_Marker_3)" stroke="#0096ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-      </g>
-      <g id="Line_183">
-        <line x1="590" y1="149.29757" x2="542.29914" y2="149.94786" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
-      </g>
-      <g id="Graphic_186">
-        <text transform="translate(576 52.304)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".036" y="13">*</tspan>
-        </text>
-      </g>
       <g id="Graphic_245">
         <text transform="translate(87 55.304)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".054" y="13">:</tspan>
@@ -265,15 +210,90 @@
           <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".054" y="13">:</tspan>
         </text>
       </g>
-      <g id="Graphic_248">
-        <text transform="translate(558 167)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".28271484" y="14">D(x)</tspan>
+      <g id="Graphic_265">
+        <rect x="53" y="400.5" width="387" height="170.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_264">
+        <text transform="translate(71 405.5)" fill="black">
+          <tspan font-family="Helvetica" font-size="17" font-style="italic" font-weight="400" fill="black" x=".13623047" y="16">Legend</tspan>
         </text>
       </g>
-      <g id="Graphic_249">
-        <text transform="translate(602 167)" fill="black">
-          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".4863281" y="14">IR digest of “x”</tspan>
-        </text>
+      <g id="Group_285">
+        <g id="Graphic_284">
+          <path d="M 321.75 442 L 421.75 442 C 425.0637 442 427.75 444.6863 427.75 448 L 427.75 548.7761 C 427.75 552.0898 425.0637 554.7761 421.75 554.7761 L 321.75 554.7761 C 318.4363 554.7761 315.75 552.0898 315.75 548.7761 L 315.75 448 C 315.75 444.6863 318.4363 442 321.75 442 Z" fill="#ccc"/>
+          <path d="M 321.75 442 L 421.75 442 C 425.0637 442 427.75 444.6863 427.75 448 L 427.75 548.7761 C 427.75 552.0898 425.0637 554.7761 421.75 554.7761 L 321.75 554.7761 C 318.4363 554.7761 315.75 552.0898 315.75 548.7761 L 315.75 448 C 315.75 444.6863 318.4363 442 321.75 442 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(320.75 447)" fill="black">
+            <tspan font-family="Helvetica" font-size="11" font-weight="400" fill="black" x="27.463867" y="10">Fragment</tspan>
+          </text>
+        </g>
+        <g id="Graphic_283">
+          <path d="M 334.5 466.7761 L 409 466.7761 C 412.3137 466.7761 415 469.4624 415 472.7761 L 415 492.7761 C 415 496.0898 412.3137 498.7761 409 498.7761 L 334.5 498.7761 C 331.1863 498.7761 328.5 496.0898 328.5 492.7761 L 328.5 472.7761 C 328.5 469.4624 331.1863 466.7761 334.5 466.7761 Z" fill="white"/>
+          <path d="M 334.5 466.7761 L 409 466.7761 C 412.3137 466.7761 415 469.4624 415 472.7761 L 415 492.7761 C 415 496.0898 412.3137 498.7761 409 498.7761 L 334.5 498.7761 C 331.1863 498.7761 328.5 496.0898 328.5 492.7761 L 328.5 472.7761 C 328.5 469.4624 331.1863 466.7761 334.5 466.7761 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(333.5 476.2761)" fill="black">
+            <tspan font-family="Helvetica" font-size="11" font-weight="400" fill="black" x="10.731201" y="10">Target data</tspan>
+          </text>
+        </g>
+        <g id="Graphic_282">
+          <path d="M 334.5 507.7761 L 409 507.7761 C 412.3137 507.7761 415 510.4624 415 513.7761 L 415 533.7761 C 415 537.0898 412.3137 539.7761 409 539.7761 L 334.5 539.7761 C 331.1863 539.7761 328.5 537.0898 328.5 533.7761 L 328.5 513.7761 C 328.5 510.4624 331.1863 507.7761 334.5 507.7761 Z" fill="white"/>
+          <path d="M 334.5 507.7761 L 409 507.7761 C 412.3137 507.7761 415 510.4624 415 513.7761 L 415 533.7761 C 415 537.0898 412.3137 539.7761 409 539.7761 L 334.5 539.7761 C 331.1863 539.7761 328.5 537.0898 328.5 533.7761 L 328.5 513.7761 C 328.5 510.4624 331.1863 507.7761 334.5 507.7761 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+          <text transform="translate(333.5 517.2761)" fill="black">
+            <tspan font-family="Helvetica" font-size="11" font-weight="400" fill="black" x="2.4812012" y="10">Host metadata</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_272">
+        <g id="Graphic_271">
+          <text transform="translate(142 467.5261)" fill="black">
+            <tspan font-family="Helvetica" font-size="12" font-weight="400" fill="black" x=".14648438" y="11">Internal fixup</tspan>
+          </text>
+        </g>
+        <g id="Line_270">
+          <line x1="123" y1="476.0261" x2="75.3" y2="476.0261" marker-end="url(#SharpArrow_Marker_2)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_275">
+        <g id="Graphic_274">
+          <text transform="translate(142 493.2761)" fill="black">
+            <tspan font-family="Helvetica" font-size="12" font-weight="400" fill="black" x=".1484375" y="11">External fixup</tspan>
+          </text>
+        </g>
+        <g id="Line_273">
+          <line x1="123" y1="501.7761" x2="75.3" y2="501.7761" marker-end="url(#SharpArrow_Marker_3)" stroke="#0096ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_278">
+        <g id="Graphic_277">
+          <text transform="translate(142 519.0261)" fill="black">
+            <tspan font-family="Helvetica" font-size="12" font-weight="400" fill="black" x=".021484375" y="11">Ticket to fragment index link</tspan>
+          </text>
+        </g>
+        <g id="Line_276">
+          <line x1="123" y1="527.1376" x2="75.29914" y2="527.7879" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_269">
+        <g id="Graphic_268">
+          <text transform="translate(142 438.7761)" fill="black">
+            <tspan font-family="Helvetica" font-size="12" font-weight="400" fill="black" x=".15625" y="11">Primary section</tspan>
+          </text>
+        </g>
+        <g id="Graphic_267">
+          <text transform="translate(109 439.0801)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".036" y="13">*</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_281">
+        <g id="Graphic_280">
+          <text transform="translate(92 544.7761)" fill="black">
+            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x=".22680664" y="13">D(x)</tspan>
+          </text>
+        </g>
+        <g id="Graphic_279">
+          <text transform="translate(142 544.7761)" fill="black">
+            <tspan font-family="Helvetica" font-size="12" font-weight="400" fill="black" x=".48828125" y="11">IR digest of “x”</tspan>
+          </text>
+        </g>
       </g>
     </g>
   </g>
