@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="10 3 594 888" width="594" height="888">
+  <defs>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -3 7 6" markerWidth="7" markerHeight="6" color="black">
+      <g>
+        <path d="M 4.8 0 L 0 -1.8 L 0 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-3 -3 7 6" markerWidth="7" markerHeight="6" color="#008f00">
+      <g>
+        <path d="M 3 0 L -1.8 -1.8 L 0 0 L 0 0 L -1.8 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica" font-size="16" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="17" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="-705.88235" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-style="italic" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica-Oblique"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="14" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="13" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="13" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.7.1 
+    <dc:date>2018-05-30 14:44:32 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_2" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 2</title>
+    <g id="Canvas_2: Layer 1">
+      <title>Layer 1</title>
+      <g id="Graphic_217">
+        <path d="M 228.8199 266.65078 L 587.8199 266.65078 C 594.4473 266.65078 599.8199 272.02336 599.8199 278.65078 L 599.8199 328 C 599.8199 334.6274 594.4473 340 587.8199 340 L 228.8199 340 C 222.19247 340 216.8199 334.6274 216.8199 328 L 216.8199 278.65078 C 216.8199 272.02336 222.19247 266.65078 228.8199 266.65078 Z" fill="#d6d6d6"/>
+        <path d="M 228.8199 266.65078 L 587.8199 266.65078 C 594.4473 266.65078 599.8199 272.02336 599.8199 278.65078 L 599.8199 328 C 599.8199 334.6274 594.4473 340 587.8199 340 L 228.8199 340 C 222.19247 340 216.8199 334.6274 216.8199 328 L 216.8199 278.65078 C 216.8199 272.02336 222.19247 266.65078 228.8199 266.65078 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_216">
+        <path d="M 244.0699 278.72517 L 300.0699 278.72517 C 306.6973 278.72517 312.0699 284.09776 312.0699 290.72517 L 312.0699 316.72517 C 312.0699 323.3526 306.6973 328.72517 300.0699 328.72517 L 244.0699 328.72517 C 237.44247 328.72517 232.0699 323.3526 232.0699 316.72517 L 232.0699 290.72517 C 232.0699 284.09776 237.44247 278.72517 244.0699 278.72517 Z" fill="#0096ff"/>
+        <path d="M 244.0699 278.72517 L 300.0699 278.72517 C 306.6973 278.72517 312.0699 284.09776 312.0699 290.72517 L 312.0699 316.72517 C 312.0699 323.3526 306.6973 328.72517 300.0699 328.72517 L 244.0699 328.72517 C 237.44247 328.72517 232.0699 323.3526 232.0699 316.72517 L 232.0699 290.72517 C 232.0699 284.09776 237.44247 278.72517 244.0699 278.72517 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(237.0699 294.50117)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="9.96" y="15">pointer</tspan>
+        </text>
+      </g>
+      <g id="Graphic_224">
+        <path d="M 228.8199 385.66638 L 587.8199 385.66638 C 594.4473 385.66638 599.8199 391.03896 599.8199 397.6664 L 599.8199 482.3804 C 599.8199 489.00783 594.4473 494.3804 587.8199 494.3804 L 228.8199 494.3804 C 222.19247 494.3804 216.8199 489.00783 216.8199 482.3804 L 216.8199 397.6664 C 216.8199 391.03896 222.19247 385.66638 228.8199 385.66638 Z" fill="#d6d6d6"/>
+        <path d="M 228.8199 385.66638 L 587.8199 385.66638 C 594.4473 385.66638 599.8199 391.03896 599.8199 397.6664 L 599.8199 482.3804 C 599.8199 489.00783 594.4473 494.3804 587.8199 494.3804 L 228.8199 494.3804 C 222.19247 494.3804 216.8199 489.00783 216.8199 482.3804 L 216.8199 397.6664 C 216.8199 391.03896 222.19247 385.66638 228.8199 385.66638 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_223">
+        <line x1="342.3199" y1="425.7479" x2="384.92713" y2="424.32026" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Line_222">
+        <path d="M 342.31266 440.8773 L 389.8199 453.3804 L 485.4374 458.36374" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_221">
+        <path d="M 252.3199 402.4568 L 330.3199 402.4568 C 336.9473 402.4568 342.3199 407.8294 342.3199 414.4568 L 342.3199 440.4568 C 342.3199 447.0842 336.9473 452.4568 330.3199 452.4568 L 252.3199 452.4568 C 245.69247 452.4568 240.3199 447.0842 240.3199 440.4568 L 240.3199 414.4568 C 240.3199 407.8294 245.69247 402.4568 252.3199 402.4568 Z" fill="#0096ff"/>
+        <path d="M 252.3199 402.4568 L 330.3199 402.4568 C 336.9473 402.4568 342.3199 407.8294 342.3199 414.4568 L 342.3199 440.4568 C 342.3199 447.0842 336.9473 452.4568 330.3199 452.4568 L 252.3199 452.4568 C 245.69247 452.4568 240.3199 447.0842 240.3199 440.4568 L 240.3199 414.4568 C 240.3199 407.8294 245.69247 402.4568 252.3199 402.4568 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(245.3199 409.0088)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="25.552" y="15">struct </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="7.608" y="33.448">“common”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_220">
+        <path d="M 409.8199 397.3804 L 475.8199 397.3804 C 482.4473 397.3804 487.8199 402.753 487.8199 409.3804 L 487.8199 435.3804 C 487.8199 442.00783 482.4473 447.3804 475.8199 447.3804 L 409.8199 447.3804 C 403.19247 447.3804 397.8199 442.00783 397.8199 435.3804 L 397.8199 409.3804 C 397.8199 402.753 403.19247 397.3804 409.8199 397.3804 Z" fill="#0096ff"/>
+        <path d="M 409.8199 397.3804 L 475.8199 397.3804 C 482.4473 397.3804 487.8199 402.753 487.8199 409.3804 L 487.8199 435.3804 C 487.8199 442.00783 482.4473 447.3804 475.8199 447.3804 L 409.8199 447.3804 C 403.19247 447.3804 397.8199 442.00783 397.8199 435.3804 L 397.8199 409.3804 C 397.8199 402.753 403.19247 397.3804 409.8199 397.3804 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(402.8199 403.9324)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="10.352" y="15">member </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="28.888" y="33.448">“a”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_219">
+        <path d="M 510.3199 436.3804 L 576.3199 436.3804 C 582.9473 436.3804 588.3199 441.753 588.3199 448.3804 L 588.3199 474.3804 C 588.3199 481.00783 582.9473 486.3804 576.3199 486.3804 L 510.3199 486.3804 C 503.6925 486.3804 498.3199 481.00783 498.3199 474.3804 L 498.3199 448.3804 C 498.3199 441.753 503.6925 436.3804 510.3199 436.3804 Z" fill="#0096ff"/>
+        <path d="M 510.3199 436.3804 L 576.3199 436.3804 C 582.9473 436.3804 588.3199 441.753 588.3199 448.3804 L 588.3199 474.3804 C 588.3199 481.00783 582.9473 486.3804 576.3199 486.3804 L 510.3199 486.3804 C 503.6925 486.3804 498.3199 481.00783 498.3199 474.3804 L 498.3199 448.3804 C 498.3199 441.753 503.6925 436.3804 510.3199 436.3804 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(503.3199 442.9324)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="10.352" y="15">member </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="28.44" y="33.448">“b”</tspan>
+        </text>
+      </g>
+      <g id="Group_215">
+        <g id="Graphic_214">
+          <path d="M 228.8199 537.0312 L 587.8199 537.0312 C 594.4473 537.0312 599.8199 542.4038 599.8199 549.0312 L 599.8199 598.3804 C 599.8199 605.0078 594.4473 610.3804 587.8199 610.3804 L 228.8199 610.3804 C 222.19247 610.3804 216.8199 605.0078 216.8199 598.3804 L 216.8199 549.0312 C 216.8199 542.4038 222.19247 537.0312 228.8199 537.0312 Z" fill="#d6d6d6"/>
+          <path d="M 228.8199 537.0312 L 587.8199 537.0312 C 594.4473 537.0312 599.8199 542.4038 599.8199 549.0312 L 599.8199 598.3804 C 599.8199 605.0078 594.4473 610.3804 587.8199 610.3804 L 228.8199 610.3804 C 222.19247 610.3804 216.8199 605.0078 216.8199 598.3804 L 216.8199 549.0312 C 216.8199 542.4038 222.19247 537.0312 228.8199 537.0312 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        </g>
+        <g id="Graphic_213">
+          <path d="M 238.5699 548.306 L 305.5699 548.306 C 312.1973 548.306 317.5699 553.6786 317.5699 560.306 L 317.5699 586.306 C 317.5699 592.93344 312.1973 598.306 305.5699 598.306 L 238.5699 598.306 C 231.94247 598.306 226.5699 592.93344 226.5699 586.306 L 226.5699 560.306 C 226.5699 553.6786 231.94247 548.306 238.5699 548.306 Z" fill="#0096ff"/>
+          <path d="M 238.5699 548.306 L 305.5699 548.306 C 312.1973 548.306 317.5699 553.6786 317.5699 560.306 L 317.5699 586.306 C 317.5699 592.93344 312.1973 598.306 305.5699 598.306 L 238.5699 598.306 C 231.94247 598.306 226.5699 592.93344 226.5699 586.306 L 226.5699 560.306 C 226.5699 553.6786 231.94247 548.306 238.5699 548.306 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(231.5699 554.858)" fill="white">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="4.492" y="15">base-type</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="31.756" y="33.448">int</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_129">
+        <line x1="503.824" y1="484.4719" x2="440.4562" y2="521.5203" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_130">
+        <line x1="432.91506" y1="447.3804" x2="410.07145" y2="505.03817" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_193">
+        <line x1="437" y1="141.82539" x2="460.1" y2="141.82539" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_252">
+        <path d="M 318.5 34 L 595.5 34 C 598.8137 34 601.5 36.68629 601.5 40 L 601.5 217.32522 C 601.5 220.63893 598.8137 223.32522 595.5 223.32522 L 318.5 223.32522 C 315.1863 223.32522 312.5 220.63893 312.5 217.32522 L 312.5 40 C 312.5 36.68629 315.1863 34 318.5 34 Z" fill="#ccc"/>
+        <path d="M 318.5 34 L 595.5 34 C 598.8137 34 601.5 36.68629 601.5 40 L 601.5 217.32522 C 601.5 220.63893 598.8137 223.32522 595.5 223.32522 L 318.5 223.32522 C 315.1863 223.32522 312.5 220.63893 312.5 217.32522 L 312.5 40 C 312.5 36.68629 315.1863 34 318.5 34 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_251">
+        <line x1="471.625" y1="60.15078" x2="427.925" y2="60.15078" marker-end="url(#SharpArrow_Marker)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Line_250">
+        <line x1="402.5158" y1="100" x2="387.513" y2="81.82321" marker-end="url(#SharpArrow_Marker)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_249">
+        <path d="M 326.625 100 L 572.5 100 C 575.8137 100 578.5 102.68629 578.5 106 L 578.5 208 C 578.5 211.3137 575.8137 214 572.5 214 L 326.625 214 C 323.3113 214 320.625 211.3137 320.625 208 L 320.625 106 C 320.625 102.68629 323.3113 100 326.625 100 Z" fill="white"/>
+        <path d="M 326.625 100 L 572.5 100 C 575.8137 100 578.5 102.68629 578.5 106 L 578.5 208 C 578.5 211.3137 575.8137 214 572.5 214 L 326.625 214 C 323.3113 214 320.625 211.3137 320.625 208 L 320.625 106 C 320.625 102.68629 323.3113 100 326.625 100 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        <text transform="translate(325.625 105)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="0" y="15">debug info</tspan>
+        </text>
+      </g>
+      <g id="Graphic_248">
+        <path d="M 477.625 45.65078 L 563.625 45.65078 C 566.9387 45.65078 569.625 48.33707 569.625 51.65078 L 569.625 68.65078 C 569.625 71.96449 566.9387 74.65078 563.625 74.65078 L 477.625 74.65078 C 474.3113 74.65078 471.625 71.96449 471.625 68.65078 L 471.625 51.65078 C 471.625 48.33707 474.3113 45.65078 477.625 45.65078 Z" fill="white"/>
+        <path d="M 477.625 45.65078 L 563.625 45.65078 C 566.9387 45.65078 569.625 48.33707 569.625 51.65078 L 569.625 68.65078 C 569.625 71.96449 566.9387 74.65078 563.625 74.65078 L 477.625 74.65078 C 474.3113 74.65078 471.625 71.96449 471.625 68.65078 L 471.625 51.65078 C 471.625 48.33707 474.3113 45.65078 477.625 45.65078 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        <text transform="translate(476.625 50.65078)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="7.078125" y="15">debug line</tspan>
+        </text>
+      </g>
+      <g id="Graphic_247">
+        <path d="M 326.625 45.65078 L 412.625 45.65078 C 415.9387 45.65078 418.625 48.33707 418.625 51.65078 L 418.625 68.65078 C 418.625 71.96449 415.9387 74.65078 412.625 74.65078 L 326.625 74.65078 C 323.3113 74.65078 320.625 71.96449 320.625 68.65078 L 320.625 51.65078 C 320.625 48.33707 323.3113 45.65078 326.625 45.65078 Z" fill="white"/>
+        <path d="M 326.625 45.65078 L 412.625 45.65078 C 415.9387 45.65078 418.625 48.33707 418.625 51.65078 L 418.625 68.65078 C 418.625 71.96449 415.9387 74.65078 412.625 74.65078 L 326.625 74.65078 C 323.3113 74.65078 320.625 71.96449 320.625 68.65078 L 320.625 51.65078 C 320.625 48.33707 323.3113 45.65078 326.625 45.65078 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(325.625 50.65078)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="31.10547" y="15">text</tspan>
+        </text>
+      </g>
+      <g id="Line_135">
+        <line x1="512" y1="199.8254" x2="466.80414" y2="246.3937" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_233">
+        <line x1="137.5" y1="138.34922" x2="160.6" y2="138.34922" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_243">
+        <path d="M 19 34 L 296 34 C 299.3137 34 302 36.68629 302 40 L 302 217.67444 C 302 220.98815 299.3137 223.67444 296 223.67444 L 19 223.67444 C 15.686292 223.67444 13 220.98815 13 217.67444 L 13 40 C 13 36.68629 15.686292 34 19 34 Z" fill="#ccc"/>
+        <path d="M 19 34 L 296 34 C 299.3137 34 302 36.68629 302 40 L 302 217.67444 C 302 220.98815 299.3137 223.67444 296 223.67444 L 19 223.67444 C 15.686292 223.67444 13 220.98815 13 217.67444 L 13 40 C 13 36.68629 15.686292 34 19 34 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_242">
+        <line x1="172.125" y1="60.5" x2="128.425" y2="60.5" marker-end="url(#SharpArrow_Marker)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Line_241">
+        <line x1="102.52495" y1="99.34922" x2="88.17438" y2="82.14214" marker-end="url(#SharpArrow_Marker)" stroke="#008f00" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_240">
+        <path d="M 27.125 99.34922 L 273 99.34922 C 276.3137 99.34922 279 102.03551 279 105.34922 L 279 207.34922 C 279 210.66293 276.3137 213.34922 273 213.34922 L 27.125 213.34922 C 23.811292 213.34922 21.125 210.66293 21.125 207.34922 L 21.125 105.34922 C 21.125 102.03551 23.811292 99.34922 27.125 99.34922 Z" fill="white"/>
+        <path d="M 27.125 99.34922 L 273 99.34922 C 276.3137 99.34922 279 102.03551 279 105.34922 L 279 207.34922 C 279 210.66293 276.3137 213.34922 273 213.34922 L 27.125 213.34922 C 23.811292 213.34922 21.125 210.66293 21.125 207.34922 L 21.125 105.34922 C 21.125 102.03551 23.811292 99.34922 27.125 99.34922 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        <text transform="translate(26.125 104.34922)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="0" y="15">debug info</tspan>
+        </text>
+      </g>
+      <g id="Graphic_239">
+        <path d="M 178.125 46 L 264.125 46 C 267.4387 46 270.125 48.68629 270.125 52 L 270.125 69 C 270.125 72.31371 267.4387 75 264.125 75 L 178.125 75 C 174.8113 75 172.125 72.31371 172.125 69 L 172.125 52 C 172.125 48.68629 174.8113 46 178.125 46 Z" fill="white"/>
+        <path d="M 178.125 46 L 264.125 46 C 267.4387 46 270.125 48.68629 270.125 52 L 270.125 69 C 270.125 72.31371 267.4387 75 264.125 75 L 178.125 75 C 174.8113 75 172.125 72.31371 172.125 69 L 172.125 52 C 172.125 48.68629 174.8113 46 178.125 46 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        <text transform="translate(177.125 51)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="7.078125" y="15">debug line</tspan>
+        </text>
+      </g>
+      <g id="Graphic_238">
+        <path d="M 27.125 46 L 113.125 46 C 116.43871 46 119.125 48.68629 119.125 52 L 119.125 69 C 119.125 72.31371 116.43871 75 113.125 75 L 27.125 75 C 23.811292 75 21.125 72.31371 21.125 69 L 21.125 52 C 21.125 48.68629 23.811292 46 27.125 46 Z" fill="white"/>
+        <path d="M 27.125 46 L 113.125 46 C 116.43871 46 119.125 48.68629 119.125 52 L 119.125 69 C 119.125 72.31371 116.43871 75 113.125 75 L 27.125 75 C 23.811292 75 21.125 72.31371 21.125 69 L 21.125 52 C 21.125 48.68629 23.811292 46 27.125 46 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(26.125 51)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x="31.10547" y="15">text</tspan>
+        </text>
+      </g>
+      <g id="Graphic_237">
+        <path d="M 173.5 138.34922 L 251.5 138.34922 C 258.12742 138.34922 263.5 143.7218 263.5 150.34922 L 263.5 184.34922 C 263.5 190.97664 258.12742 196.34922 251.5 196.34922 L 173.5 196.34922 C 166.87258 196.34922 161.5 190.97664 161.5 184.34922 L 161.5 150.34922 C 161.5 143.7218 166.87258 138.34922 173.5 138.34922 Z" fill="#999"/>
+        <path d="M 173.5 138.34922 L 251.5 138.34922 C 258.12742 138.34922 263.5 143.7218 263.5 150.34922 L 263.5 184.34922 C 263.5 190.97664 258.12742 196.34922 251.5 196.34922 L 173.5 196.34922 C 166.87258 196.34922 161.5 190.97664 161.5 184.34922 L 161.5 150.34922 C 161.5 143.7218 166.87258 138.34922 173.5 138.34922 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(166.5 139.67722)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="23.48" y="15">formal </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="9.4" y="33.448">parameter </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="34.44" y="51.895996">“p”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_236">
+        <path d="M 63.5 138.34922 L 137.5 138.34922 C 144.12742 138.34922 149.5 143.7218 149.5 150.34922 L 149.5 184.34922 C 149.5 190.97664 144.12742 196.34922 137.5 196.34922 L 63.5 196.34922 C 56.87258 196.34922 51.5 190.97664 51.5 184.34922 L 51.5 150.34922 C 51.5 143.7218 56.87258 138.34922 63.5 138.34922 Z" fill="#999"/>
+        <path d="M 63.5 138.34922 L 137.5 138.34922 C 144.12742 138.34922 149.5 143.7218 149.5 150.34922 L 149.5 184.34922 C 149.5 190.97664 144.12742 196.34922 137.5 196.34922 L 63.5 196.34922 C 56.87258 196.34922 51.5 190.97664 51.5 184.34922 L 51.5 150.34922 C 51.5 143.7218 56.87258 138.34922 63.5 138.34922 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(56.5 148.90122)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x=".576" y="15">subprogram </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="34.816" y="33.448">“f”</tspan>
+        </text>
+      </g>
+      <g id="Line_175">
+        <path d="M 212.5 196.34922 C 212.5 196.34922 160.36674 213.85035 201.8199 230.65078 C 234.80025 244.0173 314.68103 251.93957 345.9576 254.6197" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_163">
+        <path d="M 400 199.8254 C 400 199.8254 96.11206 321.66844 90.81989 414.6508 C 86.19338 495.9377 311.6731 521.75145 368.46855 526.9592" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_124">
+        <path d="M 312.0699 311.44285 C 329.8939 315.5545 350.68458 321.3125 367.8199 328.72517 C 386.54707 336.82648 396.6358 345.05595 402.0601 351.38237" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Line_171">
+        <path d="M 100.5 196.34922 C 100.5 196.34923 -1.7377869 358.48964 77.81989 452.4568 C 145.90231 532.8703 319.72166 530.99946 368.44803 528.7868" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Graphic_270">
+        <rect x="17" y="632.2868" width="332" height="255.82522" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_269">
+        <text transform="translate(39 637.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="17" font-style="italic" font-weight="400" fill="black" x=".13623047" y="16">Legend</tspan>
+        </text>
+      </g>
+      <g id="Graphic_268">
+        <text transform="translate(103 667.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".29345703" y="14">Type Record reference</tspan>
+        </text>
+      </g>
+      <g id="Group_262">
+        <g id="Graphic_265">
+          <path d="M 40 757.7868 L 174 757.7868 C 177.3137 757.7868 180 760.4731 180 763.7868 L 180 872.7868 C 180 876.1005 177.3137 878.7868 174 878.7868 L 40 878.7868 C 36.68629 878.7868 34 876.1005 34 872.7868 L 34 763.7868 C 34 760.4731 36.68629 757.7868 40 757.7868 Z" fill="#ccc"/>
+          <path d="M 40 757.7868 L 174 757.7868 C 177.3137 757.7868 180 760.4731 180 763.7868 L 180 872.7868 C 180 876.1005 177.3137 878.7868 174 878.7868 L 40 878.7868 C 36.68629 878.7868 34 876.1005 34 872.7868 L 34 763.7868 C 34 760.4731 36.68629 757.7868 40 757.7868 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(39 762.7868)" fill="black">
+            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="40.18457" y="13">Fragment</tspan>
+          </text>
+        </g>
+        <g id="Graphic_264">
+          <path d="M 55.5 790.7868 L 158.5 790.7868 C 161.8137 790.7868 164.5 793.4731 164.5 796.7868 L 164.5 816.7868 C 164.5 820.1005 161.8137 822.7868 158.5 822.7868 L 55.5 822.7868 C 52.18629 822.7868 49.5 820.1005 49.5 816.7868 L 49.5 796.7868 C 49.5 793.4731 52.18629 790.7868 55.5 790.7868 Z" fill="white"/>
+          <path d="M 55.5 790.7868 L 158.5 790.7868 C 161.8137 790.7868 164.5 793.4731 164.5 796.7868 L 164.5 816.7868 C 164.5 820.1005 161.8137 822.7868 158.5 822.7868 L 55.5 822.7868 C 52.18629 822.7868 49.5 820.1005 49.5 816.7868 L 49.5 796.7868 C 49.5 793.4731 52.18629 790.7868 55.5 790.7868 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(54.5 798.7868)" fill="black">
+            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="19.977783" y="13">Target data</tspan>
+          </text>
+        </g>
+        <g id="Graphic_263">
+          <path d="M 55.5 831.7868 L 158.5 831.7868 C 161.8137 831.7868 164.5 834.4731 164.5 837.7868 L 164.5 857.7868 C 164.5 861.1005 161.8137 863.7868 158.5 863.7868 L 55.5 863.7868 C 52.18629 863.7868 49.5 861.1005 49.5 857.7868 L 49.5 837.7868 C 49.5 834.4731 52.18629 831.7868 55.5 831.7868 Z" fill="white"/>
+          <path d="M 55.5 831.7868 L 158.5 831.7868 C 161.8137 831.7868 164.5 834.4731 164.5 837.7868 L 164.5 857.7868 C 164.5 861.1005 161.8137 863.7868 158.5 863.7868 L 55.5 863.7868 C 52.18629 863.7868 49.5 861.1005 49.5 857.7868 L 49.5 837.7868 C 49.5 834.4731 52.18629 831.7868 55.5 831.7868 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+          <text transform="translate(54.5 839.7868)" fill="black">
+            <tspan font-family="Helvetica" font-size="13" font-weight="400" fill="black" x="10.227783" y="13">Host metadata</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_260">
+        <line x1="91" y1="676.2868" x2="46.9" y2="676.2868" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8.0,8.0" stroke-width="2"/>
+      </g>
+      <g id="Graphic_256">
+        <text transform="translate(60 694.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".06201172" y="14">F(x)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_255">
+        <text transform="translate(103 694.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".4863281" y="14">IR digest of “x”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_274">
+        <path d="M 204 757.7868 L 326 757.7868 C 332.6274 757.7868 338 763.1594 338 769.7868 L 338 866.7868 C 338 873.4142 332.6274 878.7868 326 878.7868 L 204 878.7868 C 197.37258 878.7868 192 873.4142 192 866.7868 L 192 769.7868 C 192 763.1594 197.37258 757.7868 204 757.7868 Z" fill="#d6d6d6"/>
+        <path d="M 204 757.7868 L 326 757.7868 C 332.6274 757.7868 338 763.1594 338 769.7868 L 338 866.7868 C 338 873.4142 332.6274 878.7868 326 878.7868 L 204 878.7868 C 197.37258 878.7868 192 873.4142 192 866.7868 L 192 769.7868 C 192 763.1594 197.37258 757.7868 204 757.7868 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+        <text transform="translate(197 762.7868)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x="31.522" y="12">Type Record</tspan>
+        </text>
+      </g>
+      <g id="Graphic_276">
+        <path d="M 227.9375 792.7868 L 309.9375 792.7868 C 316.5649 792.7868 321.9375 798.1594 321.9375 804.7868 L 321.9375 841.7868 C 321.9375 848.4142 316.5649 853.7868 309.9375 853.7868 L 227.9375 853.7868 C 221.31008 853.7868 215.9375 848.4142 215.9375 841.7868 L 215.9375 804.7868 C 215.9375 798.1594 221.31008 792.7868 227.9375 792.7868 Z" fill="#0096ff"/>
+        <path d="M 227.9375 792.7868 L 309.9375 792.7868 C 316.5649 792.7868 321.9375 798.1594 321.9375 804.7868 L 321.9375 841.7868 C 321.9375 848.4142 316.5649 853.7868 309.9375 853.7868 L 227.9375 853.7868 C 221.31008 853.7868 215.9375 848.4142 215.9375 841.7868 L 215.9375 804.7868 C 215.9375 798.1594 221.31008 792.7868 227.9375 792.7868 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(220.9375 800.2408)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="white" x="28.734" y="12">Debug </tspan>
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="white" x="15.0125" y="27.364">Information </tspan>
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="white" x="32.9525" y="42.727997">Entry</tspan>
+        </text>
+      </g>
+      <g id="Graphic_277">
+        <text transform="translate(59 721.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".28271484" y="14">D(x)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_278">
+        <text transform="translate(104 721.2868)" fill="black">
+          <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x=".18310547" y="14">Debug type hash of “x”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_279">
+        <text transform="translate(145 10)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x=".0625" y="15">F(f)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_280">
+        <text transform="translate(442 10)" fill="black">
+          <tspan font-family="Helvetica" font-size="16" font-weight="400" fill="black" x=".3359375" y="15">F(g)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_282">
+        <text transform="translate(363.8199 246.42678)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".332" y="15">D(common*)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_283">
+        <text transform="translate(366.8199 364.44238)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".148" y="15">D(common)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_284">
+        <text transform="translate(386.3199 518.8072)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".48" y="15">D(int)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_246">
+        <path d="M 473 141.82539 L 551 141.82539 C 557.6274 141.82539 563 147.19797 563 153.82539 L 563 187.8254 C 563 194.4528 557.6274 199.8254 551 199.8254 L 473 199.8254 C 466.3726 199.8254 461 194.4528 461 187.8254 L 461 153.82539 C 461 147.19797 466.3726 141.82539 473 141.82539 Z" fill="#999"/>
+        <path d="M 473 141.82539 L 551 141.82539 C 557.6274 141.82539 563 147.19797 563 153.82539 L 563 187.8254 C 563 194.4528 557.6274 199.8254 551 199.8254 L 473 199.8254 C 466.3726 199.8254 461 194.4528 461 187.8254 L 461 153.82539 C 461 147.19797 466.3726 141.82539 473 141.82539 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(466 143.1534)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="23.48" y="15">formal </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="9.4" y="33.448">parameter </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="34.44" y="51.895996">“q”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_245">
+        <path d="M 363 141.82539 L 437 141.82539 C 443.6274 141.82539 449 147.19797 449 153.82539 L 449 187.8254 C 449 194.4528 443.6274 199.8254 437 199.8254 L 363 199.8254 C 356.3726 199.8254 351 194.4528 351 187.8254 L 351 153.82539 C 351 147.19797 356.3726 141.82539 363 141.82539 Z" fill="#999"/>
+        <path d="M 363 141.82539 L 437 141.82539 C 443.6274 141.82539 449 147.19797 449 153.82539 L 449 187.8254 C 449 194.4528 443.6274 199.8254 437 199.8254 L 363 199.8254 C 356.3726 199.8254 351 194.4528 351 187.8254 L 351 153.82539 C 351 147.19797 356.3726 141.82539 363 141.82539 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(356 152.3774)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x=".576" y="15">subprogram </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="32.592" y="33.448">“g”</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

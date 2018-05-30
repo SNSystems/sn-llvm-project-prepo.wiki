@@ -143,9 +143,24 @@ A debuggable executable image contains references to the originating repository:
 - Type entries and types used in the program.
 - Call-frame information.
 
-\input{figures/repo_debug_types.tex}
+Some of this data, such as line-number or call-frame information, is clearly associated with particular function, and thus may be stored as a metadata section within the relevant fragment. However, the type entries does not usually belong to a specific function: the type graph can be viewed as forming a separate layer in the overall program graph. Following the scheme described in [DWARF 4 Standard](http://dwarfstd.org/doc/DWARF4.pdf) (Appendix E), each distinct type is a vertex in that graph. A “signature” hash can be generated for the type and hash consing can once again be used in the compiler to avoid the generation of duplicate copies at source. In contrast, DWARF type sections work by having the compiler create a COMDAT group for each type, each of which is written to disk, and then relying on the linker's COMDAT handling to avoid the presence of multiple copies in the final binary.
 
-Some of this data, such as line-number or call-frame information, is clearly associated with particular function, and thus may be stored as a metadata section within the relevant fragment. However, the type entries does not usually belong to a specific function: the type graph can be viewed as forming a separate layer in the overall program graph. Following the scheme described in [DWARF 4 Standard](http://dwarfstd.org/doc/DWARF4.pdf) (Appendix E), each distinct type is a vertex in that graph. A “signature” hash can be generated for the type and hash consing can once again be used in the compiler to avoid the generation of duplicate copies at source (\autoref{repo_debug_types}). In contrast, DWARF type sections work by having the compiler create a COMDAT group for each type, each of which is written to disk, and then relying on the linker's COMDAT handling to avoid the presence of multiple copies in the final binary.
+For example, consider a simple C program such as:
+
+```C
+struct common {
+    int a;
+    int b;
+};
+int f(struct common *p) {
+}
+int g(struct common *q) {
+}
+```
+This example can be represented in the repository in the form shown below:
+
+![Debug type representation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/debug_types.svg?sanitize=true)
+
 
 The debugger uses a table which connects addresses within an executable to the relevant fragments and therefore to the corresponding debugging metadata. This table may be stored within the executable, in an auxiliary file, or within the repository itself (where there is a record to bind an executable to the repository table in the same way that tickets bind a compilation to a collection of fragments).
 
