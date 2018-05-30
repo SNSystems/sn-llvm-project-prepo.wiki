@@ -33,7 +33,9 @@ int bar(void) {
     return foo() + g++;
 }
 ```
-For example, the simple C program snippet above defines three interconnected program fragments. Each is assigned a unique, globally visible, name: `foo` and `bar` have external linkage and the provided names can be used. `g` has internal linkage. The program can be represented in the repository as three connected fragments (\autoref{fragment_structure}).
+For example, the simple C program snippet above defines three interconnected program fragments. Each is assigned a unique, globally visible, name: `foo` and `bar` have external linkage and the provided names can be used. `g` has internal linkage. The program can be represented in the repository as three connected fragments:
+
+![Program Fragment Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/program_fragment_structure.svg?sanitize=true)
 
 
 
