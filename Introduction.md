@@ -1,6 +1,8 @@
+This page contains an early introdution to the Program Repository work. It contains an overview of the thinking behind and the structure of the repository.
+
 # Program Repository #
 
-This page describes a program repository which provides a common data store to record output from the compiler (the information that would traditionally be contained in an object or bytecode file) as well as a means by which other tools, such as debugger or profiler, can annotate the program or cache supplementary information. The repository may be queried and incrementally updated to enable:
+This document describes a program repository which provides a common data store to record output from the compiler (the information that would traditionally be contained in an object or bytecode file) as well as a means by which other tools, such as debugger or profiler, can annotate the program or cache supplementary information. The repository may be queried and incrementally updated to enable:
 
 - The compiler to avoid optimization and code-generation for functions and data that are unchanged between builds.
 - The linker to build an image from individual functions and data objects by following the edges that form the program graph.
@@ -39,7 +41,7 @@ For example, the simple C program snippet above defines three interconnected pro
 
 ### Conventional Compilation
 
-![Three phase compilation](./repo_background_3phase.svg)
+![Three phase compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase.svg)
 
 Multi-language/multi-target compilers such as LLVM and GCC usually employ a high-level structure that is broken into three phases of translation::
 
@@ -54,7 +56,7 @@ The entire TU passes through the optimization and back-end phases.
 
 ### Compiling with the Repository
 
-![Three phase compilation with Repository support](repo_background_3phase_repo.svg)
+![Three phase compilation with Repository support](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase_repo.svg)
 
 The program repository introduces a new pass immediately following (or within) the front-end of the compiler. This pass enables the compiler to avoid the code generation phases for those definitions for which a binary representation is already available, regardless of the TU for which this work was done. For best performance, this new pass should be placed as close as possible to the front-end of the compiler. This enables unnecessary IR &mdash; including unchanged objects or objects with vague linkage and for which a compiled instance already exists &mdash; to be removed as early as possible and thus avoid wasteful work in the later phases of the compiler.
 
@@ -83,7 +85,7 @@ To reduce the overhead of copying a potentially very large repository to multipl
 ## Linking ##
 ### Conventional Linking ###
 
-![Traditional three-stage static linker](repo_background_3stage_ld.svg)
+![Traditional three-stage static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3stage_ld.svg)
 
 The purpose of the static linker is to gather together the collection of separately compiled object files and convert them to the final image for execution. The operation is carried out in three broad phases:
 
@@ -96,7 +98,7 @@ The purpose of the static linker is to gather together the collection of separat
 
 ### Linking from the Repository ###
 
-![Program repository based static linker](repo_background_repo_ld.svg)
+![Program repository based static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_repo_ld.svg)
 
 Linking from the program repository is fundamentally similar to linking from a collection of discrete object files. There are, however, some advantages:
 
