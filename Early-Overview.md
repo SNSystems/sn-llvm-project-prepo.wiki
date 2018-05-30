@@ -70,7 +70,7 @@ Multi-language/multi-target compilers such as LLVM and GCC usually employ a high
 - **Optimizer**: A series of optimization passes are carried out; each consumes, modifies, then produces IR.
 - **Back-end**: Target-dependent operations such as instruction selection, register allocation, and scheduling are carried out. The resulting binary is then written to an output object file suitable for linking.
 
-The entire TU passes through the optimization and back-end phases.
+The entire translation unit passes through the optimization and back-end phases.
 
 
 
@@ -79,7 +79,7 @@ The entire TU passes through the optimization and back-end phases.
 
 ![Three phase compilation with Repository support](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase_repo.svg?sanitize=true)
 
-The program repository introduces a new pass immediately following (or within) the front-end of the compiler. This pass enables the compiler to avoid the code generation phases for those definitions for which a binary representation is already available, regardless of the TU for which this work was done. For best performance, this new pass should be placed as close as possible to the front-end of the compiler. This enables unnecessary IR &mdash; including unchanged objects or objects with vague linkage and for which a compiled instance already exists &mdash; to be removed as early as possible and thus avoid wasteful work in the later phases of the compiler.
+The program repository introduces a new pass immediately following (or within) the front-end of the compiler. This pass enables the compiler to avoid the code generation phases for those definitions for which a binary representation is already available, regardless of the translation unit for which this work was done. For best performance, this new pass should be placed as close as possible to the front-end of the compiler. This enables unnecessary IR &mdash; including unchanged objects or objects with vague linkage and for which a compiled instance already exists &mdash; to be removed as early as possible and thus avoid wasteful work in the later phases of the compiler.
 
 *Hash-consing* is a technique which allows the construction of a new immutable object to be avoided when an equivalent is already available; a unique hash digest identifies the object. Here the strategy is used to memoize an immutable copy of the binary representation of a source code definition in the repository. This enables objects with matching source code to be identified and redundant copies eliminated; the overhead of entries requiring vague linkage is then largely eliminated.
 
