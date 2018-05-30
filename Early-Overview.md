@@ -1,5 +1,24 @@
 This page contains an early overview of the Program Repository work. It contains an overview of the thinking behind and the structure of the repository.
 
+# Table of Contents
+
+<!-- toc -->
+
+- [Program Repository](#program-repository)
+    * [Program Fragments](#program-fragments)
+    * [Compiling](#compiling)
+        + [Conventional Compilation](#conventional-compilation)
+        + [Compiling with the Repository](#compiling-with-the-repository)
+        + [Distributed Compilation with the Repository](#distributed-compilation-with-the-repository)
+    * [Linking](#linking)
+        + [Conventional Linking](#conventional-linking)
+        + [Linking from the Repository](#linking-from-the-repository)
+        + [Debugging](#debugging)
+    + [Repository Compaction](#repository-compaction)
+  * [Summary and Future Work](#summary-and-future-work)
+
+<!-- tocstop -->
+
 # Program Repository #
 
 This document describes a program repository which provides a common data store to record output from the compiler (the information that would traditionally be contained in an object or bytecode file) as well as a means by which other tools, such as debugger or profiler, can annotate the program or cache supplementary information. The repository may be queried and incrementally updated to enable:
@@ -135,13 +154,13 @@ Note that it is possible for a static linker which consumes data from a program 
 
 
 
-### Repository Compaction ###
+## Repository Compaction ##
 
 Wasted space in the repository is recovered by compaction performed during idle periods or when explicitly requested by the user. The compaction process starts by examining each of the ticket and linked binaries referenced by the repository: the referenced fragments and types are traced from these roots; any transitively unreachable items are removed.
 
 
 
-# Summary and Future Work #
+## Summary and Future Work ##
 
 An alternative method for recording the output from a static compilation which can maximize reuse and minimize redundant code-generation and copying by the toolchain has been presented. Data showing the cost of duplicate code generation in real-world source bases in terms of both the quantity of unnecessary data as well as an example of the increased compilation time that can result from excess generation of vague-linkage objects.
 
