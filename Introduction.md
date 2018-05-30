@@ -1,4 +1,4 @@
-This page contains an early introdution to the Program Repository work. It contains an overview of the thinking behind and the structure of the repository.
+This page contains an early introduction to the Program Repository work. It contains an overview of the thinking behind and the structure of the repository.
 
 # Program Repository #
 
@@ -19,9 +19,9 @@ Important design constraints for the repository are:
 
 ## Program Fragments ##
 
-A program fragment (or simply *fragment*) is the basic unit from which programs are composed; it is a single, self contained, vertex in the digraph that forms the program. In C++, this is equivalent to an individual definition: a single free, member, or template function or data object with static or thread storage duration. A fragment is made up of a collection of *sections* where each section holds a specific type of data or metadata. Metadata necessary for language support (such as exception handling or virtual method tables as well as for debugging or incremental linking), or dynamically-captured data (such as profiling or coverage information) are bundled in the fragment along with native code and/or bytecode. This logical association with the originating source code definition is explicitly preserved.
+A program fragment (or simply *fragment*) is the basic unit from which programs are composed; it is a single, self contained, vertex in the digraph that forms the program. In C++, this is equivalent to an individual definition: a single free, member, or template function or data object with static or thread storage duration. A fragment is made up of a collection of *sections* where each section holds a specific type of data or metadata. Metadata necessary for language support (such as exception handling or virtual method tables as well as for debugging or incremental linking), or dynamically captured data (such as profiling or coverage information) are bundled in the fragment along with native code and/or bytecode. This logical association with the originating source code definition is explicitly preserved.
 
-Associated with each section are two vectors: the internal and external *fixups* which fulfill the role of relocations in conventional object files. External fixups reference other fragments by name and form the edges in the program graph (fragments being the vertices) whereas the internal fixups define connections between the contents of the fragment's sections.
+Two vectors are associated with each section: the internal and external *fixups* which fulfill the role of relocations in conventional object files. External fixups reference other fragments by name and form the edges in the program graph (fragments being the vertices) whereas the internal fixups define connections between the contents of the fragment's sections.
 
 ```C
 int foo(void) {
@@ -30,7 +30,7 @@ int foo(void) {
 }
 static int g = 31; 
 int bar(void) {
-    return foo () + g++;
+    return foo() + g++;
 }
 ```
 For example, the simple C program snippet above defines three interconnected program fragments. Each is assigned a unique, globally visible, name: `foo` and `bar` have external linkage and the provided names can be used. `g` has internal linkage. The program can be represented in the repository as three connected fragments (\autoref{fragment_structure}).
@@ -43,7 +43,7 @@ For example, the simple C program snippet above defines three interconnected pro
 
 ![Three phase compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase.svg?sanitize=true)
 
-Multi-language/multi-target compilers such as LLVM and GCC usually employ a high-level structure that is broken into three phases of translation::
+Multi-language/multi-target compilers such as LLVM and GCC usually employ a high-level structure that is broken into three phases of translation:
 
 - **Front-end**: Lexical analysis and parsing results in the generation of an AST which is lowered to an IR which is suitable for consumption by subsequent phases
 - **Optimizer**: A series of optimization passes are carried out; each consumes, modifies, then produces IR.
@@ -60,14 +60,14 @@ The entire TU passes through the optimization and back-end phases.
 
 The program repository introduces a new pass immediately following (or within) the front-end of the compiler. This pass enables the compiler to avoid the code generation phases for those definitions for which a binary representation is already available, regardless of the TU for which this work was done. For best performance, this new pass should be placed as close as possible to the front-end of the compiler. This enables unnecessary IR &mdash; including unchanged objects or objects with vague linkage and for which a compiled instance already exists &mdash; to be removed as early as possible and thus avoid wasteful work in the later phases of the compiler.
 
-*Hash-consing* is a technique which allows the construction of a new immutable object to be avoided when an equivalent is already available \cite{Ershov:1958:PAO:368892.368907,goto74}; a unique hash digest identifies the object. Here the strategy is used to memoize an immutable copy of the binary representation of a source code definition in the repository. This enables objects with matching source code to be identified and redundant copies eliminated; the overhead of entries requiring vague linkage is then largely eliminated.
+*Hash-consing* is a technique which allows the construction of a new immutable object to be avoided when an equivalent is already available; a unique hash digest identifies the object. Here the strategy is used to memoize an immutable copy of the binary representation of a source code definition in the repository. This enables objects with matching source code to be identified and redundant copies eliminated; the overhead of entries requiring vague linkage is then largely eliminated.
 
 Inputs to the hash function must include all aspects of the source code definition and its environment that affect the final generated code including the compilation options, the type-graph for referenced types, inlining decisions, local ABI optimizations, and so on. Each hash is compared to those recorded in the repository. Where the hash is not found, the optimization and code emission phases of the compilation are continued and the resulting fragment recorded in the repository. Definitions whose name and body are unchanged between compilations or whose body matches an existing record in the repository do not pass through the latter two stages of the compiler. 
 
 The modification also affects the final stage of the compiler. Instead of writing a traditional object file, we associate the hash with a new fragment in the repository. Finally the compiler creates a small *ticket* file containing a UUID that corresponds to a key in a repository table whose value is a list of name/digest pairs for each entity produced by that compilation (regardless of whether new fragments were created or existing ones reused). The ticket file serves a number of purposes:
 
 - It enables traditional build tools which rely on object-file time stamps such as `make` to function without modification; the modification time of the ticket file may be used to detect updated compilations.
-- It is provided to the linker to define the name/fragment correspondence for a TU. This collection of tickets completes the definition of the edges in the program graph by establishing the fragments to which external fixups refer.
+- It is provided to the linker to define the name/fragment correspondence for a translation unit. This collection of tickets completes the definition of the edges in the program graph by establishing the fragments to which external fixups refer.
 - It acts as the root for the tracing process used when the repository is [compacted](#repository-compaction). Any ticket record that is contained in a repository for which the corresponding ticket file no longer exists (which includes those that have been replaced by a later compilation, in which case the UUID will not match) may be removed, along with any other transitively unreferenced objects.
 
 
@@ -78,7 +78,7 @@ The modification also affects the final stage of the compiler. Instead of writin
 
 As compilations proceed, the repository builds a unified view of the program which can be updated and inspected by the tools. Distribution of the compilations to remote agents potentially disrupt the construction of this whole-program view: unless the repository is available via a network-visible server, no single build machine can have a view of the entire build. Compared to a traditional distributed build, to maximize the benefits when the build is distributed to multiple hosts, some changes are needed to the distribution model (\autoref{distributed_repo_process}). 
 
-To reduce the overhead of copying a potentially very large repository to multiple remote build agents before the build can begin, a *strip* phase extracts the fragment digests to produce a minimal repository which lacks the actual fragment content. is then pushed to each remote agent. The remote compilations then add fragments (with their digests) for new or modified functions to their local repository. Once the remote operations are complete, these remote repositories are pulled from the agents and a *merge* operation is carried out. This updates the original repository with the results of the remote compilations to produce the final repository. The remote repositories may each contain a copy of vague-linkage object: these unneeded duplicates are eliminated by the merge process.
+To reduce the overhead of copying a potentially very large repository to multiple remote build agents before the build can begin, a *strip* phase extracts the fragment digests to produce a minimal repository which lacks the actual fragment content. This is then pushed to each remote agent. The remote compilations then add fragments (with their digests) for new or modified functions to their local repository. Once the remote operations are complete, these remote repositories are pulled from the agents and a *merge* operation is carried out. This updates the original repository with the results of the remote compilations to produce the final repository. The remote repositories may each contain a copy of vague-linkage object: these unneeded duplicates are eliminated by the merge process.
 
 
 
@@ -102,8 +102,8 @@ The purpose of the static linker is to gather together the collection of separat
 
 Linking from the program repository is fundamentally similar to linking from a collection of discrete object files. There are, however, some advantages:
 
-- The connections between each of the fragments are now defined explicitly by the program graph. The scan phase must now simply gather the collection of fragments that are eligible for inclusion in the link (\autoref{linker_stages_repo}). 
-- The fragments represent a smaller \enquote{atomic unit} than a traditional object file section: the linker operates at the level of individual functions and data objects. This is particularly useful when performing an incremental link because only those functions and data objects that have actually been changed since the previous link need to be considered.
+- The connections between each of the fragments are now defined explicitly by the program graph. The scan phase must now simply gather the collection of fragments that are eligible for inclusion in the link.
+- The fragments represent a smaller “atomic unit” than a traditional object file section: the linker operates at the level of individual functions and data objects. This is particularly useful when performing an incremental link because only those functions and data objects that have actually been changed since the previous link need to be considered.
 - The linker does not need to consider fragment sections that are not required in the final image. Debugging metadata, for example, can remain in the repository; there is no need for it to be copied since the debugger can access it directly.
 
 The linker begins by enumerating the collection of ticket files on the command line; the \ac{uuid} contained within each ticket maps to the set of fragments that were produced by that compilation (including those items with vague linkage). This defines the collection of fragments that are eligible for inclusion in the link. 
@@ -124,7 +124,7 @@ A debuggable executable image contains references to the originating repository:
 
 \input{figures/repo_debug_types.tex}
 
-Some of this data, such as line-number or call-frame information, is clearly associated with particular function, and thus may be stored as a metadata section within the relevant fragment. However, the type entries does not usually belong to a specific function: the type graph can be viewed as forming a separate layer in the overall program graph. Following the scheme described in \cite[Appendix E]{dwarf4}, each distinct type is a vertex in that graph. A \enquote{signature} hash can be generated for the type and hash consing can once again be used in the compiler to avoid the generation of duplicate copies at source (\autoref{repo_debug_types}). In contrast, DWARF type sections work by having the compiler create a COMDAT group for each type, each of which is written to disk, and then relying on the linker's COMDAT handling to avoid the presence of multiple copies in the final binary.
+Some of this data, such as line-number or call-frame information, is clearly associated with particular function, and thus may be stored as a metadata section within the relevant fragment. However, the type entries does not usually belong to a specific function: the type graph can be viewed as forming a separate layer in the overall program graph. Following the scheme described in [DWARF 4 Standard](http://dwarfstd.org/doc/DWARF4.pdf) (Appendix E), each distinct type is a vertex in that graph. A “signature” hash can be generated for the type and hash consing can once again be used in the compiler to avoid the generation of duplicate copies at source (\autoref{repo_debug_types}). In contrast, DWARF type sections work by having the compiler create a COMDAT group for each type, each of which is written to disk, and then relying on the linker's COMDAT handling to avoid the presence of multiple copies in the final binary.
 
 The debugger uses a table which connects addresses within an executable to the relevant fragments and therefore to the corresponding debugging metadata. This table may be stored within the executable, in an auxiliary file, or within the repository itself (where there is a record to bind an executable to the repository table in the same way that tickets bind a compilation to a collection of fragments).
 
@@ -147,7 +147,7 @@ Although making statements about the effect of an optimization before it has bee
 
 - Fast hashing of the compiler IR with very low probability of collision.
 - Fast repository search for a hash digest.
-- Significant duplication between TUs or a small volume of change between each compilation.
+- Significant duplication between translation units or a small volume of change between each compilation.
 - Low impact compaction to prevent the repository from growing uncontrollably.
 
 Further work will focus on addressing these concerns and constructing a prototype implementation based on LLVM.
