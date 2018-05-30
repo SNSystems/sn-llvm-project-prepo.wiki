@@ -13,8 +13,8 @@ This page contains an early overview of the Program Repository work. It contains
     * [Linking](#linking)
         + [Conventional Linking](#conventional-linking)
         + [Linking from the Repository](#linking-from-the-repository)
-        + [Debugging](#debugging)
-    + [Repository Compaction](#repository-compaction)
+    * [Debugging](#debugging)
+    * [Repository Compaction](#repository-compaction)
   * [Summary and Future Work](#summary-and-future-work)
 
 <!-- tocstop -->
@@ -134,7 +134,7 @@ An initial batch link then begins the layout phase; this starts at the program e
 
 
 
-### Debugging ###
+## Debugging ##
 
 A debuggable executable image contains references to the originating repository: the debugger loads the debugging metadata directly from there. Debugging metadata includes:
 
