@@ -14,7 +14,7 @@ A new “-repo” object-file format has been added to the triple.
 ## New Tools
 ### repo2obj
 
-Found in https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj, this utility creates an ELF object file from a repository given the pstore database path and a ticket file representing an individual compilation.
+[This utility](https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj) creates an ELF object file from a repository given the pstore database path and a ticket file representing an individual compilation.
 
 ### pstore
 
