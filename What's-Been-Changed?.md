@@ -18,4 +18,4 @@ Found in https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj, thi
 
 ### pstore
 
-The family of pstore tools includes `pstore-dump` which can be used to inspect the database contents.
+The family of pstore tools includes [pstore-dump](https://github.com/SNSystems/pstore/tree/master/tools/dump) which can be used to inspect the database contents.
