@@ -10,3 +10,12 @@ There are two new optimization passes:
 ### New MC Object Format
 
 A new “-repo” object-file format has been added to the triple.
+
+## New Tools
+### repo2obj
+
+Found in https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj, this utility creates an ELF object file from a repository given the pstore database path and a ticket file representing an individual compilation.
+
+### pstore
+
+The family of pstore tools includes `pstore-dump` which can be used to inspect the database contents.
