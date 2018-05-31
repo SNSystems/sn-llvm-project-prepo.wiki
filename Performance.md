@@ -8,7 +8,7 @@ Linking was disabled for the purposes of these timings.
 
 ### Debug
 
-[Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/performance/debug.svg?sanitize=true)
+![Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/performance/debug.svg?sanitize=true)
 
 Compiler switches: `-O0 -DNDEBUG`
 
@@ -22,7 +22,7 @@ Compiler switches: `-O0 -DNDEBUG`
 
 ### Release
 
-[Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/performance/release.svg?sanitize=true)
+![Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/performance/release.svg?sanitize=true)
 
 Compiler switches: `-O3`
 
