@@ -18,12 +18,27 @@
         <font-face-name name="Helvetica"/>
       </font-face-src>
     </font-face>
-    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-3 -3 7 6" markerWidth="7" markerHeight="6" color="black">
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -3 7 6" markerWidth="7" markerHeight="6" color="black">
+      <g>
+        <path d="M 4.8 0 L 0 -1.8 L 0 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-3 -3 7 6" markerWidth="7" markerHeight="6" color="#5e5e5e">
       <g>
         <path d="M 3 0 L -1.8 -1.8 L 0 0 L 0 0 L -1.8 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
       </g>
     </marker>
-    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker_2" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-4 -3 7 6" markerWidth="7" markerHeight="6" color="black">
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker_2" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-3 -3 7 6" markerWidth="7" markerHeight="6" color="#929292">
+      <g>
+        <path d="M 3 0 L -1.8 -1.8 L 0 0 L 0 0 L -1.8 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker_3" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-3 -3 7 6" markerWidth="7" markerHeight="6" color="black">
+      <g>
+        <path d="M 3 0 L -1.8 -1.8 L 0 0 L 0 0 L -1.8 1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="SharpArrow_Marker_4" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-4 -3 7 6" markerWidth="7" markerHeight="6" color="black">
       <g>
         <path d="M -3 0 L 1.8 1.8 L 0 0 L 0 0 L 1.8 -1.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
       </g>
@@ -45,7 +60,7 @@
     </font-face>
   </defs>
   <metadata> Produced by OmniGraffle 7.7.1 
-    <dc:date>2018-05-31 11:21:19 +0000</dc:date>
+    <dc:date>2018-05-31 11:38:34 +0000</dc:date>
   </metadata>
   <g id="Canvas_3" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
     <title>distributed</title>
@@ -116,16 +131,16 @@
         </text>
       </g>
       <g id="Line_124">
-        <line x1="221.28207" y1="60.768276" x2="264.31862" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="221.28207" y1="60.768276" x2="260.71862" y2="60.768276" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_123">
-        <line x1="221.28207" y1="195.48976" x2="264.31862" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="221.28207" y1="195.48976" x2="260.71862" y2="195.48976" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_122">
-        <line x1="332.88207" y1="60.768276" x2="375.9186" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="332.88207" y1="60.768276" x2="375.9186" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_121">
-        <line x1="332.88207" y1="195.48976" x2="375.9186" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="332.88207" y1="195.48976" x2="375.9186" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Graphic_120">
         <path d="M 630.42414 45.37517 L 665.6876 45.37517 C 672.315 45.37517 677.6876 50.747755 677.6876 57.37517 L 677.6876 64.16138 C 677.6876 70.7888 672.315 76.16138 665.6876 76.16138 L 630.42414 76.16138 C 623.7967 76.16138 618.42414 70.7888 618.42414 64.16138 L 618.42414 57.37517 C 618.42414 50.747755 623.7967 45.37517 630.42414 45.37517 Z" fill="#4e8f00"/>
@@ -160,13 +175,13 @@
         </text>
       </g>
       <g id="Line_116">
-        <line x1="566.0876" y1="60.768276" x2="609.12414" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="566.0876" y1="60.768276" x2="605.52414" y2="60.768276" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_115">
-        <line x1="566.0876" y1="195.48976" x2="609.12414" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="566.0876" y1="195.48976" x2="605.52414" y2="195.48976" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_114">
-        <path d="M 669.97866 75.37139 C 710.90185 102.80122 800.2781 163.5264 861.1726 210.88286 C 873.8537 220.74477 884.3687 229.30288 893.0848 236.7239" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 669.97866 75.37139 C 710.90185 102.80122 800.2781 163.5264 861.1726 210.88286 C 873.8537 220.74477 884.3687 229.30288 893.0848 236.7239" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Graphic_113">
         <rect x="160.6475" y="308.56386" width="69.268966" height="27.707586" fill="white"/>
@@ -176,16 +191,16 @@
         </text>
       </g>
       <g id="Line_112">
-        <line x1="118.91793" y1="297.63294" x2="152.6515" y2="317.66854" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="118.91793" y1="297.63294" x2="152.6515" y2="317.66854" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_103">
-        <line x1="229.91646" y1="322.41766" x2="267.95025" y2="322.41766" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="229.91646" y1="322.41766" x2="267.95025" y2="322.41766" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_102">
-        <line x1="454.4876" y1="60.768276" x2="497.52414" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="454.4876" y1="60.768276" x2="497.52414" y2="60.768276" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_101">
-        <line x1="454.4876" y1="195.48976" x2="497.52414" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="454.4876" y1="195.48976" x2="497.52414" y2="195.48976" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Group_92">
         <g id="Graphic_100">
@@ -248,7 +263,7 @@
         </g>
       </g>
       <g id="Line_82">
-        <line x1="435.2462" y1="128.12902" x2="619.20614" y2="128.12902" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="435.2462" y1="128.12902" x2="615.60614" y2="128.12902" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Graphic_81">
         <path d="M 174.01862 45.37517 L 209.28207 45.37517 C 215.90949 45.37517 221.28207 50.747755 221.28207 57.37517 L 221.28207 64.16138 C 221.28207 70.7888 215.90949 76.16138 209.28207 76.16138 L 174.01862 76.16138 C 167.3912 76.16138 162.01862 70.7888 162.01862 64.16138 L 162.01862 57.37517 C 162.01862 50.747755 167.3912 45.37517 174.01862 45.37517 Z" fill="#4e8f00"/>
@@ -267,10 +282,10 @@
         </text>
       </g>
       <g id="Line_79">
-        <line x1="419.8531" y1="83.92207" x2="419.8531" y2="102.0838" marker-end="url(#SharpArrow_Marker)" marker-start="url(#SharpArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="419.8531" y1="83.92207" x2="419.8531" y2="102.0838" marker-end="url(#SharpArrow_Marker_3)" marker-start="url(#SharpArrow_Marker_4)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_78">
-        <line x1="419.8531" y1="154.17423" x2="419.8531" y2="172.33596" marker-end="url(#SharpArrow_Marker)" marker-start="url(#SharpArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="419.8531" y1="154.17423" x2="419.8531" y2="172.33596" marker-end="url(#SharpArrow_Marker_3)" marker-start="url(#SharpArrow_Marker_4)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Graphic_77">
         <path d="M 257.91103 364.6538 L 572.5593 364.6538 C 579.1867 364.6538 584.5593 370.02638 584.5593 376.6538 L 584.5593 562 C 584.5593 568.6274 579.1867 574 572.5593 574 L 257.91103 574 C 251.28362 574 245.91103 568.6274 245.91103 562 L 245.91103 376.6538 C 245.91103 370.02638 251.28362 364.6538 257.91103 364.6538 Z" fill="#afdeff" fill-opacity=".5"/>
@@ -309,16 +324,16 @@
         </text>
       </g>
       <g id="Line_72">
-        <line x1="218.9731" y1="409.42207" x2="262.00966" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="218.9731" y1="409.42207" x2="258.40966" y2="409.42207" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_71">
-        <line x1="218.9731" y1="544.14355" x2="262.00966" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="218.9731" y1="544.14355" x2="258.40966" y2="544.14355" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_70">
-        <line x1="330.5731" y1="409.42207" x2="373.60966" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="330.5731" y1="409.42207" x2="373.60966" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_69">
-        <line x1="330.5731" y1="544.14355" x2="373.60966" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="330.5731" y1="544.14355" x2="373.60966" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Graphic_68">
         <path d="M 628.1152 394.02897 L 663.3786 394.02897 C 670.006 394.02897 675.3786 399.40155 675.3786 406.02897 L 675.3786 412.81517 C 675.3786 419.4426 670.006 424.81517 663.3786 424.81517 L 628.1152 424.81517 C 621.48776 424.81517 616.1152 419.4426 616.1152 412.81517 L 616.1152 406.02897 C 616.1152 399.40155 621.48776 394.02897 628.1152 394.02897 Z" fill="#4e8f00"/>
@@ -353,16 +368,16 @@
         </text>
       </g>
       <g id="Line_64">
-        <line x1="563.7786" y1="409.42207" x2="606.8152" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="563.7786" y1="409.42207" x2="603.2152" y2="409.42207" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_63">
-        <line x1="563.7786" y1="544.14355" x2="606.8152" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="563.7786" y1="544.14355" x2="603.2152" y2="544.14355" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_62">
-        <line x1="452.1786" y1="409.42207" x2="495.2152" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="452.1786" y1="409.42207" x2="495.2152" y2="409.42207" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_61">
-        <line x1="452.1786" y1="544.14355" x2="495.2152" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="452.1786" y1="544.14355" x2="495.2152" y2="544.14355" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Group_52">
         <g id="Graphic_60">
@@ -425,7 +440,7 @@
         </g>
       </g>
       <g id="Line_42">
-        <line x1="432.93724" y1="476.7534" x2="618.0517" y2="476.3997" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <line x1="432.93724" y1="476.7534" x2="614.4517" y2="476.4066" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Graphic_41">
         <path d="M 171.70966 394.02897 L 206.9731 394.02897 C 213.60052 394.02897 218.9731 399.40155 218.9731 406.02897 L 218.9731 412.81517 C 218.9731 419.4426 213.60052 424.81517 206.9731 424.81517 L 171.70966 424.81517 C 165.08224 424.81517 159.70966 419.4426 159.70966 412.81517 L 159.70966 406.02897 C 159.70966 399.40155 165.08224 394.02897 171.70966 394.02897 Z" fill="#4e8f00"/>
@@ -444,10 +459,10 @@
         </text>
       </g>
       <g id="Line_39">
-        <line x1="417.54414" y1="432.57586" x2="417.54414" y2="450.7376" marker-end="url(#SharpArrow_Marker)" marker-start="url(#SharpArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="417.54414" y1="432.57586" x2="417.54414" y2="450.7376" marker-end="url(#SharpArrow_Marker_3)" marker-start="url(#SharpArrow_Marker_4)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_38">
-        <line x1="417.54414" y1="502.828" x2="417.54414" y2="520.98976" marker-end="url(#SharpArrow_Marker)" marker-start="url(#SharpArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="417.54414" y1="502.828" x2="417.54414" y2="520.98976" marker-end="url(#SharpArrow_Marker_3)" marker-start="url(#SharpArrow_Marker_4)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Group_29">
         <g id="Graphic_37">
@@ -480,28 +495,28 @@
         </g>
       </g>
       <g id="Line_28">
-        <path d="M 665.2966 132.05563 C 673.8408 136.45667 684.1176 145.41874 693.2953 163.44937 C 709.0955 194.4905 715.9019 241.13968 718.1838 260.7925" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 665.2966 132.05563 C 673.8408 136.45667 684.1176 145.41874 693.2953 163.44937 C 709.0955 194.4905 715.9019 241.13968 718.1838 260.7925" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_27">
-        <line x1="118.91793" y1="281.73643" x2="675.2024" y2="283.86167" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="118.91793" y1="281.73643" x2="675.2024" y2="283.86167" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_26">
-        <line x1="753.7713" y1="283.8972" x2="771.5216" y2="283.7853" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="753.7713" y1="283.8972" x2="771.5216" y2="283.7853" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_25">
-        <path d="M 664.1421 468.82003 C 671.40955 462.50483 680.0293 451.092 688.46276 430.565 C 705.0312 390.2375 714.672 329.84377 717.905 306.9727" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 664.1421 468.82003 C 671.40955 462.50483 680.0293 451.092 688.46276 430.565 C 705.0312 390.2375 714.672 329.84377 717.905 306.9727" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_24">
-        <path d="M 677.6876 195.48976 C 677.6876 195.48976 748.7409 213.16362 821.5686 238.16158 C 849.9925 247.918 873.4701 256.9995 891.5327 264.44675" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 677.6876 195.48976 C 677.6876 195.48976 748.7409 213.16362 821.5686 238.16158 C 849.9925 247.918 873.4701 256.9995 891.5327 264.44675" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_23">
-        <path d="M 675.3786 409.42207 C 675.3786 409.42207 751.057 388.01213 824.5389 352.402 C 852.4383 338.88164 875.0399 325.72817 892.3449 314.612" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 675.3786 409.42207 C 675.3786 409.42207 751.057 388.01213 824.5389 352.402 C 852.4383 338.88164 875.0399 325.72817 892.3449 314.612" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_22">
-        <path d="M 666.75515 529.23203 C 702.1598 503.7622 775.6956 449.39367 835.43 395.56828 C 860.5389 372.94314 879.5884 353.67666 893.9336 337.83662" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M 666.75515 529.23203 C 702.1598 503.7622 775.6956 449.39367 835.43 395.56828 C 860.5389 372.94314 879.5884 353.67666 893.9336 337.83662" marker-end="url(#SharpArrow_Marker_2)" stroke="#929292" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_21">
-        <line x1="842.3938" y1="283.72666" x2="890.8179" y2="283.72666" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="842.3938" y1="283.72666" x2="890.8179" y2="283.72666" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Graphic_20">
         <path d="M 1005.2462 269.1032 L 1040.5097 269.1032 C 1047.1371 269.1032 1052.5097 274.4758 1052.5097 281.1032 L 1052.5097 287.88942 C 1052.5097 294.51684 1047.1371 299.88942 1040.5097 299.88942 L 1005.2462 299.88942 C 998.6188 299.88942 993.2462 294.51684 993.2462 287.88942 L 993.2462 281.1032 C 993.2462 274.4758 998.6188 269.1032 1005.2462 269.1032 Z" fill="#4e8f00"/>
@@ -511,13 +526,13 @@
         </text>
       </g>
       <g id="Line_19">
-        <line x1="969.3869" y1="284.18238" x2="983.947" y2="284.37396" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <line x1="969.3869" y1="284.18238" x2="983.947" y2="284.37396" marker-end="url(#SharpArrow_Marker)" stroke="#5e5e5e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
       </g>
       <g id="Line_18">
-        <path d="M 299.28616 305.67245 C 310.11553 279.21142 332.98263 226.67723 358.86925 187.14036 C 373.8722 164.2262 386.95246 150.1634 397.1108 141.55344" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <path d="M 299.28616 305.67245 C 310.11553 279.21142 332.98263 226.67723 358.86925 187.14036 C 372.56743 166.21899 384.6628 152.67635 394.3948 143.92575" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Line_17">
-        <path d="M 303.00915 339.16286 C 314.9755 358.0219 335.9709 389.7368 358.86925 418.0369 C 373.27703 435.8435 385.6796 448.88885 395.3212 458.0981" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+        <path d="M 303.00915 339.16286 C 314.9755 358.0219 335.9709 389.7368 358.86925 418.0369 C 372.01958 434.2894 383.4994 446.5755 392.73414 455.59856" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
       </g>
       <g id="Graphic_16">
         <rect x="684.5024" y="270.0434" width="69.268966" height="27.707586" fill="white"/>
@@ -584,7 +599,7 @@
         </text>
       </g>
       <g id="Graphic_132">
-        <text transform="translate(313.03646 301.59848)" fill="#ff2f92">
+        <text transform="translate(313.03646 303.57868)" fill="#ff2f92">
           <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="#ff2f92" x=".8025822" y="14">Stripped DB </tspan>
           <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="#ff2f92" x="3.533539" y="31">(Keys only)</tspan>
         </text>
@@ -662,7 +677,7 @@
           </text>
         </g>
         <g id="Line_152">
-          <line x1="903.9662" y1="99.89241" x2="927.7133" y2="99.89241" marker-end="url(#SharpArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
+          <line x1="892" y1="99.89241" x2="924.1133" y2="99.89241" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.0,8.0" stroke-width="2"/>
         </g>
         <g id="Graphic_151">
           <text transform="translate(945.1248 91.43931)" fill="black">

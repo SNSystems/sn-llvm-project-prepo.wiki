@@ -97,7 +97,7 @@ The modification also affects the final stage of the compiler. Instead of writin
 
 As compilations proceed, the repository builds a unified view of the program which can be updated and inspected by the tools. Distribution of the compilations to remote agents potentially disrupt the construction of this whole-program view: unless the repository is available via a network-visible server, no single build machine can have a view of the entire build. Compared to a traditional distributed build, to maximize the benefits when the build is distributed to multiple hosts, some changes are needed to the distribution model.
 
-![Distributed Compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/distribution.svg)
+![Distributed Compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/distribution.svg?sanitize=true)
 
 To reduce the overhead of copying a potentially very large repository to multiple remote build agents before the build can begin, a *strip* phase extracts the fragment and ticket digests to produce a minimal repository which lacks the associated content. This is then pushed to each remote agent. The remote compilations then add fragments (with their digests) for new or modified functions to their local repository as usual. Once the remote operations are complete, these remote repositories are pulled from the agents and a *merge* operation is carried out. This updates the original repository with the results of the remote compilations to produce the final repository. The remote repositories may each contain a copy of vague-linkage objects: these unneeded duplicates are eliminated by the merge process.
 
