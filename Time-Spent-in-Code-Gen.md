@@ -7,7 +7,7 @@ The data in these charts was produced by capturing the output of the "-ftime-rep
 ### LLVM
 ![LLVM](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/time-report/llvm37.svg?sanitize=true)
 
-Median time in back-end:
+Median percentage time in back-end:
 
 | Debug | Release |
 | ---: | ---: |
@@ -16,7 +16,7 @@ Median time in back-end:
 ### Chrome
 ![Chrome](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/time-report/chrome.svg?sanitize=true)
 
-Median time in back-end:
+Median percentage time in back-end:
 
 | Debug | Release |
 | ---: | ---: |
