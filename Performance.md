@@ -1,5 +1,7 @@
 # Compile Timings
 
+This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, but we're not yet quite at the stage where Chome or LLVM itself (the code-bases used for the [performance analysis](wiki/Performance) are viable test sources.
+
 ## pstore compilation
 
 [pstore](https://github.com/SNSystems/pstore) (commit: `85bc3733bc3959046bbf4a87814b869aca2b04ec`)
