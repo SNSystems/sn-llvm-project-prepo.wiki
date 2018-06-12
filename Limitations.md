@@ -1,5 +1,6 @@
 ## Missing features
 
+- Support for IR `alias` and `ifunc`.
 - Exception handling
 - Debugging information
 - Linker support!
