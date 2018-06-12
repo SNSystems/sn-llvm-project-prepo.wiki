@@ -1,6 +1,6 @@
 # Compile Timings
 
-This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, but we're not yet quite at the stage where Chome or LLVM itself (the code-bases used for the [performance analysis](Performance) are viable test sources.
+This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, but we're not yet quite at the stage where Chome or LLVM itself (the code-bases used for the ["time spent in code gen" analysis](Time-Spent-in-Code-Gen) are viable test sources.
 
 ## pstore compilation
 
