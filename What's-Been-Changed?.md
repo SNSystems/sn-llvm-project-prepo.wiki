@@ -1,6 +1,8 @@
 Note that this page isn't intended to include an exhaustive list of changes (that's what `diff` is for, after all) but instead to summarize the more significant modifications.
 
-## [Clang Changes](https://github.com/SNSystems/clang-prepo)
+## Clang Changes
+
+(These changes refer to the [clang-prepo](https://github.com/SNSystems/clang-prepo) repository.)
 
 - Constructor aliases are disabled to work-around the lack of support for IR aliases.
 - When “-repo” output is enabled, the data layout string changes to "-m:-r"
