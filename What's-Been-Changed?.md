@@ -1,6 +1,11 @@
 Note that this page isn't intended to include an exhaustive list of changes (that's what `diff` is for, after all) but instead to summarize the more significant modifications.
 
-## Clang Changes
+## [Clang Changes](https://github.com/SNSystems/clang-prepo)
+
+- Constructor aliases are disabled to work-around the lack of support for IR aliases.
+- When “-repo” output is enabled, the data layout string changes to "-m:-r"
+- The representation of CFString constants needs to be finalized. At the moment, they result in a fatal error.
+
 ## LLVM Changes
 ### New Optimization Passes
 
