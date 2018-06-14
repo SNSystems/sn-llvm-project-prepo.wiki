@@ -16,7 +16,7 @@ The function hash calculation needs to consider the following:
 - Whether the function takes a variable number of arguments.
 - The calling convention. Calling conventions may differ in where parameters, return values and return addresses are placed (in registers, on the call stack, a mix of both, or in other memory structures). If the function has input parameters, and the function return type is not void, then the calling conventions need to be considered.
 - The function return type.
-- The type and value of formal arguments. __FIXME__
+- The type and number of formal arguments.
 - The function body. We do a control-flow-graph ordered walk since the actual ordering of the basic blocks in the linked list is immaterial. Our walk starts at the entry block for the function, then visits the next block from each terminator in order; as an artefact, this also means that unreachable blocks are ignored. When hashing each instruction, the opcode, return type, operand types, operand values, and any other factors affecting the operation must be considered.
 
 The function name doesn’t need to be considered in the hash calculation. 
