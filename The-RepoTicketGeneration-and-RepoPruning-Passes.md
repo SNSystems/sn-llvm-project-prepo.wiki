@@ -1,0 +1,119 @@
+Two passes — called RepoTicketGeneration and RepoPruning — are added to the LLVM pass pipeline. They enable the compiler to avoid the code generation phases for functions and global variables whose definitions already have binary representations in the repository. These new passes belong to the ModulePass class and are placed as early as possible in the pass pipeline, and thus avoid wasteful work in the later phases of the compiler.
+
+
+## The RepoTicketGeneration Pass
+
+This pass loops over all of the functions and variables in the input module. If the function or variable is defined in the input module and will be emitted to the output file, a cryptographic hash digest is calculated to identify it. The digest is attached to the function or variable as TicketNode metadata, which includes the digest, linkage type and pruned status. The `pruned` field will be used by the RepoPruning pass and will be set to `true` when the function or variable is pruned. 
+
+The hash calculation for functions and variables must consider all aspects of the IR definition and its environment that affects the final generated code. The environment includes the target triple, the data layout for the module’s target platform, and the collection of enabled LLVM passes.
+
+### Hash Calculation
+#### Functions
+
+The function hash calculation needs to consider the following:
+
+- The function attributes (including those for its return type and formal arguments).
+- Whether the function takes a variable number of arguments.
+- The calling convention. Calling conventions may differ in where parameters, return values and return addresses are placed (in registers, on the call stack, a mix of both, or in other memory structures). If the function has input parameters, and the function return type is not void, then the calling conventions need to be considered.
+- The function return type.
+- The type and value of formal arguments. __FIXME__
+- The function body. We do a control-flow-graph ordered walk since the actual ordering of the basic blocks in the linked list is immaterial. Our walk starts at the entry block for the function, then visits the next block from each terminator in order; as an artefact, this also means that unreachable blocks are ignored. When hashing each instruction, the opcode, return type, operand types, operand values, and any other factors affecting the operation must be considered.
+
+The function name doesn’t need to be considered in the hash calculation. 
+
+#### Global Variables
+
+The global variable hash calculation needs to consider the following:
+
+- The variable type.
+- Whether the variable is a constant.
+- The thread local mode.
+- The alignment.
+- The unnamed address type. __FIXME__
+- The initial value (if present) or the the default initializer.
+
+
+### Dependents
+
+A global object (GO) is either a function or a global variable. A GO’s hash transitively includes the hashes of the set of global object on which it depends. For example, if a function `foo()` calls `bar()`,  `foo()` will depend on `bar()`. When `bar()` is modified, `foo()`’s hash needs to change if `bar()` is potentially inlined.
+
+For example, if there are two files (`a.c` and `b.c`):
+
+a.c:
+
+```extern int quz();
+extern int a;
+static int a_foo () {
+    return quz() + a;
+}
+int a_bar () {
+    return a_foo();
+}
+```
+
+b.c:
+
+```extern int quz();
+extern int a;
+static int b_foo () {
+    return quz() + a;
+}
+int b_bar () {
+    return b_foo();
+}
+```
+
+The functions `a_foo()` and `b_foo()` have references to the same fragment in the repository since they have the same hash. Comparing the definitions of `a_bar()` and `b_bar()`, the only difference is the call: the callee’s name is different. If we only accumulate the hash of the dependents, the `a_bar()` and `b_bar()` hashes will match, incorrectly identifying them as having the same body. The `a_bar()` fragment has an external fixup to `a_foo` (a symbol defined with internal linkage by the ticket corresponding to the `a.c` file). The `b_bar()` fragment also has an external fixup to `b_foo` (a symbol defined with internal linkage by the `b.c.` ticket). The names of the GO’s dependents must also be accumulated in the GO’s hash. 
+
+
+## The RepoPruning Pass
+
+The RepoPruning pass removes unchanged GOs whose definitions already have binary representations in the repository. If a GO is pruned, it is changed from a definition to a declaration to avoid the later phases of the compiling process. At the same time, TicketNode metadata is added for all of the fragment's dependents. 
+
+The following example explains the GO’s dependent list.
+
+test.ll:
+
+```
+target triple = "x86_64-pc-linux-gnu"
+
+@.input_str = private unnamed_addr constant [7 x i8] c"hello\0A\00", align 1
+
+declare i32 @printf(i8* nocapture readonly, ...)
+
+define void @test() align 2 {
+entry:
+  %call = call i32 (i8*, ...) @printf(i8* getelementptr inbounds ([7 x i8], [7 x i8]* @.input_str, i32 0, i32 0))
+  ret void
+}
+```
+
+Optimised IR can be generated using the following command: 
+
+```
+$ rm clang.db
+$ opt -O3 -S test.ll -mtriple x64_64-pc-linux-gnu-repo -o test.opt.ll
+```
+
+The RepoTicketGeneration pass creates the TicketNode metadata for each GO. The optimised IR code is given below:
+
+```
+target triple = "x64_64-pc-linux-gnu-repo"
+
+@str = private unnamed_addr constant [6 x i8] c"hello\00"
+
+define void @test() local_unnamed_addr align 2 !repo_ticket !0 {
+entry:
+  %puts = tail call i32 @puts(i8* getelementptr inbounds ([6 x i8], [6 x i8]* @str, i64 0, i64 0))
+  ret void
+}
+
+declare i32 @puts(i8* nocapture readonly) local_unnamed_addr
+
+!repo.tickets = !{!0, !1}
+
+!0 = !TicketNode(name: "test", digest: [16 x i8] c"l1uX\9Fr\90o\B4\D8\F9\184\A3\9E\AA", linkage: external, pruned: false)
+!1 = !TicketNode(name: ".input_str", digest: [16 x i8] c"\B4\82v\D2\94k\8A5\A9\BD\E4P\DB\EB\BA\D4", linkage: private, pruned: false)
+```
+
+The `test()` function’s fragment has an external fixup to a symbol `str` which is a global variable generated by the optimizer. This new global variable doesn’t have TicketNode metadata since this is opimization occurs after the RepoTicketGeneration pass. The MC-repo backend will create a ticket member for the symbol `str`, save it to the repository, and add it to the fragment's dependents. When the function `test` is pruned, the TicketNode metadata must include `test()` itself and its dependent symbol `str`.
