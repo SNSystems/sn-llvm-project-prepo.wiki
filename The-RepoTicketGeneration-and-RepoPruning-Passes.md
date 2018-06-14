@@ -29,7 +29,7 @@ The global variable hash calculation needs to consider the following:
 - Whether the variable is a constant.
 - The thread local mode.
 - The alignment.
-- The unnamed address type. __FIXME__
+- The GlobalVariable::UnnamedAddr type.
 - The initial value (if present) or the the default initializer.
 
 
