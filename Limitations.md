@@ -15,4 +15,4 @@ The program repository design deliberately doesn't attempt to reproduce all of t
 
 - No custom-named sections, e.g. `__attribute__((section("name")))`
 - No weak symbols, e.g. `__attribute__(weak)`
-- No custom static constructor/destructor ordering, e.g. `__attribute__(init_priority(x));
+- No custom static constructor/destructor ordering, e.g. `__attribute__(init_priority(x));`
