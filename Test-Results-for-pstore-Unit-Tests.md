@@ -1,8 +1,8 @@
 Test the llvm-prepo toolchain using the pstore unit tests. The work invokes:
 
 1. Build llvm-repo/clang-repo toolchain with Debug configuration.
-   [llvm-prepo](https://github.com/SNSystems/llvm-prepo) (commit: ``)
-   [pstore](https://github.com/SNSystems/pstore) (commit: `606058c761646b8c38388a8fa6bb7503198300e7`)
+   1. [llvm-prepo](https://github.com/SNSystems/llvm-prepo)(commit: `547050a5f2a54469de5bbddcc8215001c17d0ca0`)
+   2. [pstore](https://github.com/SNSystems/pstore) (commit: `606058c761646b8c38388a8fa6bb7503198300e7`)
 2. For each pstore unit test target except pstore-broker-unit-tests:
     1. Compile the pstore unit tests targeting the program repository using the above compiler. 
     1. Convert the Repo ticket files to ELF object files using [repo2obj](https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj).
