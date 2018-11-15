@@ -7,6 +7,8 @@ The following charts show the number of duplicated COMDAT instances found in the
 | Chromium | 577397 | 576223 | 99.80 |
 | Clang+LLVM 3.7 | 52554 | 51766 | 98.50 |
 
+In the charts below, each point represents a COMDAT group. The position on the x-axis is the number of bytes in the largest instance (this is a very rough approximation of the time taken to produce the group). The y-axis position is given by the number of instances of this group that were encountered in the object files. In an ideal system, each group should be generated only once (any further instances represent time wasted by the compiler since they will be discarded by the linker). The further to the top-right corner of the chart, the greater the likely impact on the build time.
+
 ### LLVM
 ![LLVM](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/comdat/llvm.svg?sanitize=true)
 
