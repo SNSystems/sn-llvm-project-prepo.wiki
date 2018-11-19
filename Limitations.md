@@ -2,7 +2,10 @@
 
 - Support for IR `alias` and `ifunc`.
 - Exception handling
-- Debugging information
+- Debugging information.
+
+    There is an implementation of DWARF .debug_line support in the “debug_line” branch. It needs some further work before being brought into the main-line.
+
 - Linker support!
 
     The linker is a critical component of the program repository. Much of the compiler work has been aimed at reducing the work that must be performed at link time. Until we have a working repository-based static linker, most of the gains that I'm hoping for from the repo won't be realised.
