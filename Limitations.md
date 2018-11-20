@@ -1,6 +1,7 @@
 ## Missing features
 
 - Support for IR `alias` and `ifunc`.
+- Support for targets beyond x86-64 Linux.
 - Exception handling
 - Debugging information.
 
