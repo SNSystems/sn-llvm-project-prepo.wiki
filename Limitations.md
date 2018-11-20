@@ -20,6 +20,10 @@
 
     We've got [repo2obj](https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj) for exporting repository ticket files as traditional object files. However, we also need a tool which can do the opposite and bring legacy objects into the program repository world.
 
+- Invesigate alternative hash functions.
+
+    The repository hash-generation pass currently uses MD5. It does this "because it's there" in the LLVM codebase already. There are stronger, and potentially faster, hashes now available such as [BLAKE2](https://blake2.net). We should investigate switching.
+
 ## Design Restrictions
 
 The program repository design deliberately doesn't attempt to reproduce all of the exotic extensions that are available in object file formats such as ELF. These restrictions are chosen to simplify the implementation and, more importantly, to improve performance. Part of the motivation comes from a wish to focus on targeting application developers rather than kernel-level development.
