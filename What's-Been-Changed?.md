@@ -21,9 +21,9 @@ There are two new optimization passes:
 ### MC/Target Changes
 
 - A new “-repo” object-file format has been added to the triple.
-    - This adds a number of new supporting source files: MCAsmInfoRepo.h, MCRepoObjectWriter.h, MCRepoStreamer.h, and so on. In general, these addtions have used the ELF-equivalent functionality as the basis for the new code.
+    - This adds a number of new supporting source files: MCAsmInfoRepo.h, MCRepoObjectWriter.h, MCRepoStreamer.h, and so on. In general, these additions have used the ELF-equivalent functionality as the basis for the new code.
 
-- `getSectionForContant()` has an additional GlobalObject* passed to enable the ticket metadata associated with the constant to be found.
+- `getSectionForConstant()` has an additional GlobalObject* passed to enable the ticket metadata associated with the constant to be found.
 - A new `TargetLoweringObjectFileRepo` subclass of `TargetLoweringObjectFile`.
 
 ## New Tools
