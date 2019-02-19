@@ -11,7 +11,7 @@ The chart axes show:
 The values are each individually sorted to produce a smooth curve. In other words, the position on the X axis does not reflect the compilation order for these source files.
 
 ### LLVM
-![LLVM](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/time-report/llvm37.svg?sanitize=true)
+![LLVM](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/time-report/llvm37.svg?sanitize=true)
 
 Median percentage time in back-end:
 
@@ -20,7 +20,7 @@ Median percentage time in back-end:
 | 51.71 | 80.50 |
 
 ### Chrome
-![Chrome](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/time-report/chrome.svg?sanitize=true)
+![Chrome](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/time-report/chrome.svg?sanitize=true)
 
 Median percentage time in back-end:
 

@@ -4,7 +4,7 @@ Test the llvm-prepo toolchain using the pstore unit and system tests. The work i
    2. [pstore](https://github.com/SNSystems/pstore) (commit: `606058c761646b8c38388a8fa6bb7503198300e7`)
 2. For each pstore unit test target except pstore-broker-unit-tests:
     1. Compile the pstore unit tests targeting the program repository using the above compiler. 
-    1. Convert the Repo ticket files to ELF object files using [repo2obj](https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj).
+    1. Convert the Repo ticket files to ELF object files using [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/tools/repo2obj).
     1. Link the ELF object files to generate an executable ELF file. 
     1. Run the executable file and check the unit tests pass.
     1. Repeat for the remaining unit test targets.

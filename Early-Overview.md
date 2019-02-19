@@ -54,7 +54,7 @@ int bar(void) {
 ```
 For example, the simple C program snippet above defines three interconnected program fragments. Each is assigned a unique, globally visible, name: `foo` and `bar` have external linkage and the provided names can be used. `g` has internal linkage. The program can be represented in the repository as three connected fragments:
 
-![Program Fragment Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/program_fragment_structure.svg?sanitize=true)
+![Program Fragment Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/program_fragment_structure.svg?sanitize=true)
 
 
 
@@ -62,7 +62,7 @@ For example, the simple C program snippet above defines three interconnected pro
 
 ### Conventional Compilation
 
-![Three phase compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase.svg?sanitize=true)
+![Three phase compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/repo_background_3phase.svg?sanitize=true)
 
 Multi-language/multi-target compilers such as LLVM and GCC usually employ a high-level structure that is broken into three phases of translation:
 
@@ -77,7 +77,7 @@ The entire translation unit passes through the optimization and back-end phases.
 
 ### Compiling with the Repository
 
-![Three phase compilation with Repository support](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3phase_repo.svg?sanitize=true)
+![Three phase compilation with Repository support](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/repo_background_3phase_repo.svg?sanitize=true)
 
 The program repository introduces a new pass immediately following (or within) the front-end of the compiler. This pass enables the compiler to avoid the code generation phases for those definitions for which a binary representation is already available, regardless of the translation unit for which this work was done. For best performance, this new pass should be placed as close as possible to the front-end of the compiler. This enables unnecessary IR &mdash; including unchanged objects or objects with vague linkage and for which a compiled instance already exists &mdash; to be removed as early as possible and thus avoid wasteful work in the later phases of the compiler.
 
@@ -97,7 +97,7 @@ The modification also affects the final stage of the compiler. Instead of writin
 
 As compilations proceed, the repository builds a unified view of the program which can be updated and inspected by the tools. Distribution of the compilations to remote agents potentially disrupt the construction of this whole-program view: unless the repository is available via a network-visible server, no single build machine can have a view of the entire build. Compared to a traditional distributed build, to maximize the benefits when the build is distributed to multiple hosts, some changes are needed to the distribution model.
 
-![Distributed Compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/distribution.svg?sanitize=true)
+![Distributed Compilation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/distribution.svg?sanitize=true)
 
 To reduce the overhead of copying a potentially very large repository to multiple remote build agents before the build can begin, a *strip* phase extracts the fragment and ticket digests to produce a minimal repository which lacks the associated content. This is then pushed to each remote agent. The remote compilations then add fragments (with their digests) for new or modified functions to their local repository as usual. Once the remote operations are complete, these remote repositories are pulled from the agents and a *merge* operation is carried out. This updates the original repository with the results of the remote compilations to produce the final repository. The remote repositories may each contain a copy of vague-linkage objects: these unneeded duplicates are eliminated by the merge process.
 
@@ -106,7 +106,7 @@ To reduce the overhead of copying a potentially very large repository to multipl
 ## Linking ##
 ### Conventional Linking ###
 
-![Traditional three-stage static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_3stage_ld.svg?sanitize=true)
+![Traditional three-stage static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/repo_background_3stage_ld.svg?sanitize=true)
 
 The purpose of the static linker is to gather together the collection of separately compiled object files and convert them to the final image for execution. The operation is carried out in three broad phases:
 
@@ -119,7 +119,7 @@ The purpose of the static linker is to gather together the collection of separat
 
 ### Linking from the Repository ###
 
-![Program repository based static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/repo_background_repo_ld.svg?sanitize=true)
+![Program repository based static linker](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/repo_background_repo_ld.svg?sanitize=true)
 
 Linking from the program repository is fundamentally similar to linking from a collection of discrete object files. There are, however, some advantages:
 
@@ -159,7 +159,7 @@ int g(struct common *q) {
 ```
 This example can be represented in the repository in the form shown below:
 
-![Debug type representation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-prepo/images/intro/debug_types.svg?sanitize=true)
+![Debug type representation](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/intro/debug_types.svg?sanitize=true)
 
 
 The debugger uses a table which connects addresses within an executable to the relevant fragments and therefore to the corresponding debugging metadata. This table may be stored within the executable, in an auxiliary file, or within the repository itself (where there is a record to bind an executable to the repository table in the same way that tickets bind a compilation to a collection of fragments).

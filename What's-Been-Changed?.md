@@ -2,8 +2,6 @@ Note that this page isn't intended to include an exhaustive list of changes (tha
 
 ## Clang Changes
 
-(These changes refer to the [clang-prepo](https://github.com/SNSystems/clang-prepo) repository.)
-
 - Constructor aliases are disabled to work-around the lack of support for IR aliases.
 - When “-repo” output is enabled, the data layout string changes to "-m:-r"
 - The representation of CFString constants needs to be finalized. At the moment, they result in a fatal error.
@@ -29,7 +27,7 @@ There are two new optimization passes:
 ## New Tools
 ### repo2obj
 
-[This utility](https://github.com/SNSystems/llvm-prepo/tree/master/tools/repo2obj) creates an ELF object file from a repository given the pstore database path and a ticket file representing an individual compilation.
+[This utility](https://github.com/SNSystems/llvm-project-prepo/tree/master/tools/repo2obj) creates an ELF object file from a repository given the pstore database path and a ticket file representing an individual compilation.
 
 ### pstore
 
