@@ -9,12 +9,13 @@ Note that this page isn't intended to include an exhaustive list of changes (tha
 ## LLVM Changes
 ### New Optimization Passes
 
-There are two new optimization passes:
+There are two new optimization passes which have been added at the start of the optimization pipeline.
 
-1. The “Digest Generation” pass
+1. The “Repo Metadata Generation” pass
    - A new "TicketNode" metadata entry to carry the output from the digest-generation phase.
    - LegacyPassManagers.h extended to enable the names of the enabled passes and the target data layout to be hashed.
 1. The “Pruning” pass
+   - This prunes functions from going through optimisation and code gen if the generated code is already in the program repository.
 
 ### MC/Target Changes
 
