@@ -3,34 +3,36 @@ This page shows how to build the llvm-project-prepo project from source then use
 
 ## Building the initial repo compiler
 
-1. Clone llvm-project-prepo repository:
+1. Clone [llvm-project-prepo](https://github.com/SNSystems/llvm-project-prepo.git) repository.
 
+        $ cd  $REPO_DIR
         $ git clone https://github.com/SNSystems/llvm-project-prepo.git
 
-2. (Temporary) Checkout temporary branch named 'build_llvm_project_repo_using_built_repo_compiler':
+2. (Temporary step) Checkout the branch named 'build_llvm_project_repo_using_built_repo_compiler'.
 
-        $ cd llvm-project-prepo
+        $ cd $REPO_DIR/llvm-project-prepo
         $ git checkout build_llvm_project_repo_using_built_repo_compiler
 
-3. Clone [pstore](https://github.com/SNSystems/pstore):
+3. Clone [pstore](https://github.com/SNSystems/pstore).
 
+        $ cd $REPO_DIR/llvm-project-prepo
         $ git clone https://github.com/SNSystems/pstore.git
 
-4. Build LLVM enabling the clang and pstore subprojects:
+4. Build LLVM enabling the clang and pstore subprojects.
 
+        $ cd $REPO_DIR/llvm-project-prepo
         $ mkdir build && cd build
         $ cmake -G "Ninja"  -DCMAKE_BUILD_TYPE=Release -DLLVM_ENABLE_PROJECTS="clang;pstore" -DLLVM_TARGETS_TO_BUILD=X86 -DLLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD=OFF ../llvm
         $ ninja
 		
 ## Using the initial repo compiler to build LLVM
 
-This task invokes: 
-1) compile the llvm-project-prepo project targeting the program repository using the initial repo compiler
-2) convert the Repo ticket files to ELF object files using  [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/llvm/tools/repo2obj)
-3) link the ELF object files to generate an executable ELF file
-4) repeat the above steps once to verity database (i.e. all fragments are in the database)
+* Compile the llvm-project-prepo project targeting the program repository using the initial repo compiler.
+* Convert the Repo ticket files to ELF object files using  [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/llvm/tools/repo2obj).
+* Link the ELF object files to generate an executable ELF file.
+* Repeat the above steps once to verity database (i.e. all fragments are in the database).
 	
-1. Copy the repo.json to a parent directory of your llvm-project-prepo build directory, for example, your local llvm-project-prepo repository. 
+1. Copy the repo.json to any parent directory of $REPO_DIR/llvm-project-prepo/build. 
 
 		$ cd llvm-project-prepo
 		$ cp ./llvm/utils/repo/repo.json .		
@@ -41,7 +43,7 @@ This task invokes:
 			"repo2obj": "/point/to/the/repo2obj/tool/in/llvm-pstore/build/directory"
 		}
 
-2. Continue to use the standard ar and clang++ for the archiving and linking because the repo toolchain currently only supports the compilation. Modify the repo2obj option to point to the repo2obj tool in your build directory. Note: it must be an absolute path. e.g.
+2. Continue to use your default ar and clang++ for the archiving and linking because the repo toolchain currently only supports the compilation. Modify the repo2obj option to point to the repo2obj tool in your build directory. Note: it must be an absolute path. e.g.
 
         "repo2obj": "/home/username/llvm-project-prepo/build/bin/repo2obj"
 
@@ -65,19 +67,19 @@ This task invokes:
 
 		$ ninja
 
-5. clean/delete all ticket files (retain the clang.db database) and build the project again (for the second time build: all fragments will be in the database.)
+4. To rebuild, you can clean/delete all ticket files. All code fragments will be retained within the database (clang.db).
 
 		$ ninja clean
 		$ ninja
 
 ## Running unit and regression tests
 
-Run the LLVM and Clang tests for build. For a debug build, currently there are 30552 tests passed out of 30567 tests (99.95%). Currently for the release build, there are 30583 tests passed out of 30717 tests (99.56%).
+Currently, for a debug build, there are 30552 tests passed out of 30567 tests (99.95%) and for the release build, there are 30583 tests passed out of 30717 tests (99.56%). The issues found by the failing tests are being worked on.
 
 
 		$ ninja check-all
 
-## Current Build Status
+## Current build status
 
 The llvm-project-prepo has been built and run with the tests twice in `debug` and `release` configurations.
 
