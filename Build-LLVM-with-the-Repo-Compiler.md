@@ -34,7 +34,7 @@ This page shows how to build the llvm-project-prepo project from source then use
 	
 1. Copy the repo.json to any parent directory of $REPO_DIR/llvm-project-prepo/build. 
 
-		$ cd llvm-project-prepo
+		$ cd $REPO_DIR/llvm-project-prepo
 		$ cp ./llvm/utils/repo/repo.json .		
 		$ less repo.json
 		{
