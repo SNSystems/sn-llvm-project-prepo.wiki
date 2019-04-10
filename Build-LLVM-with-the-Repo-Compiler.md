@@ -49,7 +49,7 @@ This page shows how to build the llvm-project-prepo project from source then use
 
 3. Generate a release build using the repo.cmake toolchain file. 
  
-		$ cd llvm-project-prepo
+		$ cd $REPO_DIR/llvm-project-prepo
 		$ mkdir build_repo_release && cd build_repo_release
 		$ cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DLLVM_TARGETS_TO_BUILD=X86 -DLLVM_ENABLE_PROJECTS="clang;pstore"  -DLLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD=OFF  -DPSTORE_ENABLE_BROKER=OFF -DLLVM_DISABLE_DYNAMIC_LIBRARY_UNITTEST=ON -DCMAKE_TOOLCHAIN_FILE=/home/username/github/llvm-project-prepo/llvm/utils/repo/repo.cmake -DCMAKE_CXX_COMPILER=/home/username/github/llvm-project-prepo/build/bin/clang++ -DCMAKE_C_COMPILER=/home/username/github/llvm-project-prepo/build/bin/clang -Dutils_dir=/home/username/github/llvm-project-prepo/llvm/utils/repo ../llvm
 
