@@ -5,6 +5,7 @@ This page shows how to build the llvm-project-prepo project from source then use
 
 1. Clone [llvm-project-prepo](https://github.com/SNSystems/llvm-project-prepo.git) repository.
 
+        $ REPO_DIR="/The/directory/in/which/the/LLVM/source/code/will/be/cloned"; export REPO_DIR
         $ cd  $REPO_DIR
         $ git clone https://github.com/SNSystems/llvm-project-prepo.git
 
