@@ -18,18 +18,20 @@ This page shows how to build the llvm-project-prepo project from source then use
     $ git clone https://github.com/SNSystems/llvm-project-prepo.git
     ~~~
 
-1. (Temporary step) Checkout the branch named “build\_llvm\_project\_repo\_using\_built\_repo\_compiler”.
-
-    ~~~bash
-    $ cd $REPO_DIR/llvm-project-prepo
-    $ git checkout build_llvm_project_repo_using_built_repo_compiler
-    ~~~
-
 1. Clone [pstore](https://github.com/SNSystems/pstore).
 
     ~~~bash
     $ cd $REPO_DIR/llvm-project-prepo
     $ git clone https://github.com/SNSystems/pstore.git
+    ~~~
+
+1. (Temporary step) Checkout the branch named “build\_llvm\_project\_repo\_using\_built\_repo\_compiler”.
+
+    ~~~bash
+    $ cd $REPO_DIR/llvm-project-prepo
+    $ git checkout build_llvm_project_repo_using_built_repo_compiler
+    $ cd $REPO_DIR/llvm-project-prepo/pstore
+    $ git checkout build_llvm_project_repo_using_built_repo_compiler
     ~~~
 
 1. Build LLVM enabling the clang and pstore subprojects.
