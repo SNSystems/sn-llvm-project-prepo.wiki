@@ -3,7 +3,7 @@ Two passes — called RepoMetadataGeneration and RepoPruning — are added to th
 
 ## The RepoMetadataGeneration Pass
 
-This pass loops over all of the functions and variables in the input module. If the function or variable is defined in the input module and will be emitted to the output file, a cryptographic hash digest is calculated to identify it. The digest is attached to the function or variable as TicketNode metadata, which includes the digest, linkage type and pruned status. The `pruned` field will be used by the RepoPruning pass and will be set to `true` when the function or variable is pruned. 
+This pass loops over all of the functions and variables in the input module. If the function or variable is defined in the input module and will be emitted to the output file, a cryptographic hash digest is calculated to identify it. The digest is attached to the function or variable as TicketNode metadata, which includes the digest, linkage type, visibility type and pruned status. The `pruned` field will be used by the RepoPruning pass and will be set to `true` when the function or variable is pruned. 
 
 The hash calculation for functions and variables must consider all aspects of the IR definition and its environment that affects the final generated code. The environment includes the target triple, the data layout for the module’s target platform, and the collection of enabled LLVM passes.
 
@@ -32,10 +32,41 @@ The global variable hash calculation needs to consider the following:
 - The GlobalVariable::UnnamedAddr type.
 - The initial value (if present) or the the default initializer.
 
+### Contributions
 
-### Dependents
+A global object (GO) is either a function or a global variable. The Contributions of a GO (X) are those GOs (Y) which transitively reference X and where a potential optimisation to either X or any of Y may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `foo()`’s hash will contributed to `g`’s hash. 
 
-A global object (GO) is either a function or a global variable. A GO’s hash transitively includes the hashes of the set of global object on which it depends. For example, if a function `foo()` calls `bar()`,  `foo()` will depend on `bar()`. When `bar()` is modified, `foo()`’s hash needs to change if `bar()` is potentially inlined.
+For example, if there is a file named test.c:
+```
+int g = 0;
+void setto (int * const p, int v) { *p = v; }
+void test (void) { setto (&g, 2); }
+```
+When ` test()` is modified to ` void test (void) { setto (&g, 3); }`, both `test()`'s and `g`’s hashes need to change since `setto()` potentially changes the `g`’s value. 
+The GOs’ contributions are:
+```
+    |   GO  |  Contributions |
+    |-------|----------------|
+    |   g   |     test       |
+    | setto |     empty      |
+    | test  |     empty      |
+```
+
+### Dependencies
+The Dependencies of an object are those objects which it transitively references but are not Contributions. For the above example, if the function `test()` calls `setto()` and `g` is an input parameter of `setto`,  `test()`’s hash will depend on `setto ()` and `g`. When `setto()` is modified, `test()`’s hash needs to change if `setto()` is potentially inlined.
+
+For the above example, The GOs’ contributions and dependencies are:
+```
+    |   GO  |  Dependencies | Contributions |
+    |-------|---------------|---------------|
+    |   g   |    empty      |     test      |
+    | setto |    empty      |    empty      |
+    | test  |   g, setto    |    empty      |
+```
+
+### Final Hash Value
+
+A GO’s hash transitively includes the hashes of the set of global objects on which it depends. It is calculated by accumulating its initial digest, the digest of all its dependencies and contributions. The initial digest is the hash of an object itself (a function or global variable) without consideration for any references to other objects. The names of the GO’s dependencies must also be accumulated in the GO’s initial hash. 
 
 For example, if there are two files (`a.c` and `b.c`):
 
@@ -63,7 +94,19 @@ int b_bar () {
 }
 ```
 
-The functions `a_foo()` and `b_foo()` have references to the same fragment in the repository since they have the same hash. Comparing the definitions of `a_bar()` and `b_bar()`, the only difference is the call: the callee’s name is different. If we only accumulate the hash of the dependents, the `a_bar()` and `b_bar()` hashes will match, incorrectly identifying them as having the same body. The `a_bar()` fragment has an external fixup to `a_foo` (a symbol defined with internal linkage by the ticket corresponding to the `a.c` file). The `b_bar()` fragment also has an external fixup to `b_foo` (a symbol defined with internal linkage by the `b.c.` ticket). The names of the GO’s dependents must also be accumulated in the GO’s hash. 
+The functions `a_foo()` and `b_foo()` have references to the same fragment in the repository since they have the same hash. Comparing the definitions of `a_bar()` and `b_bar()`, the only difference is the call: the callee’s name is different. If we only accumulate the hash of the dependents, the `a_bar()` and `b_bar()` hashes will match, incorrectly identifying them as having the same body. The `a_bar()` fragment has an external fixup to `a_foo` (a symbol defined with internal linkage by the ticket corresponding to the `a.c` file). The `b_bar()` fragment also has an external fixup to `b_foo` (a symbol defined with internal linkage by the `b.c.` ticket). The names of the GO’s dependents must also be accumulated in the GO’s hash.
+
+For the above example, the GOs’ final hashes are:
+```
+Hʹ(g) = H(g) + H(test)
+Hʹ(setto ) = H(setto)
+Hʹ(test) = H(test) + H(g) + H(setto)
+
+Notation:
+- Hʹ(x) is the "final” hash of x
+- H(x) is the “initial” hash of x
+- ‘+’ means concatenation of two hashes.
+```
 
 
 ## The RepoPruning Pass
