@@ -37,7 +37,7 @@ The global variable hash calculation needs to consider the following:
 A global object (GO) is either a function or a global variable. The Contributions of a GO (X) are those GOs (Y) which transitively reference X and where a potential optimisation to either X or any of Y may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `foo()`’s hash will contributed to `g`’s hash. 
 
 For example, if there is a file named test.c:
-```
+```c
 int g = 0;
 void setto (int * const p, int v) { *p = v; }
 void test (void) { setto (&g, 2); }
@@ -72,7 +72,8 @@ For example, if there are two files (`a.c` and `b.c`):
 
 a.c:
 
-```extern int quz();
+```c
+extern int quz();
 extern int a;
 static int a_foo () {
     return quz() + a;
@@ -84,7 +85,8 @@ int a_bar () {
 
 b.c:
 
-```extern int quz();
+```c
+extern int quz();
 extern int a;
 static int b_foo () {
     return quz() + a;
@@ -117,7 +119,7 @@ The following example explains the GO’s dependent list.
 
 test.ll:
 
-```
+```LLVM
 target triple = "x86_64-pc-linux-gnu"
 
 @.input_str = private unnamed_addr constant [7 x i8] c"hello\0A\00", align 1
@@ -140,7 +142,7 @@ $ opt -O3 -S test.ll -mtriple x64_64-pc-linux-gnu-repo -o test.opt.ll
 
 The RepoMetadataGeneration pass creates the TicketNode metadata for each GO. The optimised IR code is given below:
 
-```
+```LLVM
 target triple = "x64_64-pc-linux-gnu-repo"
 
 @str = private unnamed_addr constant [6 x i8] c"hello\00"
