@@ -34,7 +34,7 @@ The global variable hash calculation needs to consider the following:
 
 ### Contributions
 
-A global object (GO) is either a function or a global variable. The Contributions of a GO (X) are those GOs (Y) which transitively reference X and where a potential optimisation to either X or any of Y may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `foo()`’s hash will contributed to `g`’s hash. 
+A global object (GO) is either a function or a global variable. The Contributions of a GO (X) are those GOs (Y) which transitively reference X and where a potential optimisation to either X or any of Y may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `test()`’s hash will contribute to `g`’s hash. 
 
 For example, if there is a file named test.c:
 ```c
