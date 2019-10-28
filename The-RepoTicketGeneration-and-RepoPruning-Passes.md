@@ -29,40 +29,40 @@ The global variable hash calculation needs to consider the following:
 - Whether the variable is a constant.
 - The thread local mode.
 - The alignment.
-- The GlobalVariable::UnnamedAddr type.
+- The `GlobalVariable::UnnamedAddr` type.
 - The initial value (if present) or the the default initializer.
 
 ### Contributions
 
-A global object (GO) is either a function or a global variable. The Contributions of a GO (X) are those GOs (Y) which transitively reference X and where a potential optimisation to either X or any of Y may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `test()`’s hash will contribute to `g`’s hash. 
+A global object (GO) is either a function or a global variable. The Contributions of a GO (_X_) are those GOs (_Y_) which transitively reference _X_ and where a potential optimisation to either _X_ or any of _Y_ may invalidate both. For example, if a function `test()` calls a function `setto()` and `setto()` modifies a global variable `g`,  `test()`’s hash will contribute to `g`’s hash. 
 
 For example, if there is a file named test.c:
+
 ```c
 int g = 0;
 void setto (int * const p, int v) { *p = v; }
 void test (void) { setto (&g, 2); }
 ```
-When ` test()` is modified to ` void test (void) { setto (&g, 3); }`, both `test()`'s and `g`’s hashes need to change since `setto()` potentially changes the `g`’s value. 
-The GOs’ contributions are:
-```
-    |   GO  |  Contributions |
-    |-------|----------------|
-    |   g   |     test       |
-    | setto |     empty      |
-    | test  |     empty      |
-```
+
+When `test()` is modified to `void test (void) { setto (&g, 3); }`, both `test()`’s and `g`’s hashes need to change since `setto()` potentially changes `g`’s value. The GOs’ contributions are:
+
+| GO      | Contributions |
+|:-------:|:-------------:|
+| `g`     | `test`        |
+| `setto` | empty         |
+| `test`  | empty         |
 
 ### Dependencies
+
 The Dependencies of an object are those objects which it transitively references but are not Contributions. For the above example, if the function `test()` calls `setto()` and `g` is an input parameter of `setto`,  `test()`’s hash will depend on `setto ()` and `g`. When `setto()` is modified, `test()`’s hash needs to change if `setto()` is potentially inlined.
 
 For the above example, The GOs’ contributions and dependencies are:
-```
-    |   GO  |  Dependencies | Contributions |
-    |-------|---------------|---------------|
-    |   g   |    empty      |     test      |
-    | setto |    empty      |    empty      |
-    | test  |   g, setto    |    empty      |
-```
+
+| GO      | Dependencies | Contributions |
+|:-------:|:------------:|:-------------:|
+| `g`     | empty        |  `test`       |
+| `setto` | empty        |  empty        |
+| `test`  | `g`, `setto` |  empty        |
 
 ### Final Hash Value
 
@@ -99,16 +99,16 @@ int b_bar () {
 The functions `a_foo()` and `b_foo()` have references to the same fragment in the repository since they have the same hash. Comparing the definitions of `a_bar()` and `b_bar()`, the only difference is the call: the callee’s name is different. If we only accumulate the hash of the dependents, the `a_bar()` and `b_bar()` hashes will match, incorrectly identifying them as having the same body. The `a_bar()` fragment has an external fixup to `a_foo` (a symbol defined with internal linkage by the ticket corresponding to the `a.c` file). The `b_bar()` fragment also has an external fixup to `b_foo` (a symbol defined with internal linkage by the `b.c.` ticket). The names of the GO’s dependents must also be accumulated in the GO’s hash.
 
 For the above example, the GOs’ final hashes are:
-```
-Hʹ(g) = H(g) + H(test)
-Hʹ(setto ) = H(setto)
+
+Hʹ(g) = H(g) + H(test)  
+Hʹ(setto) = H(setto)  
 Hʹ(test) = H(test) + H(g) + H(setto)
 
 Notation:
-- Hʹ(x) is the "final” hash of x
+
+- Hʹ(x) is the “final” hash of x
 - H(x) is the “initial” hash of x
 - ‘+’ means concatenation of two hashes.
-```
 
 
 ## The RepoPruning Pass
