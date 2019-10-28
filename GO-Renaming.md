@@ -11,27 +11,33 @@ Here is a simple example:
 
 a.c:
 
-    extern int printf (char const *,...);
-    void f(void) {
-        printf ("Lorem\n");
-    }
+~~~c
+extern int printf (char const *,...);
+void f(void) {
+    printf ("Lorem\n");
+}
+~~~
 
 b.c:
 
-    extern int printf (char const *,...);
-    void g(void) {
-        printf ("Ipsum\n");
-    }
+~~~c
+extern int printf (char const *,...);
+void g(void) {
+    printf ("Ipsum\n");
+}
+~~~
 
 c.c:
 
-    extern int printf (char const *,...);
-    void h(void) {
-        printf ("Lorem\n");
-    }
-    void j(void) {
-        printf ("Ipsum\n");
-    }
+~~~c
+extern int printf (char const *,...);
+void h(void) {
+    printf ("Lorem\n");
+}
+void j(void) {
+    printf ("Ipsum\n");
+}
+~~~~
 
 Taking these three simple source files, it’s fairly obvious that we should be generating exactly 2 fragments for these compilations: `f()` and `h()` are identical, as are `g()` and `j()`. However, what actually happens is a little different:
 
