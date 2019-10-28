@@ -1,3 +1,10 @@
+### Table of Contents                                                                                           
+                                                                                                            
+* [Introduction](#introduction)                                                                             
+* [What’s Happening Here?](#whats-happening-here)                                                           
+* [A Possible Solution](#a-possible-solution)                                                               
+    * [Notes](#notes)                                                                                       
+
 ## Introduction
 
 Here is a simple example:
