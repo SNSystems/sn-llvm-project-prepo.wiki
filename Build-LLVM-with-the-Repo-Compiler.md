@@ -44,10 +44,10 @@ This page shows how to build the llvm-project-prepo project from source then use
 
 The process of using the compiler that we just built to compile LLVM consists of the following steps:
 
-* Compile the llvm-project-prepo project targeting the program repository using the initial repo compiler.
-* Convert the repository ticket files to ELF object files using  [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/llvm/tools/repo2obj).
-* Link the ELF object files to generate an executable.
-* Repeat the above steps once to verify the database (i.e. all fragments are in the database).
+1. Compile the llvm-project-prepo project targeting the program repository using the initial repo compiler.
+1. Convert the repository ticket files to ELF object files using  [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/llvm/tools/repo2obj).
+1. Link the ELF object files to generate an executable.
+1. Repeat the above steps once to verify the database (i.e. all fragments are in the database).
 
 These are now described in detail:
 	
