@@ -53,14 +53,16 @@ These are now described in detail:
 	
 1. Copy `repo.json` to any parent directory of `$REPO_DIR/llvm-project-prepo/build`. 
 
-		$ cd $REPO_DIR/llvm-project-prepo
-		$ cp ./llvm/utils/repo/repo.json .
-		$ cat repo.json
-		{
-			"ar": "/usr/bin/ar",
-			"link": "/usr/bin/clang++",
-			"repo2obj": "/point/to/the/repo2obj/tool/in/llvm-pstore/build/directory"
-		}
+   ~~~bash
+   $ cd $REPO_DIR/llvm-project-prepo
+   $ cp ./llvm/utils/repo/repo.json .
+   $ cat repo.json
+   {
+       "ar": "/usr/bin/ar",
+       "link": "/usr/bin/clang++",
+       "repo2obj": "/usr/bin/repo2obj"
+   }
+   ~~~
 
 1. Modify the repo2obj option to point to the full path of the repo2obj tool in your build directory.
 
