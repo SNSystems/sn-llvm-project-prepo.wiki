@@ -28,7 +28,7 @@ A reference to a specific offset of a [Section](#section) within the owning [Fra
 
 ### Linkage
 
-An enumeration which describes how a named entity should interact with other named entities in a collection of [Compilations](#compilation).
+An enumeration which describes how a named entity should interact with other named entities in a collection of [Compilations](#compilation). The available linkage types are based on those [available in LLVM IR](http://llvm.org/docs/LangRef.html#linkage-types). The rules for symbol resolution in a static linker are set out in [this table](https://github.com/SNSystems/rld/wiki/Symbol-resolution-rules).
 
 ### Section
 
