@@ -12,8 +12,7 @@ A definition of an individual named function or global data object. A structure 
 
 ### External fixup
 
-A name which references the [Fragment entry-point](#fragment-entry-point) of a named program entity and an ABI-specific type-code describing of the action to be performed when [relocating](#relocation) the owning [Section](#section).
-
+A reference to a the [Fragment entry-point](#fragment-entry-point) of a named program entity and an ABI-specific type-code describing of the action to be performed when [relocating](#relocation) the owning section.
 ### Fragment
 
 A collection of [Sections](#section). A fragment represents the code and/or data of an individual program element such as a function of data object. Each [Section](#section) has a type code which determines the meaning of the associated data.
