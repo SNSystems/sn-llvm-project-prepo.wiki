@@ -1,64 +1,70 @@
-# Program Repository-Specific Terminology
+## Program Repository-Specific
 
-The terminology in this section has specific meaning when used in the context of the program repository.
+The terms below have specific meaning when used in the context of the program repository.
 
-### Compilation
+<dl>
 
-The results of the compiler translating an individual [Translation unit](#translation-unit). A structure containing: the compilation [Triple](#triple); path of the original [Ticket file](#ticket-file) (where available; used during garbage collection); and zero-or-more [Compilation-members](#compilation-member).
-
-### Compilation member
-
-A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated [Fragment](#fragment); a [Linkage type](#linkage). Associates a name with the [Fragment entry-point](#fragment-entry-point) of the attached [Fragment](#fragment).
-
-### External fixup
-
-A reference to a the [Fragment entry-point](#fragment-entry-point) of a named program entity and an ABI-specific type-code describing of the action to be performed when [relocating](#relocation) the owning section.
-### Fragment
-
-A collection of [Sections](#section). A fragment represents the code and/or data of an individual program element such as a function of data object. Each [Section](#section) has a type code which determines the meaning of the associated data.
-
-### Fragment entry point
-
-The first byte of the [Section](#section) with the lowest-numbered type code in a [Fragment](#fragment).
-
-### Internal fixup
-
-A reference to a specific offset of a [Section](#section) within the owning [Fragment](#fragment) and an ABI-specific type-code describing of the action to be performed when [relocating](#relocation) the owning section.
-
-### Linkage
-
-An enumeration which describes how a named entity should interact with other named entities in a collection of [Compilations](#compilation). The available linkage types are based on those [available in LLVM IR](http://llvm.org/docs/LangRef.html#linkage-types). The rules for symbol resolution in a static linker are set out in [this table](https://github.com/SNSystems/rld/wiki/Symbol-resolution-rules).
-
-### Section
-
-A structure containing a [BLOB](#blob) and collections of zero-or-more [internal-](#internal-fixup) and/or [external-fixups](#external-fixup).
+<dt><a name="compilation">Compilation</a></dt>
+<dd>The results of the compiler translating an individual <a href="#translation-unit">Translation unit</a>. A structure containing: the compilation <a href="#triple">Triple</a>; path of the original <a href="#ticket-file">Ticket file</a> (where available; used during garbage collection); and zero-or-more <a href="#compilation-member">Compilation-members<a>.</dd>
 
 
-### Ticket
-
-A unique value which serves as the key to locate a specific [Compilation](#compilation).
-
-### Ticket file
-
-A file containing a [Ticket](#ticket). Created by the compiler after it has completed translating an individual [Translation unit](#translation-unit).
+<dt><a name="compilation-member">Compilation member</a></dt>
+<dd>A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">Fragment</a>; a <a href="#linkage">Linkage type</a>. Associates a name with the <a href="#fragment-entry-point">Fragment entry-point</a> of the attached <a href="#fragment">Fragment</a>.</dd>
 
 
-## Other Definitions
+<dt><a name="external-fixup">External fixup</a></dt>
+<dd>A reference to a the <a href="#fragment-entry-point">Fragment entry-point</a> of a named program entity and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.</dd>
+
+
+<dt><a name="fragment">Fragment</a></dt>
+<dd>A collection of <a href="#section">Sections</a>. A fragment represents the code and/or data of an individual program element such as a function of data object. Each <a href="#section">Section</a> has a type code which determines the meaning of the associated data.</dd>
+
+
+<dt><a name="fragment-entry-point">Fragment entry point</a></dt>
+<dd>The first byte of the <a href="#section">Section</a> with the lowest-numbered type code in a <a href="#fragment">Fragment</a>.</dd>
+
+
+<dt><a name="internal-fixup">Internal fixup<a></dt>
+<dd>A reference to a specific offset of a <a href="#section">Section</a> within the owning <a href="#fragment">Fragment</a> and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.</dd>
+
+
+<dt><a name="linkage">Linkage</a></dt>
+<dd>An enumeration which describes how a named entity should interact with other named entities in a collection of <a href="#compilation">Compilations</a>. The available linkage types are based on those <a href="http://llvm.org/docs/LangRef.html#linkage-types">available in LLVM IR</a>. The rules for symbol resolution in a static linker are set out in <a href="https://github.com/SNSystems/rld/wiki/Symbol-resolution-rules">this table</a>.</dd>
+
+
+<dt><a name="section">Section</a></dt>
+<dd>A structure containing a <a href="#blob">BLOB</a> and collections of zero-or-more <a href="#internal-fixup">internal-</a> and/or <a href="#external-fixup">external-fixups</a>.</dd>
+
+
+
+<dt><a name="ticket">Ticket</a></dt>
+<dd>A unique value which serves as the key to locate a specific <a href="#compilation">Compilation</a>.</dd>
+
+
+<dt><a name="ticket-file">Ticket file</a></dt>
+<dd>A file containing a <a href="#ticket">Ticket</a>. Created by the compiler after it has completed translating an individual <a href="#translation-unit">Translation unit</a>.</dd>
+
+</dl>
+
+## Other definitions
 
 The terminology in this section is not specific to the Program Repository, but is included here for reference.
 
-### BLOB
+<dl>
 
-A Binary Large OBject is a collection of binary data stored as a single entity in a database management system. ([wikipedia](https://en.wikipedia.org/wiki/Binary_large_object))
+<dt><a name="blob">BLOB</a></dt>
+<dd>A Binary Large OBject is a collection of binary data stored as a single entity in a database management system. (<a href="https://en.wikipedia.org/wiki/Binary_large_object">wikipedia</a>)</dd>
 
-### Translation unit
 
-The ultimate input to a C or C++ compiler from which an object file is generated. ([wikipedia](https://en.wikipedia.org/wiki/Translation_unit_(programming)))
+<dt><a name="translation-unit">Translation unit</a></dt>
+<dd>The ultimate input to a C or C++ compiler from which an object file is generated. (<a href="https://en.wikipedia.org/wiki/Translation_unit_(programming)">wikipedia</a>)</dd>
 
-### Triple
 
-A description of the platform on which code runs. It contains three fields or more fields indicating the name of the CPU family/model, the vendor, and the operating system name. ([wiki.osdev.org](https://wiki.osdev.org/Target_Triplet))
+<dt><a name="triple">Triple</a></dt>
+<dd>A description of the platform on which code runs. It contains three fields or more fields indicating the name of the CPU family/model, the vendor, and the operating system name. (<a href="https://wiki.osdev.org/Target_Triplet">wiki.osdev.org</a>)</dd>
 
-### Relocation
 
-The process of assigning load addresses for position-dependent code and data of a program and adjusting the code and data to reflect the assigned addresses. ([wikipedia](https://en.wikipedia.org/wiki/Relocation_(computing)))
+<dt><a name="relocation">Relocation</a></dt>
+<dd>The process of assigning load addresses for position-dependent code and data of a program and adjusting the code and data to reflect the assigned addresses. (<a href="https://en.wikipedia.org/wiki/Relocation_(computing)">wikipedia</a>)</dd>
+
+</dl>
