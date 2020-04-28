@@ -1,4 +1,4 @@
-This page contains an early overview of the Program Repository work. It contains an overview of the thinking behind and the structure of the repository.
+This page contains an early overview of the Program Repository work. It tries to explain the thinking behind and the structure of the repository.
 
 # Table of Contents
 
