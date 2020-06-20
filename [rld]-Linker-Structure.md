@@ -10,7 +10,7 @@
 
 For performance, rld tries to parallelize the link as much as possible. At startup it creates a collection of worker threads and feeds jobs for them to be processed as necessary.
 
-![rld Structure](file:/Users/paul/Desktop/rld.svg)
+![rld Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/rld-structure/temporal.svg)
 
 (Note that the size of the boxes in the diagram above does not reflect the amount of time that their processes consume. This merely shows the order of operations and how they are overlapped.)
 
@@ -40,8 +40,7 @@ void g () { f (); }
 
 The diagram shows a simplified view of how these compilations might be represented in a pstore repository. The data structures for transactions, indexes, and so on are omitted for clarity.
 
-
-![rld Structure](file:/Users/paul/Desktop/rld-struct.svg)
+![rld Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/rld-structure/struct.svg)
 
 There are 3 layers to consider:
 
