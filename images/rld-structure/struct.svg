@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="1.4893617 -27.457672 823.0106 346.0872" width="823.0106" height="346.0872">
+  <defs>
+    <filter id="Shadow" filterUnits="userSpaceOnUse" x="-80.8117" y="-62.06639">
+      <feGaussianBlur in="SourceAlpha" result="blur" stdDeviation="1.308"/>
+      <feOffset in="blur" result="offset" dx="0" dy="2"/>
+      <feFlood flood-color="black" flood-opacity=".5" result="flood"/>
+      <feComposite in="flood" in2="offset" operator="in" result="color"/>
+      <feMerge>
+        <feMergeNode in="color"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="11" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica Neue" font-size="9" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="5" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_2" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#73fb79">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica Neue" font-size="7" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_3" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#ff7e79">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_4" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#0432ff">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_5" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="#ff85ff">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-06-19 16:36:19 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_2" fill="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Canvas 2</title>
+    <g id="Canvas_2: pstore file">
+      <title>pstore file</title>
+      <g id="Graphic_2" filter="url(#Shadow)">
+        <path d="M 112.17713 44.74144 L 811 44.74144 C 813.7614 44.74144 816 46.98002 816 49.74144 L 816 103.74144 C 816 106.50287 813.7614 108.74144 811 108.74144 L 112.17713 108.74144 C 109.4157 108.74144 107.17713 106.50287 107.17713 103.74144 L 107.17713 49.74144 C 107.17713 46.98002 109.4157 44.74144 112.17713 44.74144 Z" fill="#999"/>
+        <path d="M 112.17713 44.74144 L 811 44.74144 C 813.7614 44.74144 816 46.98002 816 49.74144 L 816 103.74144 C 816 106.50287 813.7614 108.74144 811 108.74144 L 112.17713 108.74144 C 109.4157 108.74144 107.17713 106.50287 107.17713 103.74144 L 107.17713 49.74144 C 107.17713 46.98002 109.4157 44.74144 112.17713 44.74144 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="229.38112" y="44.7414" width="63.29" height="64" fill="#ffc0c0"/>
+        <rect x="229.38112" y="44.7414" width="63.29" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="410.71345" y="44.74144" width="61.5" height="64" fill="#ffc0ff"/>
+        <rect x="410.71345" y="44.74144" width="61.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_6">
+        <text transform="translate(39 59.6339)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="12.662" y="13">pstore </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="21.615" y="29.392">File</tspan>
+        </text>
+      </g>
+      <g id="Graphic_7">
+        <rect x="714.5" y="44.74144" width="31.5" height="64" fill="white"/>
+        <rect x="714.5" y="44.74144" width="31.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(716.5 66.08744)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.508" y="15">S</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_8">
+        <rect x="746" y="44.74144" width="31.5" height="64" fill="white"/>
+        <rect x="746" y="44.74144" width="31.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(748 66.08744)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.508" y="15">S</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_20">
+        <rect x="600.5" y="44.74144" width="50.5" height="64" fill="white"/>
+        <rect x="600.5" y="44.74144" width="50.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(602.5 57.93344)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="10.264" y="15">Sb</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" x="16.936" y="35.308">“f”</tspan>
+        </text>
+      </g>
+      <g id="Graphic_21">
+        <rect x="651" y="44.74144" width="50.5" height="64" fill="white"/>
+        <rect x="651" y="44.74144" width="50.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(653 57.93344)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="10.264" y="15">Sb</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" x="15.407" y="35.308">“g”</tspan>
+        </text>
+      </g>
+      <g id="Line_22">
+        <path d="M 730.25 108.74144 C 730.25 108.74144 687.7588 128.45745 651 128.45745 C 628.8729 128.45745 615.0862 121.3134 607.61655 115.62607" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_23">
+        <path d="M 761.75 108.74144 C 761.75 108.74144 732.876 128.98936 701.5 128.98936 C 681.8103 128.98936 666.94556 121.01562 658.604 115.07581" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_24">
+        <rect x="144.8" y="44.7414" width="68.7971" height="64" fill="#c0ffc0"/>
+        <rect x="144.8" y="44.7414" width="68.7971" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_25">
+        <path d="M 189.09312 105.51922 C 189.09312 105.51922 198.84733 125.41693 210.26112 126.32979 C 216.19094 126.80405 221.12004 122.03819 224.4877 117.34902" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Group_36">
+        <g id="Graphic_35">
+          <rect x="167.92512" y="47.51922" width="42.336" height="58" fill="white" fill-opacity=".7"/>
+          <rect x="167.92512" y="47.51922" width="42.336" height="58" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(169.92512 65.86522)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="3.8139993" y="15">Def</tspan>
+            <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_38">
+        <text transform="translate(150.3673 101.14994) rotate(-90)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="0" y="9">compilation</tspan>
+          <tspan font-family="Helvetica Neue" font-size="5" font-weight="400" fill="black" y="11">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_40">
+        <text transform="translate(185.87267 108.66474) rotate(44.780266)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="0" y="9">fragment</tspan>
+        </text>
+      </g>
+      <g id="Line_43">
+        <path d="M 189.09312 47.51922 C 189.09312 6.6860465 327.2016 -21.957672 403.2418 -21.957672 C 474.7448 -21.957672 700.9233 -12.5668 727.6599 35.181273" marker-end="url(#FilledArrow_Marker_2)" stroke="#73fb79" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_44">
+        <text transform="translate(177.67479 35.64331) rotate(-52.773575)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="7851497e-19" y="9">name</tspan>
+        </text>
+      </g>
+      <g id="Group_48">
+        <g id="Graphic_49">
+          <rect x="249.51912" y="47.296997" width="36.621003" height="57.90222" fill="white" fill-opacity=".7"/>
+          <rect x="249.51912" y="47.296997" width="36.621003" height="57.90222" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(251.51912 65.59411)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.996501" y="15">Xf</tspan>
+            <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_51">
+        <text transform="translate(231.22502 100.15072) rotate(-90)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" x="0" y="10">fragment</tspan>
+          <tspan font-family="Helvetica Neue" font-size="7" font-weight="400" fill="black" y="13">1</tspan>
+        </text>
+      </g>
+      <g id="Group_53">
+        <g id="Graphic_54">
+          <rect x="430.04145" y="47.42144" width="37.5" height="58" fill="white" fill-opacity=".7"/>
+          <rect x="430.04145" y="47.42144" width="37.5" height="58" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(432.04145 65.76744)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.436" y="15">Xf</tspan>
+            <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_57">
+        <path d="M 267.82963 47.296997 C 276.45503 20.89947 332.74653 -.896868 430.04145 -1.3227513 C 521.1034 -1.7213515 732.2785 -7.599826 758.9616 35.242044" marker-end="url(#FilledArrow_Marker_3)" stroke="#ff7e79" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_60">
+        <rect x="328.92265" y="44.7414" width="68.7971" height="64" fill="#0432ff"/>
+        <rect x="328.92265" y="44.7414" width="68.7971" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Group_61">
+        <g id="Graphic_63">
+          <rect x="352.52023" y="47.025886" width="42.336" height="58" fill="white" fill-opacity=".7"/>
+          <rect x="352.52023" y="47.025886" width="42.336" height="58" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(354.52023 65.37189)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="3.8139993" y="15">Def</tspan>
+            <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_64">
+        <text transform="translate(335.7425 101.01172) rotate(-90)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="white" x="0" y="9">compilation</tspan>
+          <tspan font-family="Helvetica Neue" font-size="5" font-weight="400" fill="white" y="11">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_65">
+        <text transform="translate(413.8825 100.37294) rotate(-90)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" x="0" y="10">fragment</tspan>
+          <tspan font-family="Helvetica Neue" font-size="7" font-weight="400" fill="black" y="13">2</tspan>
+        </text>
+      </g>
+      <g id="Line_66">
+        <path d="M 373.68823 47.025886 C 373.68823 3.3471543 681.4453 -8.654868 753.9967 38.57822" marker-end="url(#FilledArrow_Marker_4)" stroke="#0432ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_67">
+        <path d="M 373.68823 105.02589 C 373.68823 105.02589 377.2703 125.2917 387.75972 126.34433 C 393.5658 126.92698 399.9769 121.47145 404.5444 116.48369" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_68">
+        <text transform="translate(368.2843 108.91438) rotate(50.81008)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="0" y="9">fragment</tspan>
+        </text>
+      </g>
+      <g id="Graphic_69">
+        <text transform="translate(258.82753 35.48438) rotate(-46.75582)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="7851497e-19" y="9">name</tspan>
+        </text>
+      </g>
+      <g id="Line_70">
+        <path d="M 448.79145 47.42144 C 448.79145 24.987766 639.927 4.2068704 721.3839 40.33344" marker-end="url(#FilledArrow_Marker_5)" stroke="#ff85ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_72">
+        <text transform="translate(364.7041 32.19334) rotate(-35.849076)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="7851497e-19" y="9">name</tspan>
+        </text>
+      </g>
+      <g id="Graphic_73">
+        <text transform="translate(449.6564 28.15967) rotate(-19.498893)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" font-weight="400" fill="black" x="7851497e-19" y="9">name</tspan>
+        </text>
+      </g>
+      <g id="Graphic_74">
+        <circle cx="19.989362" cy="76.02589" r="12.0000191748228" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <text transform="translate(15.541362 66.80189)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="31974423e-20" y="15">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_75">
+        <circle cx="19.989362" cy="192.61027" r="12.0000191748228" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <text transform="translate(15.541362 183.38627)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="31974423e-20" y="15">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_76">
+        <circle cx="19.989362" cy="285.06017" r="12.0000191748227" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        <text transform="translate(15.541362 275.83617)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="31974423e-20" y="15">3</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Canvas_2: Symbol resolution">
+      <title>Symbol resolution</title>
+      <g id="Line_33">
+        <line x1="714.5" y1="224.61025" x2="714.5" y2="108.74144" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_34">
+        <line x1="746" y1="224.61027" x2="746" y2="108.74144" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_3" filter="url(#Shadow)">
+        <path d="M 112.17712 160.61027 L 811 160.61027 C 813.7614 160.61027 816 162.84884 816 165.61027 L 816 219.61027 C 816 222.3717 813.7614 224.61027 811 224.61027 L 112.17712 224.61027 C 109.4157 224.61027 107.17712 222.3717 107.17712 219.61027 L 107.17712 165.61027 C 107.17712 162.84884 109.4157 160.61027 112.17712 160.61027 Z" fill="#c0c0ff"/>
+        <path d="M 112.17712 160.61027 L 811 160.61027 C 813.7614 160.61027 816 162.84884 816 165.61027 L 816 219.61027 C 816 222.3717 813.7614 224.61027 811 224.61027 L 112.17712 224.61027 C 109.4157 224.61027 107.17712 222.3717 107.17712 219.61027 L 107.17712 165.61027 C 107.17712 162.84884 109.4157 160.61027 112.17712 160.61027 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_9">
+        <rect x="714.5" y="160.61025" width="31.5" height="64" fill="white"/>
+        <rect x="714.5" y="160.61025" width="31.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(716.5 181.95626)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.692" y="15">s</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_10">
+        <rect x="746" y="160.61027" width="31.5" height="64" fill="white"/>
+        <rect x="746" y="160.61027" width="31.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(748 181.95627)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.692" y="15">s</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_11">
+        <rect x="493" y="256.23353" width="164.5" height="28.447998" fill="white"/>
+        <rect x="493" y="256.23353" width="164.5" height="28.447998" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(495 259.80353)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="50.072" y="15">Symbol</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_12">
+        <rect x="493" y="284.68153" width="164.5" height="28.447998" fill="white"/>
+        <rect x="493" y="284.68153" width="164.5" height="28.447998" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(495 288.25153)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="50.072" y="15">Symbol</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_13">
+        <text transform="translate(39 174.16227)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".874" y="13">“Shadow” </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="6.824" y="29.392">Memory</tspan>
+        </text>
+      </g>
+      <g id="Line_18">
+        <path d="M 730.25 224.61025 C 730.25 224.61025 722.1104 239.53251 701.5 252.52128 C 689.1378 260.312 675.7757 265.20974 667.0607 267.88212" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_19">
+        <path d="M 761.75 224.61027 C 761.75 224.61027 754.0026 249.02625 724.4681 270.07447 C 704.16885 284.541 680.1382 292.74115 667.0945 296.45492" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_77">
+        <text transform="translate(39 268.66817)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="8.77" y="13">Symbol </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="16.036" y="29.392">Table</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Canvas_2: Xfixups resolution">
+      <title>Xfixups resolution</title>
+      <g id="Line_31">
+        <line x1="229.38112" y1="160.61027" x2="229.38112" y2="108.7414" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_32">
+        <line x1="410.71345" y1="158.9947" x2="410.71345" y2="108.74144" stroke="#666" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_14">
+        <rect x="229.38112" y="160.61027" width="30" height="64" fill="white"/>
+        <rect x="229.38112" y="160.61027" width="30" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(231.38112 181.95627)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.798" y="15">x</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_15">
+        <rect x="410.71345" y="160.61027" width="31.5" height="64" fill="white"/>
+        <rect x="410.71345" y="160.61027" width="31.5" height="64" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(412.71345 181.95627)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.548" y="15">x</tspan>
+          <tspan font-family="Helvetica Neue" font-size="11" font-weight="400" fill="black" y="19">2</tspan>
+        </text>
+      </g>
+      <g id="Line_27">
+        <path d="M 244.38112 224.61027 C 244.38112 224.61027 258.32146 238.3389 328.75643 251.32765 C 385.4277 261.77827 457.2302 267.79598 483.1281 269.74876" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_28">
+        <path d="M 426.46345 224.61027 C 426.46345 224.61027 430.9013 256.00165 449.75144 277.04987 C 461.07256 289.69113 474.395 295.03148 483.2312 297.2808" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
