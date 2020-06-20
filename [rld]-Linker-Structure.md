@@ -14,13 +14,24 @@ For performance, rld tries to parallelize the link as much as possible. At start
 
 (Note that the size of the boxes in the diagram above does not reflect the amount of time that their processes consume. This merely shows the order of operations and how they are overlapped.)
 
-| Block | Function |
-| ----- | -------- |
-| Copy/Relocate | Data is copied from the database to the output file. Internal and external relocations are applied.
-| Identify | Examine the input file to determine its type and contents. (Note that it is possible to overlap the Identify and Resolution processes, but this is not currently implemented.)|
-| Layout | As each input file completes Resolution, its contents are appended to the output layout (in the order specified by the user). |
-| Metadata | Generation of metadata for the output file format. In the case of ELF, this would be the string table, program header table, section header table, etc. |
-| Resolution | Symbol resolution following the rules laid out on [this page](https://github.com/SNSystems/llvm-project-prepo/wiki/%5Brld%5D-Symbol-resolution-rules). External fixup resolution: creating symbol table entries for names that are yet to be resolved. Trampoline/PLT/GOT generation in response to fixups. |
+<dl>
+
+<dt>Copy/Relocate</dt>
+<dd>Data is copied from the database to the output file. Internal and external relocations are applied.</dd>
+
+<dt>Identify</dt>
+<dd>Examine the input file to determine its type and contents. (Note that it is possible to overlap the Identify and Resolution processes, but this is not currently implemented.) </dd>
+
+<dt>Layout</dt>
+<dd>As each input file completes Resolution, its contents are appended to the output layout (in the order specified by the user).</dd>
+
+<dt>Metadata</dt>
+<dd>Generation of metadata for the output file format. In the case of ELF, this would be the string table, program header table, section header table, etc.</dd>
+
+<dt> Resolution </dt>
+<dd>Symbol resolution following the rules laid out on <a href="https://github.com/SNSystems/llvm-project-prepo/wiki/%5Brld%5D-Symbol-resolution-rules">this page</a>. External fixup resolution: creating symbol table entries for names that are yet to be resolved. Trampoline/PLT/GOT generation in response to fixups.</dd>
+
+</dl>
 
 # Structural View
 
@@ -54,23 +65,41 @@ Taking these one at a time:
 
 Although the way in which a program is represented in pstore is not strictly part of rld, it’s important to see that rld takes advantage of pstore features such as the fact that each string has a unique address.
 
-| Label | Description |
-| ----- | ----------- |
-| *compilation<sub>n</sub>* | There is a compilation record for each unique translation unit that is compiled. Our example has two (different) source files, so we have two compilations in the database to reflect this. |
-| *Def<sub>n</sub>* | A compilation contains an array of definition records. Each definition has a name (the address of an Indirect String), linkage, fragment, and so on. |
-| *fragment<sub>n</sub>* | There is a fragment for each unique function or data-object that is compiled. Fragments may be shared between compilations, but in our example the two functions have different bodies. |
-|  *S<sub>n</sub>* | An Indirect String record points to a corresponding string body object *Sb<sub>n</sub>*. Strings are added to the database’s string set as they are processed by the compiler back-end. Rather than reference the string body directly, we use a small object which points to the string body. This is intended to improve locality of reference and, by clustering the objects tightly together, to reduce the number of physical memory pages required by the linker’s shadow memory. It’s this small object that the various other structures used as the “string address”. |
-| *Sb<sub>n</sub>* | Contains the body of an individual string. Indirect String object *S<sub>n</sub>* points to the corresponding string body *Sb<sub>n</sub>*. |
-| Xf<sub>n</sub> | A fragment consists of one-or-more sections which can each contain zero-or-more external fixups. Each of these fixups references an object in the program by name. The linker’s Resolution operation for each fragment connects the fixup to its corresponding symbol. This enables the Relocate process to quickly find the target address of a fixup in O(1) time. |
+<dl>
+
+<dt>compilation<sub>n</sub></dt>
+<dd>There is a compilation record for each unique translation unit that is compiled. Our example has two (different) source files, so we have two compilations in the database to reflect this.</dd>
+
+<dt>Def<sub>n</sub></dt>
+<dd>A compilation contains an array of definition records. Each definition has a name (the address of an Indirect String), linkage, fragment, and so on.</dd>
+
+<dt>fragment<sub>n</sub></dt>
+<dd>There is a fragment for each unique function or data-object that is compiled. Fragments may be shared between compilations, but in our example the two functions have different bodies.</dd>
+
+<dt>S<sub>n</sub></dt>
+<dd>An Indirect String record points to a corresponding string body object Sb<sub>n</sub>. Strings are added to the database’s string set as they are processed by the compiler back-end. Rather than reference the string body directly, we use a small object which points to the string body. This is intended to improve locality of reference and, by clustering the objects tightly together, to reduce the number of physical memory pages required by the linker’s shadow memory. It’s this small object that the various other structures used as the “string address”.</dd>
+
+<dt>Sb<sub>n</sub></dt>
+<dd>Contains the body of an individual string. Indirect String object S<sub>n</sub> points to the corresponding string body Sb<sub>n</sub>.</dd>
+
+<dt>Xf<sub>n</sub></dt>
+<dd>A fragment consists of one-or-more sections which can each contain zero-or-more external fixups. Each of these fixups references an object in the program by name. The linker’s Resolution operation for each fragment connects the fixup to its corresponding symbol. This enables the Relocate process to quickly find the target address of a fixup in O(1) time.</dd>
+
+</dl>
 
 ## 2. rld’s “Shadow” Memory
 
 rld allocates a block of anonymous memory mapped storage equal to the size of the pstore file as its “shadow” memory. This is used to give very fast O(1) access to data in the linker which corresponds to objects in the database. Note that this memory address space is reserved, but most pages within it are never touched and so should not require physical memory to be consumed.
 
-| Label         | Description |
-| ------------- | ----------- |
-| s<sub>n</sub> | The shadow memory for an Indirect String instance used by either or both of a definition of an external fixup points to the symbol table record associated with that specific name. A spin-lock is used to synchonize access through this pointer by multiple threads. |
-| x<sub>n</sub> | Provides O(1) access to the symbol corresponding to each fixup and used during relocation. TODO: provide a deeper explanation. |
+<dl>
+
+<dt>s<sub>n</sub></dt>
+<dd>The shadow memory for an Indirect String instance used by either or both of a definition of an external fixup points to the symbol table record associated with that specific name. A spin-lock is used to synchonize access through this pointer by multiple threads.</dd>
+
+<dt>x<sub>n</sub></dt>
+<dd>Provides O(1) access to the symbol corresponding to each fixup and used during relocation. TODO: provide a deeper explanation.</dd>
+
+</dl>
 
 ## 3. rld’s Symbol Table
 
