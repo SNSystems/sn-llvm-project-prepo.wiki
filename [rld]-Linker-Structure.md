@@ -33,7 +33,7 @@ For performance, rld tries to parallelize the link as much as possible. At start
 <dt>Metadata</dt>
 <dd>Generation of metadata for the output file format. In the case of ELF, this would be the string table, program header table, section header table, etc.</dd>
 
-<dt> Resolution </dt>
+<dt>Resolution</dt>
 <dd>Symbol resolution following the rules laid out on <a href="https://github.com/SNSystems/llvm-project-prepo/wiki/%5Brld%5D-Symbol-resolution-rules">this page</a>. External fixup resolution: creating symbol table entries for names that are yet to be resolved. Trampoline/PLT/GOT generation in response to fixups.</dd>
 
 </dl>
