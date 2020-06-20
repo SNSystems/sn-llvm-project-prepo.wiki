@@ -1,10 +1,15 @@
 # Table of Contents
 
+* [Introduction](#introduction)
 * [Temporal View](#temporal-view)
 * [Structural View](#structural-view)
     * [1\. The pstore On\-Disk Representation](#1-the-pstore-on-disk-representation)
     * [2\. rld’s “Shadow” Memory](#2-rlds-shadow-memory)
     * [3\. rld’s Symbol Table](#3-rlds-symbol-table)
+
+# Introduction
+
+This page hopes to provide a high level overview of the internals of rld, the Program Repository Linker. Please note that at its current stage of development, some aspects of the design are more mature than others; everything is subject to change.
 
 # Temporal View
 
