@@ -43,18 +43,16 @@ For performance, rld tries to parallelize the link as much as possible. At start
 The structural/memory view of the linker is probably best described with the aid of a small example. Consider a simple pair of source files (below), compiled as *compilation<sub>1</sub>* and *compilation<sub>2</sub>*.
 
 *compilation<sub>1</sub>*:
-
 ~~~cpp
 void f () { g (); }
 ~~~
 
 *compilation<sub>2</sub>*:
-
 ~~~cpp
 void g () { f (); }
 ~~~
 
-The diagram shows a simplified view of how these compilations might be represented in a pstore repository. The data structures for transactions, indexes, and so on are omitted for clarity.
+The following diagram shows the state of the 3 layer data structures built by pstore and the linker’s Resolution task.
 
 ![rld Structure](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/rld-structure/struct.svg)
 
@@ -68,7 +66,8 @@ Taking these one at a time:
 
 ## 1. The pstore On-Disk Representation
 
-Although the way in which a program is represented in pstore is not strictly part of rld, it’s important to see that rld takes advantage of pstore features such as the fact that each string has a unique address.
+Although the way in which a program is represented in pstore is not strictly part of rld, it’s important to see that rld takes advantage of pstore features such as the fact that each string has a unique address. The diagram shows a simplified view of how these compilations might be represented in a pstore repository. The data structures for transactions, indexes, and so on are omitted for clarity.
+
 
 <dl>
 
