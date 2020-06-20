@@ -1,12 +1,12 @@
 # Table of Contents
 
-* [Temporal view](#temporal-view)
+* [Temporal View](#temporal-view)
 * [Structural View](#structural-view)
     * [1\. The pstore On\-Disk Representation](#1-the-pstore-on-disk-representation)
     * [2\. rld’s “Shadow” Memory](#2-rlds-shadow-memory)
     * [3\. rld’s Symbol Table](#3-rlds-symbol-table)
 
-# Temporal view
+# Temporal View
 
 For performance, rld tries to parallelize the link as much as possible. At startup it creates a collection of worker threads and feeds jobs for them to be processed as necessary.
 
