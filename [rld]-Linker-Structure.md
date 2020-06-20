@@ -22,19 +22,19 @@ For performance, rld tries to parallelize the link as much as possible. At start
 <dl>
 
 <dt>Copy/Relocate</dt>
-<dd>Data is copied from the database to the output file. Internal and external relocations are applied.</dd>
+<dd>Data is copied from the database to the output file. Internal and external relocations are applied. There is one instance of this job for each output section.</dd>
 
 <dt>Identify</dt>
-<dd>Examine the input file to determine its type and contents. (Note that it is possible to overlap the Identify and Resolution processes, but this is not currently implemented.) </dd>
+<dd>Examine the input file to determine its type and contents. There is an instance of this job for each input file. (Note that it is possible to overlap the Identify and Resolution processes, but this is not currently implemented.) </dd>
 
 <dt>Layout</dt>
-<dd>As each input file completes Resolution, its contents are appended to the output layout (in the order specified by the user).</dd>
+<dd>As each input file completes Resolution, its contents are appended to the output layout (in the order specified by the user). There is a single instance of this job.</dd>
 
 <dt>Metadata</dt>
-<dd>Generation of metadata for the output file format. In the case of ELF, this would be the string table, program header table, section header table, etc.</dd>
+<dd>Generation of metadata for the output file format. In the case of ELF, this would be the string table, program header table, section header table, etc. There is a single instance of this job. </dd>
 
 <dt>Resolution</dt>
-<dd>Symbol resolution following the rules laid out on <a href="https://github.com/SNSystems/llvm-project-prepo/wiki/%5Brld%5D-Symbol-resolution-rules">this page</a>. External fixup resolution: creating symbol table entries for names that are yet to be resolved. Trampoline/PLT/GOT generation in response to fixups.</dd>
+<dd>Symbol resolution following the rules laid out on <a href="https://github.com/SNSystems/llvm-project-prepo/wiki/%5Brld%5D-Symbol-resolution-rules">this page</a>. External fixup resolution: creating symbol table entries for names that are yet to be resolved. Trampoline/PLT/GOT generation in response to fixups. There is an instance of this job for each input file.</dd>
 
 </dl>
 
