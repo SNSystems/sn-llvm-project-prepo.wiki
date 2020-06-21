@@ -11,6 +11,8 @@
 
     The linker is a critical component of the program repository. Much of the compiler work has been aimed at reducing the work that must be performed at link time. Until we have a working repository-based static linker, most of the gains that I’m hoping for from the repo won’t be realised.
     
+    A linker is currently under development: you can find the source code for it [here](https://github.com/SNSystems/llvm-project-prepo/tree/master/rld).
+
     However, as a stop-gap measure to enable running programs to be linked, we’ve got the [repo2obj](https://github.com/SNSystems/llvm-project-prepo/tree/master/tools/repo2obj) tool which creates an ELF object file from a program repository database and a ticket-file created by a compilation.
 
 - Static archive symbol table
