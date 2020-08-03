@@ -2,7 +2,6 @@ Note that this page isn't intended to include an exhaustive list of changes (tha
 
 ## Clang Changes
 
-- Constructor aliases are disabled to work-around the lack of support for IR aliases.
 - When “-repo” output is enabled, the data layout string changes to "-m:-r"
 - The representation of CFString constants needs to be finalized. At the moment, they result in a fatal error.
 
@@ -12,9 +11,9 @@ Note that this page isn't intended to include an exhaustive list of changes (tha
 There are two new optimization passes which have been added at the start of the optimization pipeline.
 
 1. The “Repo Metadata Generation” pass
-   - A new "TicketNode" metadata entry to carry the output from the digest-generation phase.
+   - A new "RepoDifinition" metadata entry to carry the output from the digest-generation phase.
    - LegacyPassManagers.h extended to enable the names of the enabled passes and the target data layout to be hashed.
-1. The “Pruning” pass
+1. The “Repo Pruning” pass
    - This prunes functions from going through optimisation and code gen if the generated code is already in the program repository.
 
 ### MC/Target Changes
