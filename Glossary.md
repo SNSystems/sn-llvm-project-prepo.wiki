@@ -29,7 +29,7 @@ The terms below have specific meaning when used in the context of the program re
 
 
 <dt><a name="linkage">Linkage</a></dt>
-<dd>An enumeration which describes how a named entity should interact with other named entities in a collection of <a href="#compilation">Compilations</a>. The available linkage types are based on those <a href="http://llvm.org/docs/LangRef.html#linkage-types">available in LLVM IR</a>. The rules for symbol resolution in a static linker are set out in <a href="https://github.com/SNSystems/rld/wiki/Symbol-resolution-rules">this table</a>.</dd>
+<dd>An enumeration which describes how a named entity should interact with other named entities in a collection of <a href="#compilation">Compilations</a>. The available linkage types are based on those <a href="http://llvm.org/docs/LangRef.html#linkage-types">available in LLVM IR</a>. The rules for symbol resolution in a static linker are set out in <a href="../%5Brld%5D-Symbol-resolution-rules#the-global-symbol-table">this table</a>.</dd>
 
 
 <dt><a name="section">Section</a></dt>
