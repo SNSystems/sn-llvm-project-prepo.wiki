@@ -9,7 +9,9 @@ The terms below have specific meaning when used in the context of the program re
 
 
 <dt><a name="compilation-member">Compilation member</a></dt>
-<dd>A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">Fragment</a>; a <a href="#linkage">Linkage type</a>. Associates a name with the <a href="#fragment-entry-point">Fragment entry-point</a> of the attached <a href="#fragment">Fragment</a>.</dd>
+<dd>A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">Fragment</a>; a <a href="#linkage">Linkage type</a>. Associates a name with the <a href="#fragment-entry-point">Fragment entry-point</a> of the attached <a href="#fragment">Fragment</a>.
+
+(Being renamed “Definition”).</dd>
 
 
 <dt><a name="external-fixup">External fixup</a></dt>
