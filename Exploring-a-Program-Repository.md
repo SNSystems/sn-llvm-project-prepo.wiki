@@ -1,6 +1,6 @@
 Once one or more source files have been compiled to a Program Repository, you might want to explore the resulting data. We have some tools to make this quite straightforward. There are three main utilities: repo-ticket-dump, repo-fragments, and pstore-dump.
 
-Note that the first two tools default to use a pstore file named “clang.db” in the current directory. You can override this using the `--repo` switch or the `REPOFILE` environment variable.
+Note that the first two tools default to use a pstore file named “clang.db” in the current directory. You can override this using the --repo switch or the REPOFILE environment variable.
 
 ## repo-ticket-dump
 
