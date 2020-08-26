@@ -1,0 +1,4 @@
+strict digraph sayHello {
+    graph [rankdir=LR, bgcolor=transparent]
+    sayHello -> Str [dir=both, color=red, label=<<font color="red">contribution</font>>]
+}

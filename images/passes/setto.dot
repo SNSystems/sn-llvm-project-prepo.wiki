@@ -1,0 +1,5 @@
+strict digraph G {
+    graph [rankdir=LR, bgcolor=transparent]
+    g -> test [color=red, dir=both, label=<<font color="red">contribution</font>>];
+    test -> setto [color=blue, label=<<font color="blue">dependency</font>>];
+}

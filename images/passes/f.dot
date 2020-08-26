@@ -1,0 +1,4 @@
+digraph G {
+    graph [rankdir=LR, bgcolor=transparent]
+    g -> f [color=blue, label=<<font color="blue">dependency</font>>];
+}
