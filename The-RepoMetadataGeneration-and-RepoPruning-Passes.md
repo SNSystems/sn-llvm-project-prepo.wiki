@@ -4,7 +4,6 @@ These new passes derive from the ModulePass class and are placed as early as pos
 
 # Table of Contents
 
-* [Table of Contents](#table-of-contents)
 * [Repository Definition Metadata](#repository-definition-metadata)
 * [The Metadata Generation Pass](#the-metadata-generation-pass)
     * [Initial Digest](#initial-digest)
