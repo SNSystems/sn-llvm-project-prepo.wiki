@@ -5,17 +5,25 @@ The terms below have specific meaning when used in the context of the program re
 <dl>
 
 <dt><a name="compilation">Compilation</a></dt>
-<dd>The results of the compiler translating an individual <a href="#translation-unit">Translation unit</a>. A structure containing: the compilation <a href="#triple">Triple</a>; path of the original <a href="#ticket-file">Ticket file</a> (where available; used during garbage collection); and zero-or-more <a href="#compilation-member">Compilation-members<a>.</dd>
+<dd>
+The results of the compiler translating an individual <a href="#translation-unit">Translation unit</a>. A structure containing: the compilation <a href="#triple">Triple</a>; path of the original <a href="#ticket-file">Ticket file</a> (where available; used during garbage collection); and zero-or-more <a href="#compilation-member">Compilation-members<a>.
+</dd>
 
 
 <dt><a name="compilation-member">Compilation member</a></dt>
-<dd>A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">Fragment</a>; a <a href="#linkage">Linkage type</a>. Associates a name with the <a href="#fragment-entry-point">Fragment entry-point</a> of the attached <a href="#fragment">Fragment</a>.
+<dd>
+The original term for what we’re now calling <a href="#definition">Definition</a>.
+</dd>
 
-(Being renamed “Definition”).</dd>
-
+<dt><a name="definition">Definition</a></dt>
+<dd>
+A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">Fragment</a>; a <a href="#linkage">Linkage type</a>. Associates a name with the <a href="#fragment-entry-point">Fragment entry-point</a> of the attached <a href="#fragment">Fragment</a>.
+</dd>
 
 <dt><a name="external-fixup">External fixup</a></dt>
-<dd>A reference to a the <a href="#fragment-entry-point">Fragment entry-point</a> of a named program entity and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.</dd>
+<dd>
+A reference to a the <a href="#fragment-entry-point">Fragment entry-point</a> of a named program entity and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.
+</dd>
 
 
 <dt><a name="fragment">Fragment</a></dt>
