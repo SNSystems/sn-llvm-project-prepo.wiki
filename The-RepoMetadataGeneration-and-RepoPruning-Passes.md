@@ -160,7 +160,7 @@ Here, `test()` passes the address of global variable `G` to `setTo()` which modi
 
 Clearly a change to `setTo()` could change the binary code for `test()` in the event that it is inlined: this can be represented by a dependency edge (`test` → `setTo`). 
 
-If we allow that an optimization could propagate the initial value of `G` to `test()` (and then potentially remove `G` altogether), updating `G` between compilations should trigger a re-compile of `test()`: we have an edge `G` -> `test`. 
+If we allow that an optimization could propagate the initial value of `G` to `test()` (and then potentially remove `G` altogether), updating `G` between compilations should trigger a re-compile of `test()`: we have an edge `G` → `test`. 
 
 Likewise, an optimization to alter the representation of `G` based on the possible values it might contain can be imagined in the same way that the optimizer can rewrite the value of `Str` in [example 2](#example-2-say-hello-a-bi-directional-relationship). This suggests that, as in that earlier case, the graph must calso ontain an edge `test` → `G`. 
 
