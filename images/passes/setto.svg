@@ -8,11 +8,11 @@
  viewBox="0.00 0.00 374.60 44.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 40)">
 <title>G</title>
-<!-- g -->
+<!-- G -->
 <g id="node1" class="node">
-<title>g</title>
+<title>G</title>
 <ellipse fill="none" stroke="black" cx="27" cy="-18" rx="27" ry="18"/>
-<text text-anchor="middle" x="27" y="-14.3" font-family="Times,serif" font-size="14.00">g</text>
+<text text-anchor="middle" x="27" y="-14.3" font-family="Times,serif" font-size="14.00">G</text>
 </g>
 <!-- test -->
 <g id="node2" class="node">
@@ -20,9 +20,9 @@
 <ellipse fill="none" stroke="black" cx="184" cy="-18" rx="27" ry="18"/>
 <text text-anchor="middle" x="184" y="-14.3" font-family="Times,serif" font-size="14.00">test</text>
 </g>
-<!-- g&#45;&gt;test -->
+<!-- G&#45;&gt;test -->
 <g id="edge1" class="edge">
-<title>g&#45;&gt;test</title>
+<title>G&#45;&gt;test</title>
 <path fill="none" stroke="red" d="M64.61,-18C89.41,-18 122.05,-18 146.77,-18"/>
 <polygon fill="red" stroke="red" points="64.29,-14.5 54.29,-18 64.29,-21.5 64.29,-14.5"/>
 <polygon fill="red" stroke="red" points="146.84,-21.5 156.84,-18 146.84,-14.5 146.84,-21.5"/>
