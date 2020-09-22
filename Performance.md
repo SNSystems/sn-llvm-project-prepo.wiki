@@ -1,6 +1,6 @@
 # Compile Timings
 
-This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, even LLVM itself (["Build LLVM with the Repo Compiler"](Time-Spent-in-Code-Gen)) is a viable test source.
+This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, even LLVM itself ([Build LLVM with the Repo Compiler](https://github.com/SNSystems/llvm-project-prepo/wiki/Build-LLVM-with-the-Repo-Compiler)) is a viable test source.
 
 ## pstore compilation
 
