@@ -12,7 +12,7 @@ This page shows the Program Repository (Pepo) and ccache together achieve much f
 
 llvm-project-prepo (Repo) is an LLVM/Clang compiler with program repository support. It aims to improve turnaround times and eliminate duplication of effort by centralising program data in a repository. It reduces compilation time by reusing previously optimised functions and global variable fragments, including both sharing them across multiple translation units and reusing them even when other portions of the relevant source files have changed. The Repo implementation in LLVM is illustrated in Fig.1.
 
-<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/repo_design.png"></div>
+<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/repo_design.svg"></div>
 <center>Fig.1 The Repo implementation in LLVM</center><br />
 
 ## Repo Build Results for the Upstream LLVM and Clang Project
@@ -25,10 +25,10 @@ This comparison was run with the Repo release compiler (llvm-project-prepo commi
 
 Fig.2 shows the overall CPU time take to compile LLVM+Clang. The compilation time is measured by adding -ftime-trace to all files and analysed with ClangBuildAnalyzer. Enabling the program repository adds a small overhead for hashing objects and storing them to the database. We could see that the Repo can shorten backend compilation time by 77% for the second time LLVM build compared to the ELF.
 
-<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/compilation_times_comparison_between_repo_and_elf.png"></div>
+<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/compilation_times_comparison_between_repo_and_elf.svg"></div>
 <center>Fig.2 CPU time to compile LLVM+Clang</center><br />
 
-| Title | ELF | prepo 1st run | prepo 2nd build |
+| Title | ELF | prepo initial run | prepo incremental build |
 |:----------:|:-------------:|:-------------:|:-------------:|
 | Frontend (s) |  16279.8 |  16169.3 | 15691.4 |
 | Backend (s) |  8856.9 |  10427.4 | 2065.9 |
