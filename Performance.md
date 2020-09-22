@@ -1,24 +1,24 @@
 # Compile Timings
 
-This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, but we're not yet quite at the stage where Chome or LLVM itself (the code-bases used for the ["time spent in code gen"](Time-Spent-in-Code-Gen) analysis) are viable test sources.
+This page currently shows a limited collection of code that we've compiled to a program repository. The quantity of code being successfully compiled has been gradually increasing, even LLVM itself (["Build LLVM with the Repo Compiler"](Time-Spent-in-Code-Gen)) is a viable test source.
 
 ## pstore compilation
 
-[pstore](https://github.com/SNSystems/pstore) (commit: `85bc3733bc3959046bbf4a87814b869aca2b04ec`)
+[pstore](https://github.com/SNSystems/pstore) (commit: `0b38182933421c800847d2acc322cda08ae68a70`)
 
-Linking was disabled for the purposes of these timings.
+The compilation time is measured by adding -ftime-trace to all files and analysed with ClangBuildAnalyzer.
 
 ### Debug
 
 ![Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/performance/debug.svg?sanitize=true)
 
-Compiler switches: `-O0 -DNDEBUG`
+Compiler switches: `-O0 -DNDEBUG -ftime-trace -fno-exceptions -fno-rtti`
 
-| Target | User time (seconds) |
-| --- | --- |
-| ELF | 358.35 |
-| prepo 1st compilation | 354.32 |
-| prepo 2nd compilation | 330.61 |
+| Target | Frontend time (seconds) | Backend time (seconds) | Total compilation time (seconds) |
+| --- | --- | --- | --- |
+| ELF | 262.6 |	21.5 | 284.1 |
+| prepo initial compilation | 260 | 21.6 | 281.6 |
+| prepo incremental compilation | 259 |	4.9	| 263.9 |
 
 (Times are average of 4 iterations.)
 
@@ -26,31 +26,38 @@ Compiler switches: `-O0 -DNDEBUG`
 
 ![Barchart](https://raw.githubusercontent.com/wiki/SNSystems/llvm-project-prepo/images/performance/release.svg?sanitize=true)
 
-Compiler switches: `-O3`
+Compiler switches: `-O3 -DNDEBUG -ftime-trace -fno-exceptions -fno-rtti`
 
-| Target | User time (seconds) |
-| --- | --- |
-| ELF | 551.03 |
-| prepo 1st compilation | 554.24 |
-| prepo 2nd compilation | 339.72 |
+| Target | Frontend time (seconds) | Backend time (seconds) | Total compilation time (seconds) |
+| --- | --- | --- | --- |
+| ELF | 273.8 | 180.7 | 454.5 |
+| prepo initial compilation | 272.5 | 180.7 | 453.2 |
+| prepo incremental compilation | 264.3 | 9.3 |	273.6 |
+
 
 (Times are average of 4 iterations.)
 
 ### Test conditions
 #### Compiler
 
-[llvm-prepo](https://github.com/SNSystems/llvm-prepo) (commit: `ad702ea9ff95496781c3c4f9b261334af1764aa2`)
+[llvm-project-prepo](https://github.com/SNSystems/llvm-project-prepo) (commit: `ff3ca79f6cf10f99a05ad3067c197cbd38f913a1`)  
+[pstore](https://github.com/SNSystems/pstore) (commit: `0b38182933421c800847d2acc322cda08ae68a70`)
 
 #### Hardware/OS:
 
 | | |
 | --- | --- |
 | Architecture | x86_64 |
-| Model name | AMD FX(tm)-8320 Eight-Core Processor |
+| Model name | AMD Ryzen 9 3950X 16-Core Processor |
+| CPU(s) | 32 |
+| Thread(s) per core | 2 |
+| Core(s) per socket | 16 |
+| Socket(s) | 1 |
 | CPU max MHz | 3500.0000 |
-| L1d cache | 16K |
-| L1i cache | 64K |
-| L2 cache | 2048K |
-| L3 cache | 8192K |
+| CPU min MHz | 2200.0000 |
+| L1d cache | 512 KiB |
+| L1i cache | 512 KiB |
+| L2 cache | 8 MiB |
+| L3 cache | 64 MiB |
 | Memory | 32GiB System Memory |
-| OS | Linux 4.4.0-112-generic |
+| OS |  Ubuntu 20.04.1 LTS |
