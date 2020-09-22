@@ -1,0 +1,1179 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   sodipodi:docname="repo_and_ccache_design.svg"
+   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+   id="svg8"
+   version="1.1"
+   viewBox="0 0 254.33867 85.640335"
+   height="85.640335mm"
+   width="254.33867mm">
+  <defs
+     id="defs2">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath197">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path195" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath213">
+      <path
+         d="M -1.44,-84 V 255.2 H 975.84003 V -84 Z"
+         clip-rule="evenodd"
+         id="path211" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath235">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path233" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath331">
+      <path
+         d="M -225.28,-111.52 V 538.23999 H 762.88 V -111.52 Z"
+         clip-rule="evenodd"
+         id="path329" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath369">
+      <path
+         d="M -551.52002,-111.52 V 538.23999 H 436.64001 V -111.52 Z"
+         clip-rule="evenodd"
+         id="path367" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath413">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path411" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath457">
+      <path
+         d="m -624.64001,-111.52 v 649.75999 h 988.16 V -111.52 Z"
+         clip-rule="evenodd"
+         id="path455" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath533">
+      <path
+         d="m -447.51999,-111.52 v 649.75999 h 988.16 V -111.52 Z"
+         clip-rule="evenodd"
+         id="path531" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath555">
+      <path
+         d="M -413.60001,-147.52 V 502.23999 H 574.56 V -147.52 Z"
+         clip-rule="evenodd"
+         id="path553" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath577">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path575" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath613">
+      <path
+         d="M -598.23999,-184.32001 V 465.44 h 988.16 v -649.76001 z"
+         clip-rule="evenodd"
+         id="path611" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath649">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path647" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath701">
+      <path
+         d="M 67.199997,72 V 721.76001 H 1055.36 V 72 Z"
+         clip-rule="evenodd"
+         id="path699" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath727">
+      <path
+         d="M -621.28003,-294.72 V 355.04001 H 366.88 V -294.72 Z"
+         clip-rule="evenodd"
+         id="path725" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-maximized="0"
+     inkscape:window-y="0"
+     inkscape:window-x="64"
+     inkscape:window-height="1030"
+     inkscape:window-width="1424"
+     showborder="false"
+     fit-margin-bottom="0"
+     fit-margin-right="0"
+     fit-margin-left="0"
+     fit-margin-top="0"
+     showgrid="false"
+     inkscape:document-rotation="0"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="mm"
+     inkscape:cy="244.69714"
+     inkscape:cx="189.21143"
+     inkscape:zoom="0.35"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(-55.771144,-83.423881)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <g
+       id="g161"
+       inkscape:label="repo_and_ccache_design"
+       transform="matrix(0.26458333,0,0,0.26458333,37.610144,64.479715)">
+      <g
+         id="g163">
+        <path
+           d="M 142.72,72 H 957.91998 V 394.88 H 142.72 Z"
+           style="fill:#dae3f3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path165" />
+      </g>
+      <g
+         id="g167">
+        <path
+           d="M 142.72,72 H 957.91998 V 394.88 H 142.72 Z"
+           style="fill:none;stroke:#d9d9d9;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path169" />
+      </g>
+      <g
+         id="g171">
+        <path
+           d="M 239.03999,78.239998 H 949.44 V 345.60001 H 239.03999 Z"
+           style="fill:#f8cbad;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path173" />
+      </g>
+      <g
+         id="g175">
+        <path
+           d="M 239.03999,78.239998 H 949.44 V 345.60001 H 239.03999 Z"
+           style="fill:none;stroke:#d9d9d9;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path177" />
+      </g>
+      <g
+         id="g179"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(12619.4,2507.6799)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text183"><tspan
+             x="0 137.6256 252.3136 435.81439 717.6192 792.9856 1012.5312 1179.6479 1291.0592 1363.1488 1625.2927 1700.6592 1821.9008 1985.7407"
+             y="0"
+             sodipodi:role="line"
+             id="tspan181">LLVM Optimizer</tspan></text>
+      </g>
+      <g
+         id="g185"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(7960.1602,1855.36)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text189"><tspan
+             x="0 173.67039 249.03679 406.32318 576.7168 734.00317 809.36957 1042.0223 1117.3888 1222.2463 1395.9167 1471.2832 1638.4 1749.8112 1920.2047 2077.4912 2185.6255 2339.6353 2601.7791 2677.1455 2847.5391 3014.656 3185.0496 3358.72 3486.5151 3561.8816 3670.0159 3840.4094 3955.0974 4105.8301 4177.9199 4305.7153 4479.3857 4653.0557 4823.4497 4997.1201 5111.8081"
+             y="0"
+             sodipodi:role="line"
+             id="tspan187">Clang with Program Repository support</tspan></text>
+      </g>
+      <g
+         id="g191">
+        <g
+           id="g193"
+           clip-path="url(#clipPath197)">
+          <g
+             id="g199"
+             transform="translate(134.56,180.8)">
+            <path
+               d="M 0,0 H 107.52 V 0.64 H 0 Z m 106.56,-2.56 5.92,2.88 -5.92,2.88 z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path201" />
+          </g>
+          <g
+             id="g203">
+            <path
+               d="M 69.120003,156.48 H 144 v 40.8 c -37.44,0 -37.44,15.52 -74.879997,6.72 z"
+               style="fill:#8faadc;fill-opacity:1;fill-rule:evenodd;stroke:none"
+               id="path205" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g207"
+         transform="translate(68.639999,156)">
+        <g
+           id="g209"
+           clip-path="url(#clipPath213)">
+          <path
+             d="m 0,0 h 76 v 41.759998 l -4,0.16 v 0 h -3.199997 v 0 l -2.880005,0.320004 v 0 l -2.879997,0.16 v 0 L 60.32,42.720001 h 0.16 l -2.560002,0.48 v 0 L 55.52,43.68 v 0 l -2.240001,0.48 v 0 l -2.079998,0.479999 v 0 l -2.080002,0.48 v 0 l -1.919998,0.639999 v 0 l -1.920002,0.480004 v 0 l -3.680001,1.119999 -3.519996,1.119999 -3.520001,0.959999 -3.680002,0.800003 -1.92,0.319999 -1.919998,0.32 -2.080002,0.16 -2.24,0.16 H 20.48 18.08 l -2.56,-0.16 -2.56,-0.32 L 10.08,50.400002 7.04,49.919998 3.84,49.279999 0,48.48 Z M 0.96,48 0.64,47.52 4,48.32 v 0 l 3.2,0.639999 v 0 l 3.04,0.48 v 0 l 2.72,0.319999 v 0 l 2.72,0.320004 v 0 l 2.4,0.16 v 0 h 2.4 v 0 h 2.239999 v 0 l 2.08,-0.16 v 0 l 2.08,-0.160004 v 0 l 1.92,-0.32 v 0 l 1.92,-0.319999 v 0 L 34.400002,48.48 h -0.16 l 3.679996,-0.96 h -0.16 l 3.680001,-1.119998 h -0.16 l 3.68,-1.120003 1.920002,-0.48 1.919998,-0.639999 2.080002,-0.48 2.239998,-0.479999 2.240002,-0.48 2.399997,-0.479999 2.560002,-0.480004 2.560001,-0.319999 2.880001,-0.16 3.040001,-0.32 3.199997,-0.16 h 3.360001 l -0.480004,0.48 V 0.48 l 0.480004,0.48 H 0.48 L 0.96,0.48 Z"
+             style="fill:#000000;fill-opacity:0.98438;fill-rule:nonzero;stroke:none"
+             id="path215" />
+        </g>
+      </g>
+      <g
+         id="g217"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(1541.12,3220)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text221"><tspan
+             x="0 150.7328 324.4032 498.07358 602.93121 743.83356 907.67358"
+             y="0"
+             sodipodi:role="line"
+             id="tspan219">Source</tspan></text>
+      </g>
+      <g
+         id="g223"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(1651.84,3620.96)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text227"><tspan
+             x="0 176.94719 347.34079 521.01117"
+             y="0"
+             sodipodi:role="line"
+             id="tspan225">Code</tspan></text>
+      </g>
+      <g
+         id="g229">
+        <g
+           id="g231"
+           clip-path="url(#clipPath235)">
+          <g
+             id="g237">
+            <path
+               d="m 957.91998,161.92 h 71.51992 v 40.96 c -35.67989,0 -35.67989,15.51999 -71.51992,6.56 z"
+               style="fill:#8faadc;fill-opacity:1;fill-rule:evenodd;stroke:none"
+               id="path239" />
+          </g>
+          <g
+             id="g241"
+             transform="translate(957.44,161.44)">
+            <path
+               d="m 0,0 h 72.480003 v 41.919998 h -3.68 v 0 l -3.040001,0.160004 v 0 l -2.880001,0.16 v 0 L 60.16,42.560001 v 0 l -2.560002,0.32 v 0 l -2.399997,0.32 v 0 L 52.959999,43.68 v 0 l -2.079998,0.48 v 0 l -2.080002,0.479999 v 0 l -1.919998,0.48 v 0 l -1.760002,0.639999 v 0 l -1.919998,0.480004 v 0 L 39.84,47.360001 36.32,48.48 32.959999,49.439999 29.440001,50.240002 27.68,50.720001 l -1.92,0.16 -1.92,0.32 h -2.08 l -2.24,0.16 -2.239999,-0.16 -2.400001,-0.16 -2.56,-0.16 L 9.6,50.400002 6.72,49.919998 3.68,49.279999 0,48.48 Z m 0.96,48.16 -0.32,-0.48 3.2,0.64 v 0 l 3.04,0.639999 v 0 l 2.88,0.48 v 0 l 2.72,0.479999 v 0 l 2.56,0.160004 h -0.16 l 2.400001,0.16 v 0 H 19.52 v 0 h 2.24 v 0 l 1.92,-0.16 v 0 l 2.08,-0.160004 H 25.6 l 1.92,-0.16 v 0 l 1.760001,-0.479999 v 0.16 L 32.799999,48.48 v 0 L 36.16,47.52 v 0 l 3.36,-0.959999 v 0 l 3.360001,-1.280002 1.919998,-0.48 1.920002,-0.639999 1.919998,-0.48 2.080002,-0.479999 2.079998,-0.48 2.240002,-0.479999 2.399998,-0.320004 2.560001,-0.32 2.720001,-0.319999 2.879997,-0.16 3.200005,-0.16 3.199997,-0.16 -0.480003,0.64 V 0.48 L 72,1.12 H 0.48 L 0.96,0.48 Z"
+               style="fill:#000000;fill-opacity:0.98438;fill-rule:nonzero;stroke:none"
+               id="path243" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g245"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(18194.4,3321.76)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text249"><tspan
+             x="0 160.5632 232.6528 370.27838 507.90399 671.74396 779.87836"
+             y="0"
+             sodipodi:role="line"
+             id="tspan247">Ticket</tspan></text>
+      </g>
+      <g
+         id="g251"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(18380,3722.72)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text255"><tspan
+             x="0 98.304001 173.67039 249.03679"
+             y="0"
+             sodipodi:role="line"
+             id="tspan253">file</tspan></text>
+      </g>
+      <g
+         id="g257">
+        <path
+           d="m 822.71997,152.16 h 40.32001 v 28.95999 h -40.32001 z"
+           style="fill:#f8cbad;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path259" />
+      </g>
+      <g
+         id="g261">
+        <path
+           d="m 822.71997,152.16 h 40.32001 v 28.95999 h -40.32001 z"
+           style="fill:none;stroke:#f8cbad;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path263" />
+      </g>
+      <g
+         id="g265"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(15576,3228.96)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text269"><tspan
+             x="0 85.1968"
+             y="0"
+             sodipodi:role="line"
+             id="tspan267">IR</tspan></text>
+      </g>
+      <g
+         id="g271"
+         transform="scale(0.035645)">
+        <text
+           transform="translate(23754.6,4964.6401)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text275"><tspan
+             x="0"
+             y="0"
+             id="tspan273">n</tspan></text>
+      </g>
+      <g
+         id="g277">
+        <path
+           d="m 858.08002,108.8 h 78.07995 v 214.24001 h -78.07995 z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path279" />
+      </g>
+      <g
+         id="g281">
+        <path
+           d="m 858.08002,108.8 h 78.07995 v 214.24001 h -78.07995 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path283" />
+      </g>
+      <g
+         id="g285">
+        <path
+           d="m 866.71997,153.44 h 60.96002 v 65.12 h -60.96002 z"
+           style="fill:#c5e0b4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path287" />
+      </g>
+      <g
+         id="g289">
+        <path
+           d="m 866.71997,153.44 h 60.96002 v 65.12 h -60.96002 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path291" />
+      </g>
+      <g
+         id="g293"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(16554.6,3390.5601)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text297"><tspan
+             x="0 281.80478 455.47519"
+             y="0"
+             sodipodi:role="line"
+             id="tspan295">MC</tspan></text>
+      </g>
+      <g
+         id="g299"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(16440.801,3788.48)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text303"><tspan
+             x="0 170.3936 334.23358 507.90399"
+             y="0"
+             sodipodi:role="line"
+             id="tspan301">Repo</tspan></text>
+      </g>
+      <g
+         id="g305"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(16108.6,2522.72)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text309"><tspan
+             x="0 176.94719 334.23358 471.85919 609.4848 776.60156 946.99518"
+             y="0"
+             sodipodi:role="line"
+             id="tspan307">Backend</tspan></text>
+      </g>
+      <g
+         id="g311">
+        <path
+           d="m 305.12,160.48 h 34.55999 v 24.96 H 305.12 Z"
+           style="fill:#f8cbad;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path313" />
+      </g>
+      <g
+         id="g315">
+        <path
+           d="m 305.12,160.48 h 34.55999 v 24.96 H 305.12 Z"
+           style="fill:none;stroke:#f8cbad;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path317" />
+      </g>
+      <g
+         id="g319"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(5901.2798,3345.6001)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text323"><tspan
+             x="0 85.1968"
+             y="0"
+             sodipodi:role="line"
+             id="tspan321">IR</tspan></text>
+      </g>
+      <g
+         id="g325"
+         transform="translate(292.48001,183.52)">
+        <g
+           id="g327"
+           clip-path="url(#clipPath331)">
+          <path
+             d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.24,-2.56 16,0.32 10.24,3.2 Z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path333" />
+        </g>
+      </g>
+      <g
+         id="g335">
+        <path
+           d="M 335.51999,110.88 H 833.91998 V 325.12 H 335.51999 Z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path337" />
+      </g>
+      <g
+         id="g339">
+        <path
+           d="M 335.51999,110.88 H 833.91998 V 325.12 H 335.51999 Z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path341" />
+      </g>
+      <g
+         id="g343">
+        <path
+           d="m 698.88,169.44 h 40.32001 v 28.8 H 698.88 Z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path345" />
+      </g>
+      <g
+         id="g347">
+        <path
+           d="m 698.88,169.44 h 40.32001 v 28.8 H 698.88 Z"
+           style="fill:none;stroke:#8faadc;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path349" />
+      </g>
+      <g
+         id="g351"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(13259.8,3549.1201)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text355"><tspan
+             x="0 85.1968"
+             y="0"
+             sodipodi:role="line"
+             id="tspan353">IR</tspan></text>
+      </g>
+      <g
+         id="g357"
+         transform="scale(0.035645)">
+        <text
+           transform="translate(20280.301,5444.7998)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text361"><tspan
+             x="0"
+             y="0"
+             id="tspan359">1</tspan></text>
+      </g>
+      <g
+         id="g363"
+         transform="translate(618.71997,183.52)">
+        <g
+           id="g365"
+           clip-path="url(#clipPath369)">
+          <path
+             d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.24,-2.56 16,0.32 10.24,3.2 Z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path371" />
+        </g>
+      </g>
+      <g
+         id="g373">
+        <path
+           d="M 772.96002,170.56 H 830.56 v 26.55999 h -57.59998 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path375" />
+      </g>
+      <g
+         id="g377">
+        <path
+           d="M 772.96002,170.56 H 830.56 v 26.55999 h -57.59998 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path379" />
+      </g>
+      <g
+         id="g381"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(16568,3989.28)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text385"><tspan
+             x="0 160.5632 317.84958 445.64478"
+             y="0"
+             sodipodi:role="line"
+             id="tspan383">Pass</tspan></text>
+      </g>
+      <g
+         id="g387"
+         transform="scale(0.031724)">
+        <text
+           transform="translate(25616.199,6077.4399)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text391"><tspan
+             x="0"
+             y="0"
+             id="tspan389">n</tspan></text>
+      </g>
+      <g
+         id="g393">
+        <path
+           d="m 734.56,169.44 h 33.76001 v 28.8 H 734.56 Z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path395" />
+      </g>
+      <g
+         id="g397">
+        <path
+           d="m 734.56,169.44 h 33.76001 v 28.8 H 734.56 Z"
+           style="fill:none;stroke:#8faadc;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path399" />
+      </g>
+      <g
+         id="g401"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(13942.1,3549.1201)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text405"><tspan
+             x="0"
+             y="0"
+             id="tspan403">…</tspan></text>
+      </g>
+      <g
+         id="g407">
+        <g
+           id="g409"
+           clip-path="url(#clipPath413)">
+          <g
+             id="g415"
+             transform="translate(727.67999,183.52)">
+            <path
+               d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.08,-2.56 16,0.32 10.08,3.2 Z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path417" />
+          </g>
+          <g
+             id="g419"
+             transform="translate(756.96002,183.52)">
+            <path
+               d="M 0,0 H 11.04 V 0.64 H 0 Z M 10.08,-2.56 16,0.32 10.08,3.2 Z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path421" />
+          </g>
+          <g
+             id="g423"
+             transform="translate(308.64001,183.52)">
+            <path
+               d="M 0,0 H 21.76 V 0.64 H 0 Z m 20.799999,-2.56 5.76,2.88 -5.76,2.88 z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path425" />
+          </g>
+          <g
+             id="g427"
+             transform="translate(429.76001,183.52)">
+            <path
+               d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.24,-2.56 16,0.32 10.24,3.2 Z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path429" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g431">
+        <path
+           d="m 635.84003,170.56 h 57.75995 v 26.55999 h -57.75995 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path433" />
+      </g>
+      <g
+         id="g435">
+        <path
+           d="m 635.84003,170.56 h 57.75995 v 26.55999 h -57.75995 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path437" />
+      </g>
+      <g
+         id="g439"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(13678.9,3989.28)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text443"><tspan
+             x="0 160.5632 321.1264 448.9216"
+             y="0"
+             sodipodi:role="line"
+             id="tspan441">Pass</tspan></text>
+      </g>
+      <g
+         id="g445"
+         transform="scale(0.031724)">
+        <text
+           transform="translate(21304,6077.4399)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text449"><tspan
+             x="0"
+             y="0"
+             id="tspan447">1</tspan></text>
+      </g>
+      <g
+         id="g451"
+         transform="translate(691.84003,183.52)">
+        <g
+           id="g453"
+           clip-path="url(#clipPath457)">
+          <path
+             d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.24,-2.56 16,0.32 10.24,3.2 Z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path459" />
+        </g>
+      </g>
+      <g
+         id="g461">
+        <path
+           d="m 340.32001,152.32001 h 95.03998 V 217.44 h -95.03998 z"
+           style="fill:#c5e0b4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path463" />
+      </g>
+      <g
+         id="g465">
+        <path
+           d="m 340.32001,152.32001 h 95.03998 V 217.44 h -95.03998 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path467" />
+      </g>
+      <g
+         id="g469"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(7843.52,3611.2)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text473"><tspan
+             x="0 173.67039 334.23358 504.6272 678.29761"
+             y="0"
+             sodipodi:role="line"
+             id="tspan471">Repo</tspan></text>
+      </g>
+      <g
+         id="g475"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(7532.96,4012.96)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text479"><tspan
+             x="0 285.0816 442.36798 547.22559 704.51196 878.18237 1032.192 1140.3264 1297.6128"
+             y="0"
+             sodipodi:role="line"
+             id="tspan477">Metadata</tspan></text>
+      </g>
+      <g
+         id="g481"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(7431.8398,4411.2002)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text485"><tspan
+             x="0 209.71519 370.27838 543.94879 704.51196 812.64636 969.9328 1078.0671 1153.4336 1327.104"
+             y="0"
+             sodipodi:role="line"
+             id="tspan483">Generation</tspan></text>
+      </g>
+      <g
+         id="g487">
+        <path
+           d="m 445.12,154.39999 h 72 V 219.52 h -72 z"
+           style="fill:#c5e0b4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path489" />
+      </g>
+      <g
+         id="g491">
+        <path
+           d="m 445.12,154.39999 h 72 V 219.52 h -72 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path493" />
+      </g>
+      <g
+         id="g495"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(9807.8398,3854.24)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text499"><tspan
+             x="0 176.94719 337.51041 511.18079"
+             y="0"
+             sodipodi:role="line"
+             id="tspan497">Repo</tspan></text>
+      </g>
+      <g
+         id="g501"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(9635.6797,4255.8398)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text505"><tspan
+             x="0 170.3936 285.0816 455.47519 629.14557 701.23517 878.18237"
+             y="0"
+             sodipodi:role="line"
+             id="tspan503">Pruning</tspan></text>
+      </g>
+      <g
+         id="g507">
+        <path
+           d="m 528.64001,154.39999 h 95.20002 V 219.52 h -95.20002 z"
+           style="fill:#c5e0b4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path509" />
+      </g>
+      <g
+         id="g511">
+        <path
+           d="m 528.64001,154.39999 h 95.20002 V 219.52 h -95.20002 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path513" />
+      </g>
+      <g
+         id="g515"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(11340,3854.24)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text519"><tspan
+             x="0 203.16159 363.72479 524.28796 694.68158 770.04797 976.48639 1051.8528 1225.5232 1395.9167 1556.48 1631.8463"
+             y="0"
+             sodipodi:role="line"
+             id="tspan517">Dead Global</tspan></text>
+      </g>
+      <g
+         id="g521"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(11400.8,4255.8398)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text525"><tspan
+             x="0 157.28639 235.9296 311.29599 573.44 652.08319 822.47681 979.76318 1087.8976 1163.2639 1336.9343"
+             y="0"
+             sodipodi:role="line"
+             id="tspan523">Elimination</tspan></text>
+      </g>
+      <g
+         id="g527"
+         transform="translate(514.71997,183.52)">
+        <g
+           id="g529"
+           clip-path="url(#clipPath533)">
+          <path
+             d="M 0,0 H 11.2 V 0.64 H 0 Z M 10.24,-2.56 16,0.32 10.24,3.2 Z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path535" />
+        </g>
+      </g>
+      <g
+         id="g537"
+         transform="scale(0.041704)">
+        <text
+           transform="translate(17314.4,6149.9199)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text541"><tspan
+             x="0 81.919998 252.3136 380.1088 543.94879 658.63678 766.77118 838.86078 940.44159 1051.8528 1209.1392 1363.1488 1622.016 1782.5791 1952.9728 2061.1072 2192.1792"
+             y="0"
+             sodipodi:role="line"
+             id="tspan539">Insert fragments</tspan></text>
+      </g>
+      <g
+         id="g543"
+         transform="scale(0.041704)">
+        <text
+           transform="translate(17314.4,6548.96)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text547"><tspan
+             x="0 157.28639 327.67999 498.07358 576.7168 711.06561 881.45917 1143.6031 1310.72 1389.3632 1464.7296 1618.7391 1726.8735 1802.24 1975.9104 2149.5808"
+             y="0"
+             sodipodi:role="line"
+             id="tspan545">and compilations</tspan></text>
+      </g>
+      <g
+         id="g549"
+         transform="translate(480.79999,219.52)">
+        <g
+           id="g551"
+           clip-path="url(#clipPath555)">
+          <path
+             d="M 0,0 V 18.08 H 138.39999 V 17.280001 H 0.32 L 0.64,17.6 V 0 Z M 137.44,20.639999 143.2,17.6 137.44,14.72 Z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path557" />
+        </g>
+      </g>
+      <g
+         id="g559"
+         transform="scale(0.041704)">
+        <text
+           transform="translate(12058.2,6123.2002)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text563"><tspan
+             x="0 150.7328 226.0992 396.4928 566.88641 642.25281 747.11041 920.78076 1081.344 1159.9872 1317.2736 1458.176 1533.5424 1661.3375 1769.4719 1844.8384 2015.2319 2169.2415"
+             y="0"
+             sodipodi:role="line"
+             id="tspan561">Find the existing</tspan></text>
+      </g>
+      <g
+         id="g565"
+         transform="scale(0.041704)">
+        <text
+           transform="translate(12058.2,6525.9199)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text569"><tspan
+             x="0 98.304001 206.4384 363.72479 517.73438 779.87836 943.71838 1114.1119 1218.9696"
+             y="0"
+             sodipodi:role="line"
+             id="tspan567">fragments</tspan></text>
+      </g>
+      <g
+         id="g571">
+        <g
+           id="g573"
+           clip-path="url(#clipPath577)">
+          <g
+             id="g579">
+            <path
+               d="m 622.08002,267.84 h 89.27996 v 31.67999 c -44.64001,0 -44.64001,12 -89.27996,5.12002 z"
+               style="fill:#548235;fill-opacity:1;fill-rule:evenodd;stroke:none"
+               id="path581" />
+          </g>
+          <g
+             id="g583"
+             transform="translate(621.44,267.35999)">
+            <path
+               d="m 0,0 h 90.400002 v 32.639999 h -2.560006 v 0 h -1.919998 v 0 h -2.080002 l -1.759994,0.16 v 0 l -3.68,0.16 v 0 l -3.360001,0.16 v 0 L 72,33.439999 v -0.16 l -3.040001,0.319999 v 0 l -2.879997,0.480004 v 0 l -2.560002,0.32 v 0 l -2.560001,0.319999 v 0 l -2.559997,0.48 v 0 L 56.16,35.68 v 0 L 53.919998,36 v 0 L 51.68,36.48 l -2.080002,0.479999 -4.319999,0.799999 -4.16,0.800003 -2.239998,0.32 -2.080002,0.32 -2.399997,0.16 L 32.16,39.68 29.6,39.84 H 27.040001 24.32 21.6 L 18.559999,39.68 15.36,39.52 12,39.200001 l -3.68,-0.32 -1.92,-0.32 -1.92,-0.159999 -1.92,-0.32 L 0,37.759998 Z m 0.96,37.279999 -0.32,-0.48 2.08,0.32 v 0 l 1.92,0.32 v 0 l 1.92,0.159999 v 0 l 1.92,0.32 v 0 L 12,38.240002 v 0 l 3.36,0.319999 v 0 l 3.199999,0.16 v 0 l 3.040001,0.16 v 0 h 2.72 v 0 h 2.720001 v 0 l 2.559999,-0.16 v 0 H 32 v 0 l 2.400002,-0.319999 v 0 l 2.239997,-0.16 v 0 l 2.080002,-0.320004 v 0 l 2.239998,-0.32 v 0 l 4.16,-0.799999 v 0 L 49.279999,36 51.52,35.52 53.759998,35.040001 56,34.720001 l 2.240002,-0.479999 2.559997,-0.480004 2.560002,-0.319999 2.720001,-0.32 2.720001,-0.48 3.039993,-0.319999 3.200005,-0.16 3.360001,-0.32 3.68,-0.16 h 1.759994 1.920006 2.079994 2.080002 l -0.479996,0.48 V 0.48 l 0.479996,0.48 H 0.64 L 1.12,0.48 Z"
+               style="fill:#000000;fill-opacity:0.98438;fill-rule:nonzero;stroke:none"
+               id="path585" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g587"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(11889.3,5416.48)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text591"><tspan
+             x="0 173.67039 249.03679 403.04639 576.7168 734.00317 815.92316 986.31677"
+             y="0"
+             sodipodi:role="line"
+             id="tspan589">Clang.db</tspan></text>
+      </g>
+      <g
+         id="g593">
+        <path
+           d="m 624,223.03999 h 85.28003 V 251.36 H 624 Z"
+           style="fill:#c5e0b4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path595" />
+      </g>
+      <g
+         id="g597">
+        <path
+           d="m 624,223.03999 h 85.28003 V 251.36 H 624 Z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path599" />
+      </g>
+      <g
+         id="g601"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(12044.8,4548.6401)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text605"><tspan
+             x="0 170.3936 294.91199 403.04639 573.44 684.8512"
+             y="0"
+             sodipodi:role="line"
+             id="tspan603">pstore</tspan></text>
+      </g>
+      <g
+         id="g607"
+         transform="translate(665.44,256.32001)">
+        <g
+           id="g609"
+           clip-path="url(#clipPath613)">
+          <path
+             d="M 0,0 V 6.56 H 0.48 V 0 Z M 3.2,0.96 0.32,-4.96 -2.56,0.96 Z M -2.56,5.6 0.32,11.52 3.2,5.6 Z"
+             style="fill:#44546a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path615" />
+        </g>
+      </g>
+      <g
+         id="g617">
+        <path
+           d="m 246.39999,111.68 h 63.36002 v 214.24001 h -63.36002 z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path619" />
+      </g>
+      <g
+         id="g621">
+        <path
+           d="m 246.39999,111.68 h 63.36002 v 214.24001 h -63.36002 z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path623" />
+      </g>
+      <g
+         id="g625"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(4835.8398,3803.52)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text629"><tspan
+             x="0 173.67039 249.03679 406.32318 576.7168"
+             y="0"
+             sodipodi:role="line"
+             id="tspan627">Clang</tspan></text>
+      </g>
+      <g
+         id="g631"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(4844.7998,4204.48)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text635"><tspan
+             x="0 154.0096 258.86719 432.5376 606.20801"
+             y="0"
+             sodipodi:role="line"
+             id="tspan633">Front</tspan></text>
+      </g>
+      <g
+         id="g637"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(4949.6001,4602.5601)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text641"><tspan
+             x="0 160.5632 330.95679"
+             y="0"
+             sodipodi:role="line"
+             id="tspan639">End</tspan></text>
+      </g>
+      <g
+         id="g643">
+        <g
+           id="g645"
+           clip-path="url(#clipPath649)">
+          <g
+             id="g651"
+             transform="translate(830.56,183.52)">
+            <path
+               d="m 0,0 31.360001,1.76 v 0.8 L 0,0.64 Z M 30.559999,-0.8 36.16,2.4 30.24,4.96 Z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path653" />
+          </g>
+          <g
+             id="g655"
+             transform="translate(897.59998,218.56)">
+            <path
+               d="M 0,0 V 19.040001 H -183.36 V 18.24 H -0.32 L -0.8,18.559999 V 0 Z m -182.39999,21.6 -5.92002,-3.040001 5.92002,-2.879999 z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path657" />
+          </g>
+          <g
+             id="g659"
+             transform="translate(927.67999,186.72)">
+            <path
+               d="M 0,0 H 24 V 0.48 H 0 Z m 23.040001,-2.72 5.759998,3.04 -5.759998,2.88 z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path661" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g663">
+        <path
+           d="m 149.44,111.68 h 83.52001 V 326.07999 H 149.44 Z"
+           style="fill:#8faadc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path665" />
+      </g>
+      <g
+         id="g667">
+        <path
+           d="m 149.44,111.68 h 83.52001 V 326.07999 H 149.44 Z"
+           style="fill:none;stroke:#000000;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+           id="path669" />
+      </g>
+      <g
+         id="g671"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(3103.2,3605.9199)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text675"><tspan
+             x="0 131.07199 291.63519 429.2608 540.672 714.34241 871.62878 946.99518"
+             y="0"
+             sodipodi:role="line"
+             id="tspan673">Textual</tspan></text>
+      </g>
+      <g
+         id="g677"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(3043.3601,4004)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text681"><tspan
+             x="0 203.16159 360.448 491.51999 661.91357 737.27997 910.95038 1064.96"
+             y="0"
+             sodipodi:role="line"
+             id="tspan679">Hashing</tspan></text>
+      </g>
+      <g
+         id="g683"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(2950.5601,4404.96)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text687"><tspan
+             x="0 170.3936 271.9744 347.34079 498.07358 671.74396 842.13757 950.27197 1087.8976 1255.0144"
+             y="0"
+             sodipodi:role="line"
+             id="tspan685">of Source</tspan></text>
+      </g>
+      <g
+         id="g689"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(3345.6001,4803.04)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text693"><tspan
+             x="0 150.7328 226.0992 298.18878"
+             y="0"
+             sodipodi:role="line"
+             id="tspan691">File</tspan></text>
+      </g>
+      <g
+         id="g695">
+        <g
+           id="g697"
+           clip-path="url(#clipPath701)">
+          <g
+             id="g703"
+             transform="translate(234.08,181.60001)">
+            <path
+               d="M 0,0 H 5.44 V 185.60001 L 5.12,185.28 h 328.32 v 0.64 H 4.64 V 0.48 L 5.12,0.8 H 0 Z m 332.32001,182.72 5.91998,2.88001 -5.91998,2.87999 z"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               id="path705" />
+          </g>
+          <g
+             id="g707"
+             transform="translate(572.32001,389.12)">
+            <path
+               d="M 0,0 C 48.32,5.92 48.32,-6.08 96.800003,-6.08 V -37.439999 H 0 Z m 8,-37.439999 v -4.159999 h 96 V -9.92 c -3.68,0 -7.199997,0.16 -7.199997,0.16 v -27.679999 z m 7.52,-4.159999 v -3.840001 h 96.8 V -14.08 c -4.16,0 -8.32,0.16 -8.32,0.16 v -27.679998 z"
+               style="fill:#7030a0;fill-opacity:1;fill-rule:evenodd;stroke:none"
+               id="path709" />
+          </g>
+          <g
+             id="g711"
+             transform="translate(572.32001,351.67999)">
+            <path
+               d="M 0,0 H 96.800003 V 31.360001 C 48.32,31.360001 48.32,43.360001 0,37.439999 Z m 8,0 v -4.16 h 96 v 31.68 c -3.68,0 -7.199997,0.16 -7.199997,0.16 M 15.52,-4.16 V -8 h 96.8 V 23.360001 C 108.16,23.360001 104,23.52 104,23.52"
+               style="fill:none;stroke:#41719c;stroke-width:0.96;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+               id="path713" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="g715"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(11162.1,7038.3999)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text719"><tspan
+             x="0 134.3488 294.91199 429.2608 602.93121 766.77118"
+             y="0"
+             sodipodi:role="line"
+             id="tspan717">caches</tspan></text>
+      </g>
+      <g
+         id="g721"
+         transform="translate(688.47998,366.72)">
+        <g
+           id="g723"
+           clip-path="url(#clipPath727)">
+          <path
+             d="m 0,0 h 259.67999 v -180.16 l -0.32,0.32 h 9.12002 v -0.64 H 258.88 V -0.32 l 0.47999,-0.48 H 0 Z m 267.51999,-177.28 5.76001,-2.88 -5.76001,-2.87999 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path729" />
+        </g>
+      </g>
+      <g
+         id="g731"
+         transform="scale(0.053467)">
+        <text
+           transform="translate(3100.3201,7193.9199)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text735"><tspan
+             x="0 167.11679 278.52798 452.19839 602.93121 711.06561 871.62878 1130.496 1205.8624 1376.256 1540.0959 1710.4896 1884.1599 2015.2319 2087.3215 2195.4561 2365.8496 2483.8145 2706.6367 2863.9231 3037.5935 3211.2639 3283.3535 3420.9792 3555.3279 3709.3374 3846.9631 4020.6335"
+             y="0"
+             sodipodi:role="line"
+             id="tspan733">Program Repositoryand ccache</tspan></text>
+      </g>
+      <g
+         id="g737"
+         transform="scale(0.047407)">
+        <text
+           transform="translate(5491.2002,7614.0801)"
+           style="font-variant:normal;font-weight:normal;font-size:327.68px;font-family:F1;-inkscape-font-specification:F1;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="text741"><tspan
+             x="0 209.71519 380.1088 521.01117 691.40479 851.96796 1022.3616 1173.0944 1336.9343 1510.6047 1585.9712 1687.552 1766.1952 1838.2848 2005.4016 2129.9199 2221.6704 2290.4832 2451.0464 2526.4128 2667.3152 2804.9407 2962.2271 3073.6384 3152.2815 3276.8 3384.9343 3558.6047 3666.739 3827.3022 4004.2495 4076.3391 4154.9824 4325.376 4397.4653 4531.8145 4692.3774 4830.0029 5000.3965 5164.2368"
+             y="0"
+             sodipodi:role="line"
+             id="tspan739">Unchanged files: Ticket stored in caches</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
