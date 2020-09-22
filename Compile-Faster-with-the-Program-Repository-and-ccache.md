@@ -89,4 +89,4 @@ Now Fig.9 shows the percentage of the compilation time for multiple builds compa
 * The program repository can shorten compiler back-end time by 77% for the second time LLVM build compared to the ELF.
 
 * For both build and rebuild, Repo+ccache together achieves much faster builds than using either of them individually.
-For the build, the total compilation time has up to 62% reduction whilst the rebuild has up to 69% reduction.
+For the build, the total compilation time has up to 62% reduction whilst the rebuild has up to 76% reduction.
