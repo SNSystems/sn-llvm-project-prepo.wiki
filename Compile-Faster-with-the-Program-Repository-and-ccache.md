@@ -46,12 +46,12 @@ As an example of the benefit, Fig.3 shows -ftime-trace output compiling SemaDecl
 
 ccache is a compiler caching tool which uses textual hashing of the source files. It speeds up recompilation by caching previous compilations and detecting when the same compilation is being done again. When used to build a large project, the ccache cache can quickly become invalid due to the frequency of header file changes. The ccache implementation is illustrated in Fig.5.
 
-<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/ccache_design.png"></div>
+<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/ccache_design.svg"></div>
 <center>Fig.5 The ccahe implementation</center><br />
 
 ccache reduces the build time for unchanged files, whereas Repo reduces the build time even for changed files. Using Repo+ccache together achieves much faster builds. The implementation in LLVM is illustrated in Fig.6.
 
-<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/repo_and_ccache_design.png"></div>
+<div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/repo_and_ccache_design.svg"></div>
 <center>Fig.6 The Repo and ccahe implementation</center><br />
 
 ## Repo and ccache Build Results for the Upstream LLVM and Clang Project
