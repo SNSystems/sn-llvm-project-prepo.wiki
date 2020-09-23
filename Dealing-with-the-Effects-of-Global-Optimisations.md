@@ -99,7 +99,7 @@ int b(void) { return z.2() + s2; }
 int c(void) { return z.2() + s3; }
 ~~~
 
-This code passes through each of the compiler’s code-generation passes before reaching the “repo object writer” stage to emit the final binary. This phase writes the newly generated fragments and builds a [compilation record](https://github.com/SNSystems/llvm-project-prepo/wiki/Glossary#compilation) re-assembling the definitions present in the original compilation along with any linked fragments. Here, `a()` and `z.1()` are added.
+This code passes through each of the compiler’s code-generation passes before reaching the “repo object writer” stage to emit the final binary. This phase writes the newly generated fragments and builds a [compilation record](https://github.com/SNSystems/llvm-project-prepo/wiki/Glossary#compilation) re-assembling the definitions present in the original compilation along with any linked definitions. Here, `a()` and `z.1()` are added.
 
 Now to view the representation of this code in the repository:
 
