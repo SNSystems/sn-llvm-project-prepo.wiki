@@ -1,4 +1,4 @@
-This page shows the Program Repository (Pepo) and ccache together achieve much faster build.
+This page shows the Program Repository (Repo) and ccache together achieve much faster build.
 
 ## Table of Contents
 
@@ -19,7 +19,11 @@ llvm-project-prepo (Repo) is an LLVM/Clang compiler with program repository supp
 
 The process of building LLVM with the Repo compiler is documented [here](https://github.com/SNSystems/llvm-project-prepo/wiki/Build-LLVM-with-the-Repo-Compiler).
 
-For now, we use an additional tool, repo2obj, to create ELF files from the program repository which enables us to link on Linux. We compared three full builds: 1. ELF as a baseline, 2. First run with Repo (no database). This records objects into the repository and measures the overhead for a build, and 3. Second run with Repo after ninja clean (with existing database). This build uses objects stored in the repository.
+For now, we use an additional tool, repo2obj, to create ELF files from the program repository which enables us to link on Linux. We compared three full builds: 
+
+1. ELF as a baseline
+2. First run with Repo (no database). This records objects into the repository and measures the overhead for a build
+3. Second run with Repo after ninja clean (with existing database). This build uses objects stored in the repository.
 
 This comparison was run with the Repo release compiler (llvm-project-prepo commit: 96e2af12 and pstore commit: 2022f6e4).
 
@@ -47,16 +51,21 @@ As an example of the benefit, Fig.3 shows -ftime-trace output compiling SemaDecl
 ccache is a compiler caching tool which uses textual hashing of the source files. It speeds up recompilation by caching previous compilations and detecting when the same compilation is being done again. When used to build a large project, the ccache cache can quickly become invalid due to the frequency of header file changes. The ccache implementation is illustrated in Fig.5.
 
 <div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/ccache_design.svg"></div>
-<center>Fig.5 The ccahe implementation</center><br />
+<center>Fig.5 The ccache implementation</center><br />
 
 ccache reduces the build time for unchanged files, whereas Repo reduces the build time even for changed files. Using Repo+ccache together achieves much faster builds. The implementation in LLVM is illustrated in Fig.6.
 
 <div style="text-align:center"><img src="images/time-trace-EuroLLVM2020/repo_and_ccache_design.svg"></div>
-<center>Fig.6 The Repo and ccahe implementation</center><br />
+<center>Fig.6 The Repo and ccache implementation</center><br />
 
 ## Repo and ccache Build Results for the Upstream LLVM and Clang Project
 
-The different cmake flags are shown in the Table.1. We ran 4 different test runs: 1. ELF as a baseline, 2. Build with Repo only, 3. Build with ccache only, and 4. Build with Repo+ccache. The compilation time is measured by adding -ftime-trace to all files and analysed with ClangBuildAnalyzer.
+The different cmake flags are shown in the Table.1. We ran 4 different test runs:
+
+1. ELF as a baseline
+2. Build with Repo only
+3. Build with ccache only
+4. Build with Repo+ccache. The compilation time is measured by adding -ftime-trace to all files and analysed with ClangBuildAnalyzer.
 
 
 | Title | Triple | Extra CMake Flags |
@@ -87,6 +96,4 @@ Now Fig.9 shows the percentage of the compilation time for multiple builds compa
 ## Conclusion
 
 * The program repository can shorten compiler back-end time by 77% for the second time LLVM build compared to the ELF.
-
-* For both build and rebuild, Repo+ccache together achieves much faster builds than using either of them individually.
-For the build, the total compilation time has up to 62% reduction whilst the rebuild has up to 76% reduction.
+* For both build and rebuild, Repo+ccache together achieves much faster builds than using either of them individually. For the build, the total compilation time has up to 62% reduction whilst the rebuild has up to 76% reduction.
