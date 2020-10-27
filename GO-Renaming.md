@@ -37,7 +37,7 @@ void h(void) {
 void j(void) {
     printf ("Ipsum\n");
 }
-~~~~
+~~~
 
 Taking these three simple source files, it’s fairly obvious that we should be generating exactly 2 fragments for these compilations: `f()` and `h()` are identical, as are `g()` and `j()`. However, what actually happens is a little different:
 
@@ -65,13 +65,13 @@ Taking these three simple source files, it’s fairly obvious that we should be 
 
 The reason that the fragments don’t match up is known: in each case an optimization is deleting the string passed to `printf()` and replacing with a new version without the trailing '\n' and then calling `puts()` instead. The new string object must have internal linkage and be named in such a way that it doesn’t clash with any existing names. This gives us:
 
-| compilation | fragment | dependents |
+| Compilation | Fragment | Linked definitions |
 ------------- | ---------| ---------- |
-| a.c | `f` → _hash(f)_ | str |
-| b.c | `g` → _hash(g)_ | str |
-| c.c | `h` → _hash(f)_ <br> `j` → _hash(j)_ | str <br> str.2 |
+| a.c | `f` → _hash(f)_ | { str } |
+| b.c | `g` → _hash(g)_ | { str } |
+| c.c | `h` → _hash(f)_ <br> `j` → _hash(j)_ | { str } <br> { str.2 } |
 
-Our back-end code understands and can handle the relationship between the fragment and its ”dependent” fragment(s). That’s great but this behaviour still creates a problem for us. The name for new GOs created by the optimizer  ("str" and "str.2" above) are specific to their compilation: they’re named to avoid clashes there. This obviously doesn’t guarantee that the same will be true in other compilations and we’d like to be able to “materialize” the definitions of these functions in other contexts. It also means that the exact collection of fragments that we produce will change if the order of the functions changes: not ideal.
+Our back-end code understands and can handle the relationship between the fragment and its <a href="https://github.com/SNSystems/llvm-project-prepo/wiki/Glossary#linked-definition">linked definition(s)</a>. That’s great but this behaviour still creates a problem for us. The name for new GOs created by the optimizer  ("str" and "str.2" above) are specific to their compilation: they’re named to avoid clashes there. This obviously doesn’t guarantee that the same will be true in other compilations and we’d like to be able to “materialize” the definitions of these functions in other contexts. It also means that the exact collection of fragments that we produce will change if the order of the functions changes: not ideal.
 
 ## A Possible Solution
 
@@ -79,11 +79,11 @@ In the repo code, we have a significant advantage over the conventional code whe
 
 This should allow us to create names that are guaranteed unique by stiching the optimizer’s base-name (“str” in this case) together with the hash and a further  value where more than one object is created for an individual fragment. Reworking the table above:
 
-| compilation | fragment | dependents |
+| Compilation | Fragment | Linked definitions |
 ------------- | ---------| ---------- |
-| a.c | `f` → _hash(f)_ | str._hash(f)_ |
-| b.c | `g` → _hash(g)_ | str._hash(g)_ |
-| c.c | `h` → _hash(f)_ <br> `j` → _hash(g)_ | str._hash(f)_ <br> str._hash(g)_ |
+| a.c | `f` → _hash(f)_ | { str._hash(f)_ } |
+| b.c | `g` → _hash(g)_ | { str._hash(g)_ } |
+| c.c | `h` → _hash(f)_ <br> `j` → _hash(g)_ | { str._hash(f)_ } <br> { str._hash(g)_ } |
 
 Here’s the same output in (psuedo) pstore-dump format:
 
