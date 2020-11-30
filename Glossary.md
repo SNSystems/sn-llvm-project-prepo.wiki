@@ -9,12 +9,6 @@ The terms below have specific meaning when used in the context of the program re
 The results of the compiler translating an individual <a href="#translation-unit">translation unit</a>. A structure containing: the compilation <a href="#triple">triple</a>; path of the original <a href="#ticket-file">ticket file</a> (where available; used during garbage collection); and zero-or-more <a href="#definition">definitions<a>.
 </dd>
 
-
-<dt><a name="compilation-member">Compilation member</a></dt>
-<dd>
-The original term for what we’re now calling <a href="#definition">definition</a>.
-</dd>
-
 <dt><a name="definition">Definition</a></dt>
 <dd>
 A definition of an individual named function or global data object. A structure containing: the name of the entity; an associated <a href="#fragment">fragment</a>; a <a href="#linkage">linkage type</a>. Associates a name with the <a href="#fragment-entry-point">fragment entry-point</a> of the attached <a href="#fragment">fragment</a>.
