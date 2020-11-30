@@ -16,7 +16,9 @@ A definition of an individual named function or global data object. A structure 
 
 <dt><a name="external-fixup">External fixup</a></dt>
 <dd>
-A reference relative to the <a href="#fragment-entry-point">fragment entry-point</a> of a named program entity and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.
+<p>A reference relative to the <a href="#fragment-entry-point">fragment entry-point</a> of a named program entity and an ABI-specific type-code describing of the action to be performed when <a href="#relocation">relocating</a> the owning section.</p>
+
+<p>The name is provided as a member of the external-fixup structure. This is mapped to a corresponding <a href="#definition">definition</a> at link-time once the global symbol table has been built.<p>
 </dd>
 
 <dt><a name="fragment">Fragment</a></dt>
