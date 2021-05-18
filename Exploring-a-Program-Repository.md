@@ -6,7 +6,7 @@ Note that the first two tools default to use a pstore file named “clang.db” 
 
 This is a simple tool to extract the compilation digest from a ticket file. 
 
-~~~
+~~~bash
 $ repo-ticket-dump ticket.o
 910b1351c4706db2f8f2eb0c90cf4a99
 $ 
@@ -22,13 +22,13 @@ int foo (void) { return 1; }
 
 This might be compiled with a command such as:
 
-~~~
+~~~bash
 clang -c --target=x86_64-pc-linux-gnu-repo foo.c -o foo.o
 ~~~
 
 This will write results to a program repository named `clang.db` and produce a ticket file named `foo.o`. If we then use pstore-dump to examine the contents of the resulting compilation:
 
-~~~
+~~~bash
 pstore-dump --compilation=$(repo-ticket-dump foo.o) clang.db
 ~~~
 
@@ -61,24 +61,38 @@ A utility for dumping the names and digests from a compilation using its ticket 
 
 For example:
 
-    $ repo-fragments ticket.o
-    f:9f79e432840075c073e1b70610aabdd0
-    str:e88ce1bd9c14b6c379492240050ae7a8
-    $
+~~~bash
+$ repo-fragments ticket.o
+f:9f79e432840075c073e1b70610aabdd0
+str:e88ce1bd9c14b6c379492240050ae7a8
+$
+~~~
 
 Here ticket.o is a ticket file which references a compilation containing the names 'f' and 'str' with the fragment digests noted. By default, the tool will dump _all_ of the names from the compilation, but you can request one or more by name:
 
-    $ repo-fragments ticket.o f
-    f:9f79e432840075c073e1b70610aabdd0
+~~~bash
+$ repo-fragments ticket.o f
+f:9f79e432840075c073e1b70610aabdd0
+~~~
+
+If any of the names are not found in the compilation, the tool will return failure. In conjunction with the 'find' tool, this makes it possible to quickly find which compilation in a large build is responsible for defining a particular name:
+
+~~~bash
+find . -name \*.o -exec repo-fragments {} f \; -print
+~~~
+
+This will search the directory tree starting at the current working directory for files named *.o. For each one found, it will run repo-fragments. If this returns success — which it will do if the compilation contains a definition named ‘f’ — the name of the file is printed. A useful tool when understanding the reasons for a link failure.
 
 The --digest-only (-d) switch suppresses the symbol name, so:
 
-    $ repo-fragments --digest-only ticket.o f
-    9f79e432840075c073e1b70610aabdd0
+~~~bash
+$ repo-fragments --digest-only ticket.o f
+9f79e432840075c073e1b70610aabdd0
+~~~~
 
 This can be particularly useful to construct a command-line for the pstore-dump --fragment switch. For example, if you’d like to see the internals of the fragment used to define a function or variable named ‘f’:
 
-~~~
+~~~bash
 pstore-dump --fragment=$(repo-fragments --digest-only ticket.o f) clang.db
 ~~~
 
@@ -86,8 +100,6 @@ The command-line above will dump the contents of the fragment which corresponds 
 
 We can go further and dump multiple fragments by adding the --comma (-c) switch:
 
-~~~
+~~~bash
 pstore-dump --fragment=$(repo-fragments -d -c ticket.o) clang.db
 ~~~
-
-This will dump all of the fragments referenced by all of the definitions in ticket.o.
