@@ -1,4 +1,4 @@
-- **Standard system**. A machine running Linux with conventional gcc or clang build system installed. For example, an Ubuntu system the [build-essentials](https://packages.ubuntu.com/groovy/build-essential) package installed.
+- **Standard system**. A machine with conventional gcc or clang toolchain and standard library package installed. For example, an Ubuntu Linux system with the [build-essentials](https://packages.ubuntu.com/groovy/build-essential) package installed.
 The user has likely compiled [llvm-project-prepo](https://github.com/SNSystems/llvm-project-prepo) for themselves.
 
     Triple | Compile | Link
