@@ -3,7 +3,6 @@
 * [Internal symbols](#internal-symbols)
 * [The global symbol table](#the-global-symbol-table)
   * [Key](#key)
-  * [Tests](#tests)
 
 ## Internal Symbols
 
@@ -86,7 +85,7 @@ The current implementation treats `link_once_any`, `link_once_odr`, `weak_any`, 
 - ✓ — The new symbol is unconditionally accepted.
 - ✗ — The linker emits an error: probably “duplicate symbol”.
 - “Appends” — The new definition is added to the existing (order is given by the compilation’s ordinal value).
-- “Replaces” — The original symbol definition is discarded and replaced with the new.
+- “Replaces” — The original symbol definition is discarded and replaced with the new. Note that rld’s layout algorithm runs in parallel with symbol resolution. Consequently, space in the output file that was assigned to the original definition will be “leaked” and not reassigned.
 - “Ignored” — The new symbol definition is discarded; the original definition is not affected.
 - “Lowest Ordinal” — The linker chooses the definition from the compilation with the lowest ordinal value. If the new definition has a lower ordinal that the existing, the new replaces the existing; if the new ordinal is greater, the existing definition is retained. This ensures that the linker’s output is identical even whilst its use of threads makes the order of processing definitions unpredictable.
 - “Largest” — If the new symbol is larger than the existing, the new symbol Replaces the existing; if the sizes are equal, select the Lowest Ordinal; otherwise it is Ignored.
