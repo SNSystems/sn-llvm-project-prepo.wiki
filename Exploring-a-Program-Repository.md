@@ -14,7 +14,7 @@ $
 
 We can then use this in combination with pstore-dump to examine the contents of that compilation record. 
 
-For example, if a source file `foo.c` where to resemble the following:
+For example, if a source file `foo.c` were to resemble the following:
 
 ~~~C
 int foo (void) { return 1; }
