@@ -7,7 +7,9 @@ The user has likely compiled [llvm-project-prepo](https://github.com/SNSystems/l
     *‑musl‑repo | ✗ Fails. musl libc is not pre-installed. To compile, the user must build and install [musl-prepo](https://github.com/SNSystems/musl-prepo). | ✗ Fails. Runs rld. musl libc is not pre-installed. To link, the user must build and install [musl-prepo](https://github.com/SNSystems/musl-prepo).
     *‑gnu‑elf | ✓ Succeeds. As *-gnu-repo. | ✓ Succeeds. glibc is is available in `/usr/lib/x86_64-linux-gnu/libc.a`.
 
-- **Docker**. The [sndevelopment/llvm-prepo:latest](https://hub.docker.com/r/sndevelopment/llvm-prepo) docker image. Prepo-aware tools are pre-installed as are prepo builds of [musl-prepo](https://github.com/SNSystems/musl-prepo), [libcompiler-rt](https://github.com/SNSystems/llvm-project-prepo/tree/master/compiler-rt), [libunwind](https://github.com/SNSystems/llvm-project-prepo/tree/master/libunwind), [libcxxabi](https://github.com/SNSystems/llvm-project-prepo/tree/master/libcxxabi), and [libcxx](https://github.com/SNSystems/llvm-project-prepo/tree/master/libcxx).
+- **Docker**. **OBSOLETE**.
+
+  - Prepo-aware tools are pre-installed as are prepo builds of [musl-prepo](https://github.com/SNSystems/musl-prepo), [libcompiler-rt](https://github.com/SNSystems/llvm-project-prepo/tree/master/compiler-rt), [libunwind](https://github.com/SNSystems/llvm-project-prepo/tree/master/libunwind), [libcxxabi](https://github.com/SNSystems/llvm-project-prepo/tree/master/libcxxabi), and [libcxx](https://github.com/SNSystems/llvm-project-prepo/tree/master/libcxx).
 
     Triple | Compile | Link
     --- | --- | ---
